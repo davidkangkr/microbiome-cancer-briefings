@@ -29,6 +29,7 @@ AUTHORS = {
     "david": "David Kang (꿈많은사람2)",
     "wang": "Zhe Wang 외",
     "verma": "Vivek Verma 외",
+    "zong": "Zhi Zong 외",
 }
 
 ROOT = Path(__file__).parent
