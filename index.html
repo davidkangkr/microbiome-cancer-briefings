@@ -155,6 +155,19 @@
       .net-edge { stroke: var(--line); stroke-width: 2; transition: all .15s; }
       .net-edge.dim { opacity: .25; }
       .net-edge.lit { stroke: var(--teal); stroke-width: 3; }
+      .net-edge.weak { stroke: #9a9a9a; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .net-edge.gap { stroke: #2563eb; stroke-width: 1.8; stroke-dasharray: 7 5; }
+      .net-edge-label { font-family: "Noto Sans KR", sans-serif; font-size: 11.5px; font-weight: 600; fill: var(--ink-soft); text-anchor: middle; pointer-events: auto; cursor: pointer; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+      .net-edge-label.weak { fill: #8a8a8a; font-weight: 500; }
+      .net-edge-label.gap { fill: #2563eb; font-weight: 700; }
+      .net-edge-label.dim { opacity: .2; }
+      .net-layer { font-family: "Noto Sans KR", sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: .12em; fill: var(--ink-faint); }
+      .net-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
+      .net-legend .sw { display: inline-block; width: 26px; border-top: 2.5px solid var(--line); vertical-align: middle; margin-right: 6px; }
+      .net-legend .sw.weak { border-top: 2px dashed #9a9a9a; }
+      .net-legend .sw.gap { border-top: 2.5px dashed #2563eb; }
+      .net-info { margin-top: 10px; font-size: 13.5px; color: var(--ink-soft); background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 2.6em; }
+      .net-info b { color: var(--ink); }
       .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
       .chip {
         cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 500;
@@ -248,14 +261,20 @@
       <section id="topics">
         <div class="sec-head">
           <h2>1. 주제 관계 지도</h2>
-          <p>주제들은 따로 있지 않습니다. 진균은 면역치료와, 장내 미생물은 항암제 내성과 이어집니다. 주제를 누르면 연결된 주제가 켜지고, 아래 논문 목록도 그 주제로 걸러집니다.</p>
+          <p>위에서 아래로 읽습니다. <b>상단 = 치료 결과</b>(면역치료 · 항암제 내성), <b>중단 = 미생물</b>(장내 미생물 · 종양 내 세균 · 진균 · 대사체), <b>하단 = 다루는 방법</b>(분변이식 · 식이 · 공학 세균 · 진단 · 용도 변경 약물). 선 위의 짧은 말이 그 연결의 뜻입니다. 노드나 선을 누르면 근거 브리핑이 아래에 뜹니다.</p>
         </div>
         <div class="net-box">
-          <svg id="net" viewBox="0 0 720 470" role="img" aria-label="주제 관계 지도"></svg>
+          <svg id="net" viewBox="0 0 720 540" role="img" aria-label="주제 관계 지도"></svg>
         </div>
+        <div class="net-legend">
+          <span><span class="sw"></span>실선 = 브리핑 본문에 명시된 연결 (12개)</span>
+          <span><span class="sw weak"></span>회색 점선 = 근거 약함 · 제안 단계 (7개)</span>
+          <span><span class="sw gap"></span>파란 점선 = 빈틈 후보, 확정 선 아님 (3개)</span>
+        </div>
+        <div class="net-info" id="netInfo">노드나 선을 눌러보세요. 연결의 라벨과 근거 브리핑 파일명이 여기에 표시됩니다.</div>
         <div class="chips" id="topicChips"></div>
         <p class="net-note">칩을 다시 누르면 걸러보기가 풀립니다. “전체”를 누르면 모든 논문이 다시 보입니다.</p>
-        <p class="net-note">선은 두 주제가 같은 논문·같은 기전으로 엮여 있다는 뜻입니다. 크게 세 갈래입니다. ① 미생물이 치료를 바꾼다 — 장내 미생물·종양 내 세균·진균이 면역치료와 항암제 내성에 닿습니다. ② 대사체가 엮는다 — 대사체는 면역·내성·분변이식과 이어집니다. ③ 미생물을 재고 바꾼다 — 진단·공학 세균·분변이식·식이·용도 변경 약물이 미생물을 다루는 방법들입니다. 이 지도는 통계가 아니라, 8편의 브리핑 내용을 바탕으로 그린 개념 지도입니다.</p>
+        <p class="net-note">이 지도는 Novak 개념도 방식으로 그린 것입니다. 선은 “같은 논문에 나왔다”는 뜻이 아니라, 선 위 라벨이 말하는 관계가 브리핑 본문에 명시됐을 때만 긋습니다. 라벨 끝에 “?”가 붙은 선은 근거가 약해 해석이 들어간 것이고, “제안 단계”는 아직 증명되지 않은 제안입니다. 파란 점선 3개는 InfraNodus 빈틈 후보로, 브리핑 본문에 근거는 있으나 아직 확정 선으로 올리지 않은 것입니다. <b>삭제된 선 1개:</b> 항암제 내성 ↔ 용도 변경 약물 — 두 내용이 David 브리핑 같은 문단에 나란히 있을 뿐 “용도 변경 약물이 내성을 극복한다”는 문장이 없어 확인 안 됨으로 판단해 지웠습니다.</p>
       </section>
 
       <!-- ============ 브리핑 목록 ============ -->
@@ -520,27 +539,41 @@
       ];
 
       var TOPICS = [
-        { name: "장내 미생물", x: 130, y: 90, r: 44 },
-        { name: "종양 내 세균", x: 330, y: 70, r: 46 },
-        { name: "진균 · 마이코바이옴", x: 545, y: 95, r: 52, core: true },
-        { name: "면역치료", x: 590, y: 265, r: 46 },
-        { name: "항암제 내성", x: 385, y: 235, r: 44 },
-        { name: "대사체", x: 480, y: 385, r: 36 },
-        { name: "분변이식", x: 265, y: 375, r: 38 },
-        { name: "공학 세균", x: 105, y: 255, r: 38 },
-        { name: "진단", x: 640, y: 400, r: 32 },
-        { name: "식이", x: 90, y: 395, r: 30 },
-        { name: "용도 변경 약물", x: 225, y: 180, r: 42 }
+        { name: "면역치료", x: 200, y: 70, r: 40 },
+        { name: "항암제 내성", x: 520, y: 70, r: 40 },
+        { name: "장내 미생물", x: 95, y: 250, r: 48 },
+        { name: "종양 내 세균", x: 300, y: 250, r: 44 },
+        { name: "진균 · 마이코바이옴", x: 500, y: 250, r: 46, core: true },
+        { name: "대사체", x: 645, y: 250, r: 33 },
+        { name: "분변이식", x: 110, y: 450, r: 36 },
+        { name: "식이", x: 250, y: 450, r: 30 },
+        { name: "공학 세균", x: 390, y: 450, r: 34 },
+        { name: "진단", x: 530, y: 450, r: 32 },
+        { name: "용도 변경 약물", x: 645, y: 450, r: 38 }
       ];
       var EDGES = [
-        ["장내 미생물", "종양 내 세균"], ["장내 미생물", "면역치료"], ["장내 미생물", "항암제 내성"],
-        ["장내 미생물", "분변이식"], ["장내 미생물", "식이"], ["장내 미생물", "용도 변경 약물"],
-        ["종양 내 세균", "진균 · 마이코바이옴"], ["종양 내 세균", "진단"], ["종양 내 세균", "공학 세균"],
-        ["진균 · 마이코바이옴", "면역치료"], ["진균 · 마이코바이옴", "진단"], ["진균 · 마이코바이옴", "대사체"],
-        ["면역치료", "항암제 내성"], ["면역치료", "대사체"],
-        ["항암제 내성", "대사체"], ["항암제 내성", "용도 변경 약물"],
-        ["분변이식", "면역치료"], ["분변이식", "대사체"],
-        ["공학 세균", "항암제 내성"], ["용도 변경 약물", "종양 내 세균"]
+        { a: "장내 미생물", b: "종양 내 세균", label: "치료 성적을 좌우한다", kind: "solid", src: ["2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html", "2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 197, ly: 232 },
+        { a: "장내 미생물", b: "면역치료", label: "반응을 바꾼다", kind: "solid", src: ["2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html", "2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 122, ly: 152 },
+        { a: "장내 미생물", b: "항암제 내성", label: "내성을 만든다", kind: "solid", src: ["2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html", "2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html"], lx: 300, ly: 132 },
+        { a: "장내 미생물", b: "분변이식", label: "미생물을 교체한다?", kind: "weak", src: ["2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 78, ly: 350 },
+        { a: "장내 미생물", b: "식이", label: "구성을 바꾼다?", kind: "weak", src: ["2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 188, ly: 332 },
+        { a: "장내 미생물", b: "용도 변경 약물", label: "미생물과 연결된다?", kind: "weak", src: ["2025-08-03_david_paradigm-shift-cancer-flow.html"], lx: 385, ly: 388 },
+        { a: "종양 내 세균", b: "진균 · 마이코바이옴", label: "함께 움직인다", kind: "solid", src: ["2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html", "2024-02-12_galloway-pena_fungi-in-cancer.html"], lx: 400, ly: 232 },
+        { a: "종양 내 세균", b: "진단", label: "진단 성능을 높인다", kind: "solid", src: ["2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html", "2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 472, ly: 332 },
+        { a: "종양 내 세균", b: "공학 세균", label: "종양에 모아 전달한다", kind: "solid", src: ["2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 312, ly: 362 },
+        { a: "진균 · 마이코바이옴", b: "면역치료", label: "면역을 조절한다", kind: "solid", src: ["2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html", "2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html"], lx: 408, ly: 178 },
+        { a: "진균 · 마이코바이옴", b: "진단", label: "진단 표지자가 된다", kind: "solid", src: ["2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html", "2024-02-12_galloway-pena_fungi-in-cancer.html"], lx: 558, ly: 348 },
+        { a: "진균 · 마이코바이옴", b: "대사체", label: "대사물질로 바꾼다", kind: "solid", src: ["2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"], lx: 572, ly: 232 },
+        { a: "면역치료", b: "항암제 내성", label: "듣지 않으면 내성이 생긴다?", kind: "weak", src: ["2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"], lx: 360, ly: 50 },
+        { a: "면역치료", b: "대사체", label: "면역을 이끈다", kind: "solid", src: ["2026-11-24_verma_microbiome-modulation-cancer-therapies.html", "2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"], lx: 472, ly: 142 },
+        { a: "항암제 내성", b: "대사체", label: "저항을 엮는다", kind: "solid", src: ["2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html"], lx: 612, ly: 152 },
+        { a: "분변이식", b: "면역치료", label: "반응을 되돌린다", kind: "solid", src: ["2021-03-26_sepich-poore_microbiome-human-cancer.html"], lx: 178, ly: 272 },
+        { a: "분변이식", b: "대사체", label: "대사체와 함께 언급된다?", kind: "weak", src: ["2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"], lx: 560, ly: 300 },
+        { a: "공학 세균", b: "항암제 내성", label: "내성을 되돌린다 — 제안 단계", kind: "weak", src: ["2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html"], lx: 415, ly: 315 },
+        { a: "용도 변경 약물", b: "종양 내 세균", label: "미생물과 연결된다?", kind: "weak", src: ["2025-08-03_david_paradigm-shift-cancer-flow.html"], lx: 438, ly: 412 },
+        { a: "종양 내 세균", b: "면역치료", label: "빈틈: 면역 회피에 관여", kind: "gap", src: ["2026-11-24_verma_microbiome-modulation-cancer-therapies.html", "2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html"], lx: 232, ly: 148 },
+        { a: "종양 내 세균", b: "항암제 내성", label: "빈틈: 약물을 분해한다", kind: "gap", src: ["2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html", "2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html"], lx: 442, ly: 192 },
+        { a: "진균 · 마이코바이옴", b: "분변이식", label: "빈틈: 활용 전략으로 함께 언급", kind: "gap", src: ["2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"], lx: 248, ly: 398 },
       ];
 
       /* ================= 상태 ================= */
@@ -618,24 +651,60 @@
       function neighbors(name) {
         var set = {};
         EDGES.forEach(function (ed) {
-          if (ed[0] === name) set[ed[1]] = true;
-          if (ed[1] === name) set[ed[0]] = true;
+          if (ed.kind === "gap") return;
+          if (ed.a === name) set[ed.b] = true;
+          if (ed.b === name) set[ed.a] = true;
         });
         return set;
       }
 
+      function showEdgeInfo(ed) {
+        var info = document.getElementById("netInfo");
+        if (!info) return;
+        var kind = ed.kind === "solid" ? "명시" : (ed.kind === "weak" ? "근거 약함 · 제안" : "빈틈 후보 (확정 선 아님)");
+        info.innerHTML = "";
+        var b = document.createElement("b");
+        b.textContent = ed.a + " — " + ed.b + " : " + ed.label + "  [" + kind + "]";
+        info.appendChild(b);
+        info.appendChild(document.createElement("br"));
+        var s = document.createElement("span");
+        s.textContent = "근거: " + ed.src.join(" · ");
+        info.appendChild(s);
+      }
       function renderNet() {
         var svg = document.getElementById("net");
         var NS = "http://www.w3.org/2000/svg";
         svg.innerHTML = "";
+        [["상단 · 치료 결과", 12, 22], ["중단 · 미생물", 12, 202], ["하단 · 다루는 방법", 12, 402]].forEach(function (L) {
+          var cap = document.createElementNS(NS, "text");
+          cap.setAttribute("x", L[1]); cap.setAttribute("y", L[2]);
+          cap.setAttribute("class", "net-layer");
+          cap.textContent = L[0];
+          svg.appendChild(cap);
+        });
         EDGES.forEach(function (ed) {
-          var a = topicByName[ed[0]], b = topicByName[ed[1]];
+          var a = topicByName[ed.a], b = topicByName[ed.b];
           var line = document.createElementNS(NS, "line");
           line.setAttribute("x1", a.x); line.setAttribute("y1", a.y);
           line.setAttribute("x2", b.x); line.setAttribute("y2", b.y);
-          line.setAttribute("class", "net-edge");
-          line.setAttribute("data-a", ed[0]); line.setAttribute("data-b", ed[1]);
+          line.setAttribute("class", "net-edge" + (ed.kind === "solid" ? "" : " " + ed.kind));
+          line.setAttribute("data-a", ed.a); line.setAttribute("data-b", ed.b);
+          line.setAttribute("data-label", ed.label);
+          var tt = document.createElementNS(NS, "title");
+          tt.textContent = ed.a + " — " + ed.b + " : " + ed.label + " / 근거: " + ed.src.join(", ");
+          line.appendChild(tt);
+          line.addEventListener("click", function (ev) { ev.stopPropagation(); showEdgeInfo(ed); });
           svg.appendChild(line);
+          var tx = document.createElementNS(NS, "text");
+          tx.setAttribute("x", ed.lx); tx.setAttribute("y", ed.ly);
+          tx.setAttribute("class", "net-edge-label" + (ed.kind === "solid" ? "" : " " + ed.kind));
+          tx.setAttribute("data-a", ed.a); tx.setAttribute("data-b", ed.b);
+          tx.textContent = ed.label;
+          var tt2 = document.createElementNS(NS, "title");
+          tt2.textContent = "근거: " + ed.src.join(", ");
+          tx.appendChild(tt2);
+          tx.addEventListener("click", function (ev) { ev.stopPropagation(); showEdgeInfo(ed); });
+          svg.appendChild(tx);
         });
         TOPICS.forEach(function (t) {
           var g = document.createElementNS(NS, "g");
@@ -678,7 +747,7 @@
             else if (!nb[name]) nodes[i].classList.add("dim");
           }
         }
-        var edges = svg.querySelectorAll(".net-edge");
+        var edges = svg.querySelectorAll(".net-edge, .net-edge-label");
         for (var j = 0; j < edges.length; j++) {
           var a = edges[j].getAttribute("data-a"), b = edges[j].getAttribute("data-b");
           edges[j].classList.remove("dim", "lit");
