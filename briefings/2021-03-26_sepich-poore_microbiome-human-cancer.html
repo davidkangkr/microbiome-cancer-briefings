@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마이크로바이옴과 암 — Sepich-Poore 2021 브리핑</title>
+<meta name="description" content="장내 미생물과 종양 속 미생물이 면역과 암 치료에 어떻게 관여하는지 정리한 Science 2021 리뷰 브리핑입니다.">
+<meta name="keywords" content="마이크로바이옴, 장내 미생물, 종양 미생물, 면역치료, 암 진단, 분변이식, 공학 세균, 미국, Wargo, Knight">
+<style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#222;--muted:#5a5a5a;--accent:#0e7a5f;--accent2:#b7791f;--line:#e3ddd0}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;line-height:1.7;font-size:17px}
+body.large{font-size:20px;line-height:1.8}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0}
+h1{font-size:26px;line-height:1.35;margin:8px 0} h2{font-size:20px;color:var(--accent);margin:0 0 10px;border-bottom:2px solid #d9efe8;padding-bottom:6px}
+h3{font-size:17px;margin:14px 0 6px}
+.badge{display:inline-block;background:#e6f4ef;color:var(--accent);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.meta{color:var(--muted);font-size:14px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+button{border:1px solid var(--accent);background:#fff;color:var(--accent);border-radius:999px;padding:9px 14px;font-size:15px;font-weight:700;cursor:pointer}
+button.primary{background:var(--accent);color:#fff}
+a{color:var(--accent);font-weight:700}
+.ai{background:#fff7e0;border:1px dashed var(--accent2);border-radius:10px;padding:10px 12px;font-size:15px}
+.ai b{color:#8a5a00}
+.warn{background:#fdf0ef;border-left:5px solid #c0392b;padding:12px;border-radius:8px}
+.q{background:#eef6ff;border-radius:10px;padding:12px;margin:8px 0}
+svg{max-width:100%;height:auto;display:block;margin:8px auto}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.summary{font-size:18px}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="toolbar">
+<button onclick="document.body.classList.toggle('large')" type="button">🔍 글자 크게 / 작게</button>
+<button class="primary" onclick="copySummary()" type="button">📋 요약 복사하기</button>
+</div>
+
+<header class="card">
+<span class="badge">마이크로바이옴과 암 시리즈 · 기준 논문(Anchor Paper)</span>
+<h1>🦠 마이크로바이옴과 암<br><small style="font-size:18px;color:#555">— 우리 몸속 미생물이 암과 어떻게 얽혀 있나</small></h1>
+<p class="meta">Sepich-Poore GD 외, <i>Science</i> 2021;371:eabc4552 · 2021년 3월 26일 게재 · DOI 10.1126/science.abc4552<br>저자: Gregory D. Sepich-Poore, Laurence Zitvogel, Ravid Straussman, Jeff Hasty, Jennifer A. Wargo, Rob Knight(교신저자)</p>
+<p>📄 <a href="https://doi.org/10.1126/science.abc4552" target="_blank" rel="noopener">원문 보기 — Science 원문 (DOI 링크)</a></p>
+<p class="meta">이 브리핑은 위 리뷰 논문이 뒷받침하는 내용만 정리했습니다. 숫자와 주장은 원문 범위 안에 있습니다.</p>
+</header>
+
+<section class="card" id="summary">
+<h2>⏱ 30초 요약</h2>
+<p class="summary" id="summaryText">암을 일으키는 미생물은 직접 원인이 되는 경우가 드뭅니다. 하지만 장내 미생물을 비롯한 우리 몸의 미생물은 면역계를 통해 암의 성장과 치료 반응에 깊이 관여합니다. 종양 안에도 아주 적은 수의 세균이 존재한다는 초기 증거가 있고, 혈액 속 미생물 DNA로 암을 진단하려는 시도, 식이·분변이식·공학 세균으로 미생물을 조절해 치료를 돕는 연구가 진행 중입니다. 다만 이 모든 것은 아직 연구 단계이며, 상용화된 치료법은 없습니다.</p>
+</section>
+
+<section class="card">
+<h2>💡 왜 회원들이 알아야 할까요?</h2>
+<p>암을 오랫동안 '유전자 변이만의 병'으로 봐 왔습니다. 그런데 이 리뷰는 암을 <b>숙주(우리 몸)–미생물–면역</b>이 함께 만드는 현상으로 다시 보자고 제안합니다. 장내 미생물의 구성이 면역치료(면역관문억제제 등)가 잘 듣는지와 관련이 있다는 연구가 쌓이고 있고, 종양 속 미생물이 항암제 내성이나 전이와 연결될 수 있다는 초기 증거도 나왔습니다. 즉 미생물은 단순한 '장 건강' 이야기가 아니라, 앞으로 암 치료의 효과를 좌우할 수 있는 변수로 떠오르고 있습니다.</p>
+<p class="ai"><b>AI 판단:</b> 이 논문은 시리즈의 '기준 논문'입니다. Jennifer Wargo 교수(MD Anderson)와 그 연구 흐름은 이 분야의 큰 줄기 중 하나로, 이후 많은 연구가 이 리뷰가 정리한 틀(장–면역–종양 축) 위에서 이어졌습니다. 이 평가는 브리핑의 맥락 설명이며, 논문 자체의 결론은 아닙니다.</p>
+</section>
+
+<section class="card">
+<h2>🗺 한눈에 보는 흐름</h2>
+<svg viewBox="0 0 640 300" role="img" aria-label="미생물과 암의 흐름도">
+<rect x="10" y="20" width="130" height="60" rx="12" fill="#e6f4ef" stroke="#0e7a5f" stroke-width="2"/><text x="75" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#0e7a5f">1868년 Busch</text><text x="75" y="66" text-anchor="middle" font-size="12">감염 후 종양 퇴축 보고</text>
+<rect x="180" y="20" width="130" height="60" rx="12" fill="#e6f4ef" stroke="#0e7a5f" stroke-width="2"/><text x="245" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#0e7a5f">1911년 Rous</text><text x="245" y="66" text-anchor="middle" font-size="12">바이러스와 암 발견</text>
+<rect x="350" y="20" width="130" height="60" rx="12" fill="#fff3d6" stroke="#b7791f" stroke-width="2"/><text x="415" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#8a5a00">체세포 변이 시대</text><text x="415" y="66" text-anchor="middle" font-size="12">유전자 중심의 암 연구</text>
+<rect x="500" y="20" width="130" height="60" rx="12" fill="#e6f4ef" stroke="#0e7a5f" stroke-width="2"/><text x="565" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#0e7a5f">2021년 리뷰</text><text x="565" y="66" text-anchor="middle" font-size="12">미생물–면역–암 축 정리</text>
+<text x="320" y="110" text-anchor="middle" font-size="22">↓</text>
+<rect x="60" y="130" width="170" height="70" rx="12" fill="#eef6ff" stroke="#2b6cb0" stroke-width="2"/><text x="145" y="158" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b6cb0">장내 미생물</text><text x="145" y="180" text-anchor="middle" font-size="12">면역세포·대사물질 조절</text>
+<rect x="235" y="130" width="170" height="70" rx="12" fill="#eef6ff" stroke="#2b6cb0" stroke-width="2"/><text x="320" y="158" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b6cb0">면역계</text><text x="320" y="180" text-anchor="middle" font-size="12">T세포·수지상세포 활성화</text>
+<rect x="410" y="130" width="170" height="70" rx="12" fill="#fdf0ef" stroke="#c0392b" stroke-width="2"/><text x="495" y="158" text-anchor="middle" font-size="15" font-weight="bold" fill="#c0392b">종양</text><text x="495" y="180" text-anchor="middle" font-size="12">성장·치료 반응·전이에 영향</text>
+<text x="320" y="230" text-anchor="middle" font-size="22">↓</text>
+<rect x="110" y="245" width="420" height="44" rx="12" fill="#e6f4ef" stroke="#0e7a5f" stroke-width="2"/><text x="320" y="273" text-anchor="middle" font-size="14" font-weight="bold" fill="#0e7a5f">진단 · 예후 · 치료 — 세 갈래로 연구가 이어집니다</text>
+</svg>
+<p class="meta">그림 설명: 150년 전 감염과 종양 퇴축 관찰에서 출발해, 바이러스 발견과 유전자 중심 시대를 거쳐, 2021년 리뷰가 장–면역–종양 축으로 정리했습니다.</p>
+</section>
+
+<section class="card">
+<h2>🔑 핵심 3가지</h2>
+<h3>1️⃣ 직접 원인이 되는 미생물은 적지만, '공범'은 많다</h3>
+<p>국제암연구소(IARC)가 발암물질로 분류한 '종양 유발 미생물(oncomicrobe)'은 11종에 불과하고, 전 세계 암의 약 13%(연간 약 220만 건)와 관련됩니다. 하지만 그보다 훨씬 많은 미생물이 직접 암을 만들지는 못하면서도 면역을 건드리거나 염증을 일으켜 암의 진행을 돕는 '공범(complicit)' 역할을 합니다. 예를 들어 어떤 장내 세균이 만드는 독소가 DNA에 돌연변이 흔적을 남기거나, 특정 세균이 간암의 면역 감시를 약화시키는 방식입니다.</p>
+<h3>2️⃣ 장내 미생물이 면역치료 성패와 연결된다 — '면역–종양–미생물 축'</h3>
+<p>장내 미생물은 림프 조직과 면역세포를 조절해 항암 면역을 키우거나 약화시킵니다. 리뷰가 정리한 연구들에서는 특정 장내 세균(예: <i>Bifidobacterium</i>, <i>Akkermansia muciniphila</i> 등)이 있을 때 면역관문억제제(anti–PD-1/PD-L1, anti–CTLA-4)나 항암화학요법의 효과가 달라졌습니다. 미생물의 대사물질(단쇄지방산 등)이나, 미생물 항원과 암 항원이 비슷해 면역세포가 교차 반응하는 '분자 모방'도 한 가지 경로입니다. 다만 어떤 균이 좋은지는 연구마다 달라, 아직 '이 균을 먹으면 치료가 잘 된다'고 단정할 단계는 아닙니다.</p>
+<h3>3️⃣ 종양 안에도 미생물이 있다 — 그러나 양은 아주 적고, 증거는 초기 단계</h3>
+<p>여러 암(약 10개 암종)에서 종양 조직 안에 세균이 존재한다는 증거가 영상·염기서열 분석 등으로 보고됐습니다. 리뷰 저자들이 추산한 바에 따르면 종양 내 세균 비율은 평균 약 0.68%로, 암세포에 비해 매우 적습니다. 종양 속 세균이 항암제(젬시타빈)를 분해해 내성을 만들거나, 전이를 돕는다는 연구도 있습니다. 혈액 속 미생물 DNA로 암을 가려내는 진단 연구도 시도됐지만, 오염 문제와 검증 부족이 큰 과제입니다.</p>
+</section>
+
+<section class="card">
+<h2>🧪 조절 전략 — 어디까지 왔나?</h2>
+<ul>
+<li><b>식이·프리바이오틱스:</b> 식이 섬유, 이눌린, 뮤신 등이 동물실험에서 항암 면역을 높였고 임상시험이 진행 중입니다. 인과관계는 아직 불확실합니다.</li>
+<li><b>분변이식(FMT):</b> 면역치료에 반응하지 않던 흑색종 환자에서 분변이식이 반응을 되돌렸다는 초기 임상 보고가 있습니다. 장기 안전성과 안정성은 아직 모릅니다.</li>
+<li><b>항생제:</b> 양날의 검입니다. 종양 속 미생물을 없애면 도움이 될 수도 있지만, 전신 항생제는 면역관문억제제의 효과를 떨어뜨리고 생존을 낮춘다는 임상 근거가 있습니다. 임의 복용은 금물입니다.</li>
+<li><b>공학 세균(Engineered bacteria):</b> 종양에 모이는 세균을 유전적으로 설계해 항암 물질을 종양 안에서만 방출하게 하는 연구가 전임상·임상시험 단계입니다. 종양에 약 1만 배 농축된다는 동물실험 결과가 있지만, 아직 상용화된 치료제는 없습니다.</li>
+<li><b>이미 승인된 미생물 치료:</b> 방광암의 BCG 백신, 진행성 흑색종의 종양용해 바이러스(T-VEC)는 FDA 승인 사례로 리뷰에서 언급됩니다. 다만 이들은 이 리뷰의 주된 주제인 '장내·종양 미생물 조절'과는 다른 치료입니다.</li>
+</ul>
+<p class="ai"><b>AI 판단:</b> '프로바이오틱스를 임의로 드시면 안 된다'는 점은 논문이 직접 경고한 내용과 일치합니다. 일부 상용 프로바이오틱스는 암 환자에서 효과를 검증받지 못했고, 중환자에서 균혈증 사례까지 보고됐습니다. 시판 제품 복용 전에는 반드시 담당 의료진과 상의하세요.</p>
+</section>
+
+<section class="card">
+<h2>⚠️ 주의할 점 / 근거 수준</h2>
+<div class="warn">
+<ul>
+<li><b>이 논문은 리뷰(총설)입니다.</b> 새로운 임상시험 결과가 아니라, 기존 연구들을 비판적으로 정리한 글입니다.</li>
+<li><b>종양 속 세균 증거는 초기 단계입니다.</b> 양이 매우 적고(평균 약 0.68%), 오염·재현성 문제가 남아 있어 다른 코호트에서 검증이 필요합니다.</li>
+<li><b>미생물 조절은 아직 상용화된 치료가 아닙니다.</b> 식이·분변이식·공학 세균 모두 임상시험 단계이며, 효과가 입증된 표준 치료가 아닙니다.</li>
+<li><b>연구마다 '좋은 균'이 다릅니다.</b> 같은 면역치료라도 연구에 따라 관련 균이 달라, 특정 균주나 제품을 일반화할 수 없습니다.</li>
+<li>이 브리핑은 정보 제공용이며, 치료 결정을 대신하지 않습니다. 복용 중인 약·보조제 변경은 담당 의료진과 상의하세요.</li>
+</ul>
+</div>
+</section>
+
+<section class="card">
+<h2>💬 함께 생각해 볼 질문</h2>
+<div class="q">1. 장내 미생물이 면역치료 반응과 연결된다면, 치료 중 항생제 복용이나 식습관 변화는 어떻게 논의해야 할까요?</div>
+<div class="q">2. 혈액 속 미생물 DNA 검사가 기존 검사(ctDNA 등)를 보완한다면, 어떤 점이 가장 먼저 검증돼야 할까요?</div>
+<div class="q">3. 종양 속 미생물이 정말 '살아 있는' 역할을 하는지, 아니면 그저 지나가는 존재인지 — 어떻게 가려낼 수 있을까요?</div>
+</section>
+
+<section class="card">
+<h2>📚 출처</h2>
+<p>Sepich-Poore GD, Zitvogel L, Straussman R, Hasty J, Wargo JA, Knight R. The microbiome and human cancer. <i>Science</i> 2021;371:eabc4552. DOI: <a href="https://doi.org/10.1126/science.abc4552">10.1126/science.abc4552</a></p>
+<p>📄 <a href="https://doi.org/10.1126/science.abc4552" target="_blank" rel="noopener">원문 보기 — https://doi.org/10.1126/science.abc4552</a></p>
+<p class="meta">브리핑 제작: 히포크라테스의 친구들 · 마이크로바이옴과 암 시리즈 · 기준 논문 브리핑</p>
+</section>
+
+<footer>이 브리핑은 회원 정보 제공용입니다. 의학적 조언이 아닙니다.</footer>
+</div>
+<script>
+function copySummary(){
+  var t=document.getElementById('summaryText').innerText;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert('요약을 복사했습니다.');});}
+  else{alert(t);}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="마이크로바이옴과 암 — 히포크라테스의 친구들 회원 브리핑 시리즈. 체세포 변이 이론에서 미생물로, 패러다임이 바뀌어 온 흐름을 따라가는 지도" />
+    <meta name="keywords" content="마이크로바이옴, 마이코바이옴, 종양 미생물, 암, 흐름 지도, Sepich-Poore, Wargo, Knight" />
+    <link rel="icon" href="data:," />
+    <title>마이크로바이옴과 암</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f7f6f1;
+        --surface: #ffffff;
+        --surface-2: #efeee6;
+        --ink: #1d2621;
+        --ink-soft: #4c584f;
+        --ink-faint: #77816f;
+        --line: #ddd9c9;
+        --teal: #0d6a58;
+        --teal-soft: #dcebe4;
+        --rust: #b0512b;
+        --rust-soft: #f6e3d8;
+        --gold: #a97a12;
+        --gold-soft: #f3ead0;
+        --shadow: 0 1px 3px rgba(29, 38, 33, .08), 0 8px 24px rgba(29, 38, 33, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111613;
+          --surface: #1a211c;
+          --surface-2: #222a24;
+          --ink: #e9ede6;
+          --ink-soft: #b3bcb0;
+          --ink-faint: #8b968a;
+          --line: #333d35;
+          --teal: #4cc3ab;
+          --teal-soft: #1d332c;
+          --rust: #e08a5f;
+          --rust-soft: #3a2a20;
+          --gold: #dfb44e;
+          --gold-soft: #38301c;
+          --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Noto Sans KR", -apple-system, "Malgun Gothic", sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px 72px; }
+      h1, h2, h3 { font-family: "Noto Serif KR", "Noto Sans KR", serif; line-height: 1.3; }
+      a { color: var(--teal); }
+
+      /* ---------- 머리글 ---------- */
+      header.intro { padding: 44px 0 8px; }
+      .intro .series { font-size: 13px; font-weight: 700; letter-spacing: .14em; color: var(--teal); margin: 0 0 10px; }
+      .intro h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 900; margin: 0 0 14px; }
+      .intro p.lede { font-size: 17px; color: var(--ink-soft); max-width: 44em; margin: 0; }
+      .intro p.lede strong { color: var(--ink); }
+      .stat-strip {
+        display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 4px;
+      }
+      .stat {
+        flex: 1 1 200px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow);
+      }
+      .stat .num { font-family: "Noto Serif KR", serif; font-size: 26px; font-weight: 900; color: var(--teal); }
+      .stat .cap { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+
+      /* ---------- 섹션 공통 ---------- */
+      section { margin-top: 52px; }
+      .sec-head { margin-bottom: 6px; }
+      .sec-head h2 { font-size: clamp(23px, 4.5vw, 30px); font-weight: 900; margin: 0 0 6px; }
+      .sec-head p { color: var(--ink-soft); margin: 0; max-width: 46em; }
+
+      /* ---------- 흐름 지도 ---------- */
+      .flow-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; margin-top: 22px; align-items: start; }
+      @media (max-width: 820px) { .flow-layout { grid-template-columns: 1fr; } }
+      .timeline { position: relative; padding-left: 30px; }
+      .timeline::before {
+        content: ""; position: absolute; left: 10px; top: 8px; bottom: 8px; width: 3px;
+        background: linear-gradient(var(--line), var(--teal) 55%, var(--rust));
+        border-radius: 2px;
+      }
+      .era { position: relative; margin-bottom: 10px; }
+      .era button {
+        width: 100%; text-align: left; cursor: pointer;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+        padding: 12px 16px 12px 18px; color: var(--ink);
+        font-family: inherit; font-size: 15px; box-shadow: var(--shadow);
+        display: block;
+      }
+      .era button:hover { border-color: var(--teal); }
+      .era .dot {
+        position: absolute; left: -30px; top: 16px; width: 23px; height: 23px;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .era .dot::after {
+        content: ""; width: 13px; height: 13px; border-radius: 50%;
+        background: var(--bg); border: 3px solid var(--ink-faint);
+      }
+      .era.paper .dot::after { border-color: var(--teal); background: var(--teal); }
+      .era.community .dot::after { border-color: var(--rust); background: var(--rust); }
+      .era.active button { border-color: var(--teal); outline: 2px solid var(--teal-soft); }
+      .era .when { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; color: var(--teal); }
+      .era.community .when { color: var(--rust); }
+      .era .what { font-weight: 700; font-size: 16px; display: block; margin-top: 1px; }
+      .era .hint { font-size: 13px; color: var(--ink-faint); display: block; }
+
+      .detail {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 22px; position: sticky; top: 16px;
+      }
+      @media (max-width: 820px) { .detail { position: static; } }
+      .detail .d-when { font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--teal); margin: 0 0 4px; }
+      .detail h3 { font-size: 21px; font-weight: 900; margin: 0 0 10px; }
+      .detail p { color: var(--ink-soft); margin: 0 0 12px; font-size: 15px; }
+      .detail .d-papers { border-top: 1px dashed var(--line); padding-top: 12px; margin-top: 4px; }
+      .detail .d-papers .lbl { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: var(--ink-faint); margin-bottom: 6px; }
+      .detail .d-papers div.item { font-size: 14px; margin-bottom: 4px; }
+      .tag {
+        display: inline-block; font-size: 12px; font-weight: 500; padding: 2px 9px;
+        border-radius: 999px; background: var(--surface-2); color: var(--ink-soft);
+        border: 1px solid var(--line); margin: 0 4px 4px 0;
+      }
+      .tag.t-teal { background: var(--teal-soft); color: var(--teal); border-color: transparent; font-weight: 700; }
+      .tag.t-rust { background: var(--rust-soft); color: var(--rust); border-color: transparent; font-weight: 700; }
+      .tag.t-gold { background: var(--gold-soft); color: var(--gold); border-color: transparent; font-weight: 700; }
+
+      /* ---------- 주제 관계 ---------- */
+      .net-box {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 10px 6px 4px; margin-top: 20px;
+      }
+      .net-box svg { width: 100%; height: auto; display: block; }
+      .net-node { cursor: pointer; }
+      .net-node circle { fill: var(--surface-2); stroke: var(--line); stroke-width: 1.5; transition: all .15s; }
+      .net-node text { fill: var(--ink); font-family: "Noto Sans KR", sans-serif; font-weight: 700; pointer-events: none; }
+      .net-node.core circle { fill: var(--teal); stroke: var(--teal); }
+      .net-node.core text { fill: #fff; }
+      @media (prefers-color-scheme: dark) { .net-node.core text { fill: #0c1512; } }
+      .net-node.dim { opacity: .28; }
+      .net-node.lit circle { stroke: var(--teal); stroke-width: 3; }
+      .net-edge { stroke: var(--line); stroke-width: 2; transition: all .15s; }
+      .net-edge.dim { opacity: .25; }
+      .net-edge.lit { stroke: var(--teal); stroke-width: 3; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .chip {
+        cursor: pointer; font-family: inherit; font-size: 14px; font-weight: 500;
+        padding: 6px 14px; border-radius: 999px; min-height: 2.25rem;
+        background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+      }
+      .chip:hover { border-color: var(--teal); }
+      .chip.on { background: var(--teal); border-color: var(--teal); color: #fff; font-weight: 700; }
+      @media (prefers-color-scheme: dark) { .chip.on { color: #0c1512; } }
+      .net-note { font-size: 13.5px; color: var(--ink-faint); margin-top: 10px; }
+
+      /* ---------- 계보 ---------- */
+      .lineage { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 20px; }
+      .lab {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px;
+      }
+      .lab .inst { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; color: var(--gold); margin: 0 0 2px; }
+      .lab h3 { font-size: 19px; margin: 0 0 8px; font-weight: 900; }
+      .lab p { font-size: 14px; color: var(--ink-soft); margin: 0 0 10px; }
+      .lab .who { border-top: 1px dashed var(--line); padding-top: 10px; font-size: 14px; }
+      .lab .who b { color: var(--teal); }
+      .lab .arrow { color: var(--ink-faint); font-weight: 400; }
+
+      /* ---------- 논문 목록 ---------- */
+      .tools { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; align-items: center; }
+      .tools input[type="search"] {
+        flex: 1 1 240px; font-family: inherit; font-size: 16px; padding: 10px 14px;
+        border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        min-height: 2.75rem;
+      }
+      .tools input[type="search"]:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+      .count-line { font-size: 13.5px; color: var(--ink-faint); margin: 14px 0 0; }
+      .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 12px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column;
+      }
+      .card .c-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+      .card .year { font-family: "Noto Serif KR", serif; font-size: 22px; font-weight: 900; color: var(--teal); }
+      .card.community .year { color: var(--rust); }
+      .card .journal { font-size: 13px; font-weight: 700; color: var(--ink-faint); text-align: right; }
+      .card h3 { font-size: 17px; font-weight: 700; margin: 8px 0 4px; font-family: "Noto Sans KR", sans-serif; line-height: 1.45; }
+      .card .authors { font-size: 13px; color: var(--ink-faint); margin: 0 0 8px; }
+      .card .sum { font-size: 14px; color: var(--ink-soft); margin: 0 0 12px; flex: 1; }
+      .card .meta { font-size: 12.5px; color: var(--ink-faint); border-top: 1px dashed var(--line); padding-top: 10px; }
+      .card .orig { margin-top: 10px; font-size: 14px; font-weight: 700; }
+      .empty { grid-column: 1 / -1; text-align: center; color: var(--ink-faint); padding: 36px 0; font-size: 15px; }
+
+      /* ---------- 브리핑 목록 ---------- */
+      .briefing-list { list-style: none; padding: 0; margin-top: 16px; }
+      .briefing-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .briefing-list time { font-variant-numeric: tabular-nums; color: var(--ink-faint); margin-right: 8px; }
+      .briefing-list .b-who { color: var(--ink-faint); font-size: .9em; margin-left: 6px; }
+      .briefing-list .b-desc { margin: 4px 0 0; color: var(--ink-soft); font-size: .95em; }
+      .briefing-list .b-tags { margin-top: 6px; }
+      .briefing-list .b-tag { display: inline-block; background: var(--teal-soft); color: var(--teal); border-radius: 10px; padding: 1px 9px; margin: 0 4px 4px 0; font-size: .8em; }
+
+      footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--ink-faint); }
+      footer p { margin: 0 0 6px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <header class="intro">
+        <p class="series">마이크로바이옴과 암 · 회원 브리핑 시리즈</p>
+        <h1>어디서 와서, 어디로 가는가</h1>
+        <p class="lede">
+          이 지도는 논문 목록이 아니라 <strong>하나의 패러다임이 바뀌어 온 이야기</strong>입니다.
+          암을 유전자 변이로만 보던 시대가 흔들리고, 그 틈으로 미생물이 돌아왔습니다.
+          아래 흐름에서 시대를 눌러보세요 — 각 지점에 기준이 되는 논문과 커뮤니티의 자리가 함께 보입니다.
+        </p>
+        <div class="stat-strip">
+          <div class="stat">
+            <div class="num">200편 → 1,028편</div>
+            <div class="cap">“The microbiome, cancer, and cancer therapy”를 인용한 논문 수 (2021년 → 2025년 8월). 폭발적 성장의 증거</div>
+          </div>
+          <div class="stat">
+            <div class="num">35개 암종 · 17,401개 샘플</div>
+            <div class="cap">2022년 Cell 범암종 분석이 종양 속 진균을 확인한 규모</div>
+          </div>
+          <div class="stat">
+            <div class="num">구동 변이 평균 1.7개</div>
+            <div class="cap">암의 45%는 구동 변이가 아예 없습니다 — 변이 이론의 균열</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ============ 흐름 지도 ============ -->
+      <section id="flow">
+        <div class="sec-head">
+          <h2>1. 흐름 지도 — 패러다임 전환의 연대기</h2>
+          <p>왼쪽 연대기에서 한 지점을 누르면 오른쪽에 설명이 바뀝니다. 초록 점은 기준 논문, 주황 점은 커뮤니티의 자리입니다.</p>
+        </div>
+        <div class="flow-layout">
+          <div class="timeline" id="timeline" role="list"></div>
+          <aside class="detail" id="detail" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <!-- ============ 주제 관계 ============ -->
+      <section id="topics">
+        <div class="sec-head">
+          <h2>2. 주제 관계 지도</h2>
+          <p>주제들은 따로 있지 않습니다. 진균은 면역치료와, 장내 미생물은 항암제 내성과 이어집니다. 주제를 누르면 연결된 주제가 켜지고, 아래 논문 목록도 그 주제로 걸러집니다.</p>
+        </div>
+        <div class="net-box">
+          <svg id="net" viewBox="0 0 720 470" role="img" aria-label="주제 관계 지도"></svg>
+        </div>
+        <div class="chips" id="topicChips"></div>
+        <p class="net-note">칩을 다시 누르면 걸러보기가 풀립니다. “전체”를 누르면 모든 논문이 다시 보입니다.</p>
+      </section>
+
+      <!-- ============ 계보 ============ -->
+      <section id="lineage">
+        <div class="sec-head">
+          <h2>3. 연구 계보 — 아이디어가 흘러가는 길</h2>
+          <p>누구 밑에서 공부했고, 어느 연구소 동료인가를 따라가면 아이디어가 퍼진 경로가 보입니다. 기준 논문 다섯 편의 저자들이 서로 어떻게 닿아 있는지를 정리했습니다.</p>
+        </div>
+        <div class="lineage">
+          <div class="lab">
+            <p class="inst">UCSD · 미국</p>
+            <h3>Rob Knight 연구실</h3>
+            <p>미생물군집 분석 방법론의 거점. 2021년 Science 리뷰와 2022년 Cell 범암종 분석, 두 기준 논문의 책임축입니다.</p>
+            <div class="who"><b>Gregory Sepich-Poore</b> <span class="arrow">— 이 연구실 출신.</span> 2021 리뷰 제1저자, 2022 Cell 공동 제1저자. 두 물줄기를 잇는 사람입니다.</div>
+          </div>
+          <div class="lab">
+            <p class="inst">MD ANDERSON · 미국</p>
+            <h3>Jennifer Wargo 라인</h3>
+            <p>2021년 Science 리뷰의 공저자. 그녀의 학생들과 같은 연구소 동료들이 이후 이 분야의 많은 일을 이어갔습니다 — 흐름의 한 줄기입니다.</p>
+            <div class="who"><b>Florencia McAllister</b> <span class="arrow">— 같은 연구소 동료.</span> 2024년 “Fungi in cancer” 공저자로 진균 논의 정리 단계에 등장합니다.</div>
+          </div>
+          <div class="lab">
+            <p class="inst">WEIZMANN INSTITUTE · 이스라엘</p>
+            <h3>Ravid Straussman</h3>
+            <p>종양 내 세균 연구의 축. 2021년 리뷰 공저자이자 2022년 Cell 분석의 책임저자로, 세균에서 진균으로 넓어지는 지점에 서 있습니다.</p>
+            <div class="who"><b>Lian Narunsky-Haziza</b> <span class="arrow">—</span> 2022년 Cell 범암종 진균 분석의 공동 제1저자.</div>
+          </div>
+          <div class="lab">
+            <p class="inst">GUSTAVE ROUSSY · 프랑스</p>
+            <h3>Laurence Zitvogel</h3>
+            <p>종양면역과 장내 미생물을 잇는 유럽의 축. 2021년 Science 리뷰 공저자로, 미생물–면역 기전 파트의 배경입니다.</p>
+            <div class="who">장내 미생물이 면역치료 성적을 가른다는 흐름이 이 라인에서 강하게 나옵니다.</div>
+          </div>
+          <div class="lab">
+            <p class="inst">상하이 자오퉁대 · 중국</p>
+            <h3>Ning-Ning Liu 연구실</h3>
+            <p>물줄기의 가장 최신 끝. 2026년 “숨겨진 마이코바이옴” 리뷰로 진균을 항암 면역치료에 쓰는 단계까지 가져갔습니다.</p>
+            <div class="who"><b>Peng Ze-Chang 외</b> <span class="arrow">—</span> 전원 상하이 자오퉁대 의학원 소속. 아시아에서 등장한 새 거점입니다.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 기준 자료 ============ -->
+      <section id="papers">
+        <div class="sec-head">
+          <h2>4. 기준 자료 — 물줄기를 잡는 논문들과 커뮤니티의 글</h2>
+          <p>검색창에 제목·저자·주제를 입력하거나, 위 주제 지도에서 주제를 골라보세요. 새 브리핑이 쌓이면 이 목록에 같은 방식으로 붙습니다.</p>
+        </div>
+        <div class="tools">
+          <input type="search" id="q" placeholder="검색 — 예: 진균, Wargo, 면역치료, 중국" aria-label="기준 자료 검색" />
+        </div>
+        <div class="chips" id="countryChips" aria-label="나라별 걸러보기"></div>
+        <p class="count-line" id="countLine"></p>
+        <div class="cards" id="cards"></div>
+      </section>
+
+      <!-- ============ 브리핑 목록 ============ -->
+      <section id="briefings">
+        <div class="sec-head">
+          <h2>5. 브리핑 목록 — 최신순</h2>
+          <p>회원용 3분 브리핑입니다. build_index.py가 briefings/ 폴더에서 이 목록을 다시 만듭니다.</p>
+        </div>
+        <!-- BRIEFING_LIST_START -->
+<ul class="briefing-list">
+<li><time>2027-02-01</time> <a href="briefings/2027-02-01_wang_chemotherapy-microbiome-platinum-resistance.html">후보 노트 — 백금 항암제 내성과 마이크로바이옴 (Wang 2027)</a> <span class="b-who">Zhe Wang 외</span><p class="b-desc">Google Scholar 알림만으로 작성한 후보 노트: 백금 항암제 내성에서 화학요법–마이크로바이옴 축을 바이오센싱으로 살피고 스마트 나노의학으로 되돌린다는 TrAC 2027 논문의 제목과 알림 내용을 소개합니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">백금 항암제</span><span class="b-tag">항암제 내성</span><span class="b-tag">스마트 나노의학</span><span class="b-tag">바이오센싱</span><span class="b-tag">난소암</span><span class="b-tag">폐암</span><span class="b-tag">대장암</span></div></li>
+<li><time>2026-11-24</time> <a href="briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html">후보 노트 — 마이크로바이옴이 항암 치료를 조절한다? (Verma 2026)</a> <span class="b-who">Vivek Verma 외</span><p class="b-desc">구글 스칼라 알림만으로 작성한 후보 노트: Verma·Hilakivi-Clarke의 Frontiers in Immunology 2026 에디토리얼이 약속하는 마이크로바이옴과 항암 치료(화학요법·면역치료·대사체)의 연결을 소개합니다. 전문은 아직 읽지 않았습니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">화학요법</span><span class="b-tag">면역치료</span><span class="b-tag">대사체</span><span class="b-tag">항암제 내성</span></div></li>
+<li><time>2026-03-16</time> <a href="briefings/2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html">숨겨진 마이코바이옴: 항암 면역치료의 새로운 열쇠 — Peng 2026 브리핑</a> <span class="b-who">Ze-Chang Peng 외</span><p class="b-desc">종양 속 진균(마이코바이옴)이 면역세포와 종양 미세환경을 조절해 항암 면역치료를 돕는 가능성을 정리한 중국 상하이 자오퉁대 Peng 연구팀의 2026년 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">면역치료</span><span class="b-tag">종양 미세환경</span><span class="b-tag">항진균제</span><span class="b-tag">분변이식</span><span class="b-tag">중국</span><span class="b-tag">상하이 자오퉁대</span></div></li>
+<li><time>2025-08-03</time> <a href="briefings/2025-08-03_david_paradigm-shift-cancer-flow.html">암을 바라보는 관점의 변천사 — 커뮤니티 복용법은 지금 어디에, 어디로 가나 | 히포크라테스의 친구들</a> <span class="b-who">David Kang (꿈많은사람2)</span><p class="b-desc">1960년대 체세포 변이 이론에서 미생물·마이크로바이옴 관점으로 — 암 연구 패러다임 전환의 흐름과 커뮤니티 복용법의 위치를 정리한 회원 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">패러다임 전환</span><span class="b-tag">체세포 변이 이론</span><span class="b-tag">세포 억제 이론</span><span class="b-tag">용도 변경 약물</span><span class="b-tag">커뮤니티</span><span class="b-tag">한국</span></div></li>
+<li><time>2024-02-12</time> <a href="briefings/2024-02-12_galloway-pena_fungi-in-cancer.html">암 속의 진균 — 마이크로바이옴과 암 브리핑 | Galloway-Peña 2024</a> <span class="b-who">Jessica Galloway-Peña 외</span><p class="b-desc">종양 속 진균(마이코바이옴)은 암과 어떻게 연결될까? Nature Reviews Cancer 2024 관점 논문을 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">MD Anderson</span><span class="b-tag">McAllister</span></div></li>
+<li><time>2022-09-29</time> <a href="briefings/2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html">종양 속 진균 지도 — 35개 암종 범암 분석 (Cell 2022) | 히포크라테스의 친구들</a> <span class="b-who">Lian Narunsky-Haziza 외</span><p class="b-desc">35개 암종 17,401개 검체에서 종양 속 진균(마이코바이옴)이 암종마다 다르고 면역·예후·혈액 진단과 연관됨을 밝힌 Cell 2022 범암 분석 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">범암 분석</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">이스라엘</span><span class="b-tag">Knight</span><span class="b-tag">Straussman</span></div></li>
+<li><time>2021-03-26</time> <a href="briefings/2021-03-26_sepich-poore_microbiome-human-cancer.html">마이크로바이옴과 암 — Sepich-Poore 2021 브리핑</a> <span class="b-who">Gregory D. Sepich-Poore 외</span><p class="b-desc">장내 미생물과 종양 속 미생물이 면역과 암 치료에 어떻게 관여하는지 정리한 Science 2021 리뷰 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">분변이식</span><span class="b-tag">공학 세균</span><span class="b-tag">미국</span><span class="b-tag">Wargo</span><span class="b-tag">Knight</span></div></li>
+<li><time>2019-07-22</time> <a href="briefings/2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html">장내·종양 미생물이 항암 치료를 바꾼다 — Hekmatshoar 2019 리뷰 브리핑</a> <span class="b-who">Yalda Hekmatshoar 외</span><p class="b-desc">장내·종양 미생물이 항암 치료의 효과와 부작용을 어떻게 바꾸는지 정리한 2019년 리뷰(TIMER 프레임워크) 요약 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">항암제 내성</span><span class="b-tag">면역치료</span><span class="b-tag">화학요법</span><span class="b-tag">방사선치료</span><span class="b-tag">TIMER</span><span class="b-tag">이란</span><span class="b-tag">터키</span></div></li>
+</ul>
+<!-- BRIEFING_LIST_END -->
+      </section>
+
+      <footer>
+        <p>기준 자료: 대표 논문 5편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리] 암을 바라보는 관점의 변천사와 커뮤니티 복용법의 현재 위치와 앞으로 나갈 방향”(2025-08-03)의 흐름 정리를 바탕으로 그렸습니다.</p>
+        <p>기준 자료: 대표 논문 5편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리]”(2025-08-03), 그리고 후보 노트 2편(Wang · Verma)의 흐름 정리를 바탕으로 그렸습니다. 브리핑이 쌓일수록 각 시대와 주제에 새 항목이 붙고, 지도는 계속 자랍니다.</p>
+      </footer>
+
+    </div>
+
+    <script>
+      /* ================= 데이터 ================= */
+      var ERAS = [
+        {
+          id: "clues", when: "1868 – 1911", what: "미생물 단서의 시대", hint: "감염 뒤 종양이 줄어든 관찰들",
+          kind: "",
+          body: "1868년 Busch가 감염 뒤 종양이 퇴행한 사례를 보고했고, Coley는 세균 독소로 암을 치료하려 했으며, 1911년에는 Rous 육종 바이러스가 발견됐습니다. 암과 미생물이 닿아 있다는 단서는 사실 아주 오래전부터 있었습니다. 다만 이 단서는 곧 주류에서 밀려납니다.",
+          tags: [["종양 내 세균", "t-teal"], ["역사", ""]],
+          papers: ["Sepich-Poore 외, Science 2021 — 이 역사를 리뷰 서두에 복원"]
+        },
+        {
+          id: "smt", when: "1960년대 ~", what: "체세포 변이 이론의 지배", hint: "암 = DNA 변이의 병",
+          kind: "",
+          body: "1960년대부터 체세포 변이 이론이 암 연구를 지배했습니다. 암은 유전자에 변이가 쌓여 생기는 병이고, 치료는 그 변이를 겨냥해야 한다는 틀입니다. 병원의 표준 치료법들도 이 토대 위에 서 있습니다. 수십 년간 이 렌즈 하나만으로 암을 봐 온 셈입니다.",
+          tags: [["패러다임", "t-gold"]],
+          papers: []
+        },
+        {
+          id: "crack", when: "균열", what: "변이 이론의 한계가 드러나다", hint: "구동 변이 평균 1.7개, 암의 45%는 구동 변이 없음",
+          kind: "",
+          body: "그런데 데이터가 틀에 금을 냅니다. 암에서 발견되는 구동 변이는 평균 1.7개에 불과하고, 전체 암의 45%는 구동 변이가 아예 없습니다. 암의 10가지 특징 중 2가지 이상은 변이 이론으로 설명되지 않습니다. 변이만으로는 암이 다 설명되지 않는다는 것이 수치로 드러난 것입니다.",
+          tags: [["패러다임", "t-gold"], ["구동 변이", ""]],
+          papers: []
+        },
+        {
+          id: "return", when: "미생물의 귀환", what: "헬리코박터에서 종양 내 세균으로", hint: "밀려났던 단서가 증거를 갖고 돌아오다",
+          kind: "",
+          body: "그 틈으로 미생물이 돌아왔습니다. 헬리코박터 파일로리가 위암의 원인으로 인정된 것을 시작으로, 종양 조직 안에서 실제로 살아 있는 세균이 잇달아 발견됐습니다. 100년도 더 된 단서가 현대 분석 기술을 만나 증거로 바뀐 것입니다.",
+          tags: [["종양 내 세균", "t-teal"], ["헬리코박터", ""]],
+          papers: []
+        },
+        {
+          id: "lintern", when: "새 렌즈", what: "린턴의 세포 억제 이론", hint: "암은 병원체가 세포 사멸을 억제한 상태",
+          kind: "",
+          body: "린턴의 세포 억제 이론은 돌아온 미생물을 하나의 문장으로 묶습니다. 암은 DNA 손상의 병이 아니라, 병원체가 세포의 자살 프로그램(세포 사멸)을 억제해서 생긴 병이라는 것입니다. 이 렌즈에서는 워버그 효과도 암의 원인이 아니라 세포가 병원체에 맞서는 방어 대사로 읽힙니다.",
+          tags: [["세포 억제 이론", "t-gold"], ["워버그 효과", ""]],
+          papers: ["커뮤니티 글 [딴짓거리] — 이 이론을 흐름의 중심 틀로 제시"]
+        },
+        {
+          id: "community", when: "2018년 ~", what: "커뮤니티의 용도 변경 약물", hint: "알고 보니 그 약물들이 미생물과 깊이 관련돼 있었다",
+          kind: "community",
+          body: "커뮤니티는 2018년부터 용도 변경 약물을 중심으로 복용법을 키워 왔습니다. 그런데 나중에 보니 그 약물들이 미생물과 깊이 관련돼 있었습니다. 커뮤니티의 실천이, 의도와 무관하게, 미생물이라는 새 흐름 위에 이미 올라타 있었던 것입니다.",
+          tags: [["용도 변경 약물", "t-rust"], ["커뮤니티", "t-rust"]],
+          papers: ["커뮤니티 글 [딴짓거리] (2025-08-03)"]
+        },
+        {
+          id: "hek2019", when: "2019", what: "미생물이 치료 성적을 바꾼다", hint: "Hekmatshoar 외 — TIMER 틀",
+          kind: "paper",
+          body: "물줄기의 첫 기준 논문입니다. 종양과 장내의 미생물이 항암제·방사선·면역치료의 성적을 어떻게 바꾸는지를 TIMER — 전위, 면역조절, 대사, 효소분해, 다양성 감소 — 다섯 틀로 정리했습니다. 미생물은 암의 배경이 아니라 치료의 변수라는 선언이었습니다.",
+          tags: [["장내 미생물", "t-teal"], ["항암제 내성", "t-teal"], ["면역치료", "t-teal"]],
+          papers: ["Hekmatshoar 외, Life Sciences 2019"]
+        },
+        {
+          id: "sci2021", when: "2021", what: "분야 전체의 지도가 그려지다", hint: "Sepich-Poore 외, Science — 대표 중의 대표",
+          kind: "paper",
+          body: "기준점입니다. 1868년부터의 역사, 장내 미생물–면역 기전, 종양 내 세균, 진단, 그리고 식이·분변이식·공학 세균 같은 조절 전략까지, 분야 전체를 한 장의 지도로 그렸습니다. 이후의 갈래들은 대부분 이 지도에서 뻗어 나갑니다. 저자 면면 — Knight, Wargo, Straussman, Zitvogel — 자체가 각 거점의 지도이기도 합니다.",
+          tags: [["장내 미생물", "t-teal"], ["종양 내 세균", "t-teal"], ["진단", "t-teal"], ["공학 세균", "t-teal"]],
+          papers: ["Sepich-Poore 외, Science 2021"]
+        },
+        {
+          id: "cell2022", when: "2022", what: "시야가 진균으로 넓어지다", hint: "Narunsky-Haziza 외, Cell — 35개 암종 범암종 분석",
+          kind: "paper",
+          body: "세균만으로는 부족했습니다. 35개 암종, 17,401개 샘플을 분석해 암종마다 다른 진균 생태계가 종양 안에 있고, 세균·면역과 서로 작용하며 예후와도 닿아 있음을 보였습니다. 마이코바이옴(진균총)이라는 새 갈래가 열린 지점입니다.",
+          tags: [["진균 · 마이코바이옴", "t-teal"], ["진단", "t-teal"], ["면역치료", "t-teal"]],
+          papers: ["Narunsky-Haziza 외, Cell 2022"]
+        },
+        {
+          id: "nrc2024", when: "2024", what: "진균 논의가 정리 단계로", hint: "Galloway-Peña 외, Nature Reviews Cancer 관점 글",
+          kind: "paper",
+          body: "진균과 암의 연결이 유행을 넘어 정리 단계에 들어섰음을 보여주는 관점 글입니다. MD Anderson의 McAllister가 공저자로 등장하는데, 이는 2021년 리뷰의 Wargo와 같은 연구소 라인입니다. 계보를 따라 아이디어가 이동한 자리가 그대로 보입니다.",
+          tags: [["진균 · 마이코바이옴", "t-teal"], ["계보 · MD Anderson", "t-gold"]],
+          papers: ["Galloway-Peña 외, Nature Reviews Cancer 2024"]
+        },
+        {
+          id: "peng2026", when: "2026", what: "진균을 치료에 쓰는 단계로", hint: "Peng 외, Mycology — 상하이 자오퉁대",
+          kind: "paper",
+          body: "물줄기의 가장 최신 끝입니다. 진균이 종양 안에 “있다”를 넘어, 진균과 그 대사산물로 항암 면역치료를 돕고 치료 저항성을 줄이는 전략 — 항진균제, 진균 유래 펩타이드, 분변이식 — 을 다룹니다. 거점도 새로 생겼습니다. 저자 전원이 상하이 자오퉁대학교 소속입니다.",
+          tags: [["진균 · 마이코바이옴", "t-teal"], ["면역치료", "t-teal"], ["분변이식", "t-teal"], ["중국", "t-gold"]],
+          papers: ["Peng 외, Mycology 2026"]
+        },
+        {
+          id: "now", when: "지금 ~", what: "병원도 같은 흐름, 그리고 AI 시대", hint: "내성 극복 · 용량 감소 · 공학 세균",
+          kind: "community",
+          body: "병원 쪽도 같은 방향으로 움직입니다. 마이크로바이옴으로 치료 내성을 극복하고, 항암제 용량을 줄이고, 공학 세균을 치료에 쓰는 시도가 이어집니다. 커뮤니티가 먼저 적용해 온 개념과 병원의 방향이 만나는 것입니다. 정보화 시대가 용도 변경 약물을 빛나게 했다면, AI 시대는 미생물과의 관계를 더 깊이 파게 해줍니다 — 흐름을 먼저 읽어 둔 쪽이 새 기술과 약을 먼저 자기 것으로 만들 수 있습니다.",
+          tags: [["항암제 내성", "t-teal"], ["공학 세균", "t-teal"], ["AI 시대", "t-rust"]],
+          papers: []
+        }
+      ];
+
+      var PAPERS = [
+        {
+          id: "hek2019", year: 2019, kind: "", journal: "Life Sciences",
+          title: "종양·장내 미생물이 암 치료에 미치는 영향 — 이로울까, 해로울까",
+          titleEn: "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
+          authors: "Hekmatshoar 외",
+          sum: "항암제·방사선·면역치료의 성적을 미생물이 어떻게 바꾸는지를 TIMER(전위·면역조절·대사·효소분해·다양성 감소) 틀로 정리한 리뷰. 흐름의 출발점에 놓이는 논문입니다.",
+          topics: ["장내 미생물", "종양 내 세균", "항암제 내성", "면역치료"],
+          cancers: ["전 암종 공통"], country: "이란 · 터키", era: "hek2019", link: "https://doi.org/10.1016/j.lfs.2019.116680", briefing: "briefings/2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html"
+        },
+        {
+          id: "sci2021", year: 2021, kind: "", journal: "Science",
+          title: "미생물군집과 인간의 암",
+          titleEn: "The microbiome and human cancer",
+          authors: "Sepich-Poore · Zitvogel · Straussman · Hasty · Wargo · Knight",
+          sum: "분야 전체의 지도이자 기준점. 역사부터 장내 미생물–면역 기전, 종양 내 세균, 진단, 식이·분변이식·공학 세균 같은 조절 전략까지 한 편에 담았습니다.",
+          topics: ["장내 미생물", "종양 내 세균", "진단", "분변이식", "공학 세균", "식이"],
+          cancers: ["범암종"], country: "미국 · 프랑스 · 이스라엘", era: "sci2021",
+          link: "https://doi.org/10.1126/science.abc4552", briefing: "briefings/2021-03-26_sepich-poore_microbiome-human-cancer.html"
+        },
+        {
+          id: "cell2022", year: 2022, kind: "", journal: "Cell",
+          title: "범암종 분석이 밝힌 암종별 진균 생태계와 세균과의 상호작용",
+          titleEn: "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+          authors: "Narunsky-Haziza · Sepich-Poore · Livyatan 외 (책임: Knight · Straussman)",
+          sum: "35개 암종, 17,401개 샘플에서 암종마다 다른 종양 진균 생태계를 확인했습니다. 세균에서 진균으로 시야가 넓어진 전환점입니다.",
+          topics: ["진균 · 마이코바이옴", "종양 내 세균", "진단", "면역치료"],
+          cancers: ["범암종 (35개 암종)"], country: "미국 · 이스라엘", era: "cell2022", link: "https://doi.org/10.1016/j.cell.2022.09.005", briefing: "briefings/2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html"
+        },
+        {
+          id: "nrc2024", year: 2024, kind: "", journal: "Nature Reviews Cancer",
+          title: "암과 진균",
+          titleEn: "Fungi in cancer",
+          authors: "Galloway-Peña · Iliev · McAllister",
+          sum: "마이코바이옴과 암의 연결을 정리한 관점 글. MD Anderson의 McAllister가 공저자로, MD Anderson 동료 라인이 진균 논의로 이어지는 자리가 보입니다.",
+          topics: ["진균 · 마이코바이옴"],
+          cancers: ["범암종"], country: "미국", era: "nrc2024", link: "https://doi.org/10.1038/s41568-024-00665-y", briefing: "briefings/2024-02-12_galloway-pena_fungi-in-cancer.html"
+        },
+        {
+          id: "peng2026", year: 2026, kind: "", journal: "Mycology",
+          title: "숨겨진 마이코바이옴 — 항암 면역치료에서 떠오르는 역할",
+          titleEn: "The hidden mycobiome: emerging role in anticancer immunotherapy",
+          authors: "Peng Ze-Chang 외 (책임: Ning-Ning Liu) · 상하이 자오퉁대학교",
+          sum: "진균과 그 대사산물이 종양 미세환경과 면역에 작용해 항암 면역력을 높이고 치료 저항성을 줄일 수 있다는 리뷰. 항진균제·진균 유래 펩타이드·분변이식 전략과 안전성·표준화 과제를 함께 짚습니다.",
+          topics: ["진균 · 마이코바이옴", "면역치료", "분변이식", "대사체"],
+          cancers: ["범암종"], country: "중국", era: "peng2026",
+          link: "https://www.tandfonline.com/doi/full/10.1080/21501203.2026.2640728", briefing: "briefings/2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html"
+        },
+        {
+          id: "cafe2026", year: 2026, kind: "community", journal: "커뮤니티 글 · 히포크라테스의 친구들",
+          title: "[딴짓거리] 암을 바라보는 관점의 변천사와 커뮤니티 복용법의 현재 위치와 앞으로 나갈 방향",
+          titleEn: "",
+          authors: "꿈많은사람2 (2025-08-03)",
+          sum: "이 지도의 틀 자체인 글입니다. 체세포 변이 이론의 지배와 균열, 미생물의 귀환, 세포 억제 이론, 그리고 2018년부터의 커뮤니티 복용법이 그 흐름 위에 있음을 정리했습니다.",
+          topics: ["용도 변경 약물", "종양 내 세균", "진균 · 마이코바이옴"],
+          cancers: ["전 암종 공통"], country: "한국 (커뮤니티)", era: "lintern", link: "https://cafe.naver.com/friendsofhippocrates/19657", briefing: "briefings/2025-08-03_david_paradigm-shift-cancer-flow.html"
+        },
+        {
+          id: "verma2026", year: 2026, kind: "candidate", journal: "Frontiers in Immunology (에디토리얼)",
+          title: "마이크로바이옴이 항암 치료를 조절한다? — 후보 노트",
+          titleEn: "Microbiome-driven modulation of cancer therapies: insights into chemotherapy, immunotherapy, and metabolomic approaches",
+          authors: "Vivek Verma · Leena Hilakivi-Clarke",
+          sum: "후보 노트 — 구글 스칼라 알림만으로 작성했습니다. 마이크로바이옴이 화학요법·면역치료·대사체 접근법에 어떻게 영향을 미치는지 다룬 에디토리얼입니다. 전문은 아직 읽지 않았습니다.",
+          topics: ["면역치료", "대사체", "항암제 내성"],
+          cancers: ["전 암종 공통"], country: "", era: "peng2026",
+          link: "https://doi.org/10.3389/fimmu.2026.2060401", briefing: "briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html"
+        },
+        {
+          id: "wang2027", year: 2027, kind: "candidate", journal: "TrAC Trends in Analytical Chemistry",
+          title: "백금 항암제 내성과 마이크로바이옴 — 후보 노트",
+          titleEn: "Decentralized Biosensing of the Chemotherapy–Microbiome Axis in Platinum Resistance and Its Reversal by Smart Nanomedicine",
+          authors: "Zhe Wang · Bo Shao",
+          sum: "후보 노트 — 구글 스칼라 알림만으로 작성했습니다. 백금 항암제 내성에서 화학요법–마이크로바이옴 축을 바이오센싱으로 읽고 스마트 나노의학으로 되돌리는 내용을 다룬다고 합니다. 전문은 아직 읽지 않았습니다.",
+          topics: ["항암제 내성", "장내 미생물"],
+          cancers: ["백금 항암제 사용 암종"], country: "", era: "peng2026",
+          link: "https://doi.org/10.1016/j.trac.2026.119319", briefing: "briefings/2027-02-01_wang_chemotherapy-microbiome-platinum-resistance.html"
+        }
+      ];
+
+      var TOPICS = [
+        { name: "장내 미생물", x: 130, y: 90, r: 44 },
+        { name: "종양 내 세균", x: 330, y: 70, r: 46 },
+        { name: "진균 · 마이코바이옴", x: 545, y: 95, r: 52, core: true },
+        { name: "면역치료", x: 590, y: 265, r: 46 },
+        { name: "항암제 내성", x: 385, y: 235, r: 44 },
+        { name: "대사체", x: 480, y: 385, r: 36 },
+        { name: "분변이식", x: 265, y: 375, r: 38 },
+        { name: "공학 세균", x: 105, y: 255, r: 38 },
+        { name: "진단", x: 640, y: 400, r: 32 },
+        { name: "식이", x: 90, y: 395, r: 30 },
+        { name: "용도 변경 약물", x: 225, y: 180, r: 42 }
+      ];
+      var EDGES = [
+        ["장내 미생물", "종양 내 세균"], ["장내 미생물", "면역치료"], ["장내 미생물", "항암제 내성"],
+        ["장내 미생물", "분변이식"], ["장내 미생물", "식이"], ["장내 미생물", "용도 변경 약물"],
+        ["종양 내 세균", "진균 · 마이코바이옴"], ["종양 내 세균", "진단"], ["종양 내 세균", "공학 세균"],
+        ["진균 · 마이코바이옴", "면역치료"], ["진균 · 마이코바이옴", "진단"], ["진균 · 마이코바이옴", "대사체"],
+        ["면역치료", "항암제 내성"], ["면역치료", "대사체"],
+        ["항암제 내성", "대사체"], ["항암제 내성", "용도 변경 약물"],
+        ["분변이식", "면역치료"], ["분변이식", "대사체"],
+        ["공학 세균", "항암제 내성"], ["용도 변경 약물", "종양 내 세균"]
+      ];
+
+      /* ================= 상태 ================= */
+      var state = { topic: "", country: "", q: "" };
+
+      /* ================= 흐름 지도 ================= */
+      var timelineEl = document.getElementById("timeline");
+      var detailEl = document.getElementById("detail");
+      var activeEra = "sci2021";
+
+      function renderTimeline() {
+        timelineEl.innerHTML = "";
+        ERAS.forEach(function (e) {
+          var div = document.createElement("div");
+          div.className = "era" + (e.kind ? " " + e.kind : "") + (e.id === activeEra ? " active" : "");
+          div.setAttribute("role", "listitem");
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("aria-pressed", e.id === activeEra ? "true" : "false");
+          btn.innerHTML = '<span class="when"></span><span class="what"></span><span class="hint"></span>';
+          btn.querySelector(".when").textContent = e.when;
+          btn.querySelector(".what").textContent = e.what;
+          btn.querySelector(".hint").textContent = e.hint;
+          btn.addEventListener("click", function () {
+            activeEra = e.id;
+            renderTimeline();
+            renderDetail();
+          });
+          var dot = document.createElement("span");
+          dot.className = "dot";
+          dot.setAttribute("aria-hidden", "true");
+          div.appendChild(dot);
+          div.appendChild(btn);
+          timelineEl.appendChild(div);
+        });
+      }
+
+      function renderDetail() {
+        var e = null;
+        ERAS.forEach(function (x) { if (x.id === activeEra) e = x; });
+        if (!e) return;
+        var html = '<p class="d-when"></p><h3></h3><p class="d-body"></p><div class="d-tags"></div>';
+        detailEl.innerHTML = html;
+        detailEl.querySelector(".d-when").textContent = e.when;
+        detailEl.querySelector("h3").textContent = e.what;
+        detailEl.querySelector(".d-body").textContent = e.body;
+        var tagBox = detailEl.querySelector(".d-tags");
+        e.tags.forEach(function (t) {
+          var s = document.createElement("span");
+          s.className = "tag " + t[1];
+          s.textContent = t[0];
+          tagBox.appendChild(s);
+        });
+        if (e.papers.length) {
+          var box = document.createElement("div");
+          box.className = "d-papers";
+          var lbl = document.createElement("div");
+          lbl.className = "lbl";
+          lbl.textContent = "이 지점의 자료";
+          box.appendChild(lbl);
+          e.papers.forEach(function (p) {
+            var d = document.createElement("div");
+            d.className = "item";
+            d.textContent = "· " + p;
+            box.appendChild(d);
+          });
+          detailEl.appendChild(box);
+        }
+      }
+
+      /* ================= 주제 관계 지도 ================= */
+      var topicByName = {};
+      TOPICS.forEach(function (t) { topicByName[t.name] = t; });
+
+      function neighbors(name) {
+        var set = {};
+        EDGES.forEach(function (ed) {
+          if (ed[0] === name) set[ed[1]] = true;
+          if (ed[1] === name) set[ed[0]] = true;
+        });
+        return set;
+      }
+
+      function renderNet() {
+        var svg = document.getElementById("net");
+        var NS = "http://www.w3.org/2000/svg";
+        svg.innerHTML = "";
+        EDGES.forEach(function (ed) {
+          var a = topicByName[ed[0]], b = topicByName[ed[1]];
+          var line = document.createElementNS(NS, "line");
+          line.setAttribute("x1", a.x); line.setAttribute("y1", a.y);
+          line.setAttribute("x2", b.x); line.setAttribute("y2", b.y);
+          line.setAttribute("class", "net-edge");
+          line.setAttribute("data-a", ed[0]); line.setAttribute("data-b", ed[1]);
+          svg.appendChild(line);
+        });
+        TOPICS.forEach(function (t) {
+          var g = document.createElementNS(NS, "g");
+          g.setAttribute("class", "net-node" + (t.core ? " core" : ""));
+          g.setAttribute("data-topic", t.name);
+          g.setAttribute("tabindex", "0");
+          g.setAttribute("role", "button");
+          g.setAttribute("aria-label", "주제: " + t.name);
+          var c = document.createElementNS(NS, "circle");
+          c.setAttribute("cx", t.x); c.setAttribute("cy", t.y); c.setAttribute("r", t.r);
+          g.appendChild(c);
+          var lines = t.name.split(" · ");
+          lines.forEach(function (ln, i) {
+            var tx = document.createElementNS(NS, "text");
+            tx.setAttribute("x", t.x);
+            tx.setAttribute("y", t.y + (lines.length > 1 ? (i === 0 ? -3 : 15) : 5));
+            tx.setAttribute("text-anchor", "middle");
+            tx.setAttribute("font-size", t.r >= 44 ? "15" : "13.5");
+            tx.textContent = ln;
+            g.appendChild(tx);
+          });
+          g.addEventListener("click", function () { toggleTopic(t.name); });
+          g.addEventListener("keydown", function (ev) {
+            if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggleTopic(t.name); }
+          });
+          svg.appendChild(g);
+        });
+        paintNet();
+      }
+
+      function paintNet() {
+        var svg = document.getElementById("net");
+        var nb = state.topic ? neighbors(state.topic) : null;
+        var nodes = svg.querySelectorAll(".net-node");
+        for (var i = 0; i < nodes.length; i++) {
+          var name = nodes[i].getAttribute("data-topic");
+          nodes[i].classList.remove("dim", "lit");
+          if (state.topic) {
+            if (name === state.topic) nodes[i].classList.add("lit");
+            else if (!nb[name]) nodes[i].classList.add("dim");
+          }
+        }
+        var edges = svg.querySelectorAll(".net-edge");
+        for (var j = 0; j < edges.length; j++) {
+          var a = edges[j].getAttribute("data-a"), b = edges[j].getAttribute("data-b");
+          edges[j].classList.remove("dim", "lit");
+          if (state.topic) {
+            if (a === state.topic || b === state.topic) edges[j].classList.add("lit");
+            else edges[j].classList.add("dim");
+          }
+        }
+        var chips = document.getElementById("topicChips").querySelectorAll(".chip");
+        for (var k = 0; k < chips.length; k++) {
+          chips[k].classList.toggle("on", chips[k].getAttribute("data-topic") === state.topic);
+        }
+      }
+
+      function toggleTopic(name) {
+        state.topic = (state.topic === name) ? "" : name;
+        paintNet();
+        renderCards();
+      }
+
+      function renderTopicChips() {
+        var box = document.getElementById("topicChips");
+        box.innerHTML = "";
+        var all = document.createElement("button");
+        all.type = "button";
+        all.className = "chip" + (state.topic === "" ? " on" : "");
+        all.textContent = "전체 주제";
+        all.setAttribute("data-topic", "");
+        all.addEventListener("click", function () { state.topic = ""; paintNet(); renderCards(); syncAllChip(); });
+        box.appendChild(all);
+        TOPICS.forEach(function (t) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "chip";
+          b.textContent = t.name;
+          b.setAttribute("data-topic", t.name);
+          b.addEventListener("click", function () { toggleTopic(t.name); syncAllChip(); });
+          box.appendChild(b);
+        });
+      }
+      function syncAllChip() {
+        var first = document.getElementById("topicChips").querySelector(".chip");
+        if (first) first.classList.toggle("on", state.topic === "");
+      }
+
+      /* ================= 나라 칩 ================= */
+      function renderCountryChips() {
+        var box = document.getElementById("countryChips");
+        box.innerHTML = "";
+        var countries = [];
+        PAPERS.forEach(function (p) {
+          if (p.country && countries.indexOf(p.country) === -1) countries.push(p.country);
+        });
+        var all = document.createElement("button");
+        all.type = "button";
+        all.className = "chip" + (state.country === "" ? " on" : "");
+        all.textContent = "전체 나라";
+        all.addEventListener("click", function () { state.country = ""; renderCountryChips(); renderCards(); });
+        box.appendChild(all);
+        countries.forEach(function (c) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "chip" + (state.country === c ? " on" : "");
+          b.textContent = c;
+          b.addEventListener("click", function () {
+            state.country = (state.country === c) ? "" : c;
+            renderCountryChips(); renderCards();
+          });
+          box.appendChild(b);
+        });
+      }
+
+      /* ================= 논문 카드 ================= */
+      function matches(p) {
+        if (state.topic && p.topics.indexOf(state.topic) === -1) return false;
+        if (state.country && p.country !== state.country) return false;
+        if (state.q) {
+          var hay = (p.title + " " + p.titleEn + " " + p.authors + " " + p.journal + " " + p.sum + " " +
+            p.topics.join(" ") + " " + p.cancers.join(" ") + " " + p.country + " " + p.year).toLowerCase();
+          if (hay.indexOf(state.q.toLowerCase()) === -1) return false;
+        }
+        return true;
+      }
+
+      function renderCards() {
+        var box = document.getElementById("cards");
+        box.innerHTML = "";
+        var shown = PAPERS.filter(matches);
+        document.getElementById("countLine").textContent =
+          "총 " + PAPERS.length + "건 중 " + shown.length + "건 표시" +
+          (state.topic ? " · 주제: " + state.topic : "") +
+          (state.country ? " · 나라: " + state.country : "") +
+          (state.q ? " · 검색: “" + state.q + "”" : "");
+        if (!shown.length) {
+          var empty = document.createElement("div");
+          empty.className = "empty";
+          empty.textContent = "조건에 맞는 자료가 없습니다. 검색어나 걸러보기를 바꿔 보세요.";
+          box.appendChild(empty);
+          return;
+        }
+        shown.forEach(function (p) {
+          var card = document.createElement("article");
+          card.className = "card" + (p.kind === "community" ? " community" : "");
+          var top = document.createElement("div");
+          top.className = "c-top";
+          var y = document.createElement("span"); y.className = "year"; y.textContent = p.year;
+          var j = document.createElement("span"); j.className = "journal"; j.textContent = p.journal;
+          top.appendChild(y); top.appendChild(j);
+          card.appendChild(top);
+          var h = document.createElement("h3"); h.textContent = p.title;
+          card.appendChild(h);
+          if (p.titleEn) {
+            var en = document.createElement("p"); en.className = "authors"; en.textContent = p.titleEn;
+            card.appendChild(en);
+          }
+          var au = document.createElement("p"); au.className = "authors"; au.textContent = p.authors;
+          card.appendChild(au);
+          var sm = document.createElement("p"); sm.className = "sum"; sm.textContent = p.sum;
+          card.appendChild(sm);
+          var tg = document.createElement("div");
+          p.topics.forEach(function (t) {
+            var s = document.createElement("span");
+            s.className = "tag" + (state.topic === t ? " t-teal" : "");
+            s.textContent = t;
+            tg.appendChild(s);
+          });
+          card.appendChild(tg);
+          var meta = document.createElement("div");
+          meta.className = "meta";
+          meta.textContent = "암종: " + p.cancers.join(", ") + (p.country ? " · 나라: " + p.country : "");
+          card.appendChild(meta);
+          if (p.link) {
+            var lk = document.createElement("div");
+            lk.className = "orig";
+            var a = document.createElement("a");
+            a.href = p.link; a.target = "_blank"; a.rel = "noopener";
+            a.textContent = "원문 보기 →";
+            lk.appendChild(a);
+            card.appendChild(lk);
+          }
+          if (p.briefing) {
+            var br = document.createElement("div");
+            br.className = "orig";
+            var ba = document.createElement("a");
+            ba.href = p.briefing;
+            ba.textContent = "브리핑 읽기 →";
+            br.appendChild(ba);
+            card.appendChild(br);
+          }
+          box.appendChild(card);
+        });
+      }
+
+      document.getElementById("q").addEventListener("input", function (ev) {
+        state.q = ev.target.value.trim();
+        renderCards();
+      });
+
+      /* ================= 시작 ================= */
+      renderTimeline();
+      renderDetail();
+      renderNet();
+      renderTopicChips();
+      renderCountryChips();
+      renderCards();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>암 속의 진균 — 마이크로바이옴과 암 브리핑 | Galloway-Peña 2024</title>
+<meta name="description" content="종양 속 진균(마이코바이옴)은 암과 어떻게 연결될까? Nature Reviews Cancer 2024 관점 논문을 쉽게 정리한 3분 브리핑.">
+<meta name="keywords" content="마이크로바이옴, 진균, 마이코바이옴, 종양 진균, 암 진단, 미국, MD Anderson, McAllister">
+<style>
+* { box-sizing: border-box;}
+body { margin: 0; font-family: -apple-system, "Noto Sans KR", "Malgun Gothic", sans-serif; background: #f7f5f0; color: #222; line-height: 1.75; font-size: 16px;}
+body.large-text { font-size: 19px;}
+.wrap { max-width: 680px; margin: 0 auto; padding: 20px 18px 48px;}
+.badge { display: inline-block; background: #6b4fa1; color: #fff; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px;}
+h1 { font-size: 26px; line-height: 1.35; margin: 14px 0 6px;}
+body.large-text h1 { font-size: 30px;}
+.sub { color: #555; font-size: 14px; margin: 0 0 16px;}
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 20px;}
+.toolbar button { border: 1px solid #6b4fa1; background: #fff; color: #6b4fa1; font-weight: 700; border-radius: 999px; padding: 8px 14px; font-size: 14px; cursor: pointer;}
+.toolbar button:hover { background: #6b4fa1; color: #fff;}
+.card { background: #fff; border-radius: 14px; padding: 18px; margin: 16px 0; box-shadow: 0 1px 4px rgba(0,0,0,.07);}
+.card h2 { font-size: 19px; margin: 0 0 10px; color: #4a2f7a;}
+body.large-text.card h2 { font-size: 22px;}
+.card h3 { font-size: 16px; margin: 14px 0 4px;}
+.summary-box { background: #efe8fa; border-left: 5px solid #6b4fa1;}
+.summary-box p { margin: 6px 0;}
+.warn-box { background: #fff4e5; border-left: 5px solid #d98a00;}
+.ai-tag { display: inline-block; background: #e8f4fd; color: #0b5fa5; font-size: 12px; font-weight: 700; border: 1px solid #0b5fa5; border-radius: 6px; padding: 1px 6px; margin-right: 4px; vertical-align: middle;}
+.num { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: #6b4fa1; color: #fff; font-weight: 700; font-size: 14px; align-items: center; justify-content: center; margin-right: 6px;}
+.bar-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 14px;}
+.bar-label { width: 64px; flex-shrink: 0;}
+.bar-track { flex: 1; height: 20px; background: #eee; border-radius: 999px; overflow: hidden;}
+.bar-fill-b { height: 100%; width: 96%; background: #4a90d9;}
+.bar-fill-f { height: 100%; width: 4%; background: #8e44ad;}
+.bar-val { width: 40px; text-align: right; font-weight: 700;}
+.caption { font-size: 13px; color: #666; margin-top: 8px;}
+.flow { width: 100%; height: auto;}
+.orig-link { display: block; text-align: center; background: #6b4fa1; color: #fff; font-weight: 700; text-decoration: none; border-radius: 12px; padding: 13px; margin: 18px 0;}
+.orig-link:hover { background: #573d87;}
+ul, ol { padding-left: 20px; margin: 8px 0;}
+li { margin: 6px 0;}
+.source { font-size: 13px; color: #666;}
+.q { background: #f0f7ef; border-left: 5px solid #4a8c4a;}
+footer { font-size: 13px; color: #777; margin-top: 24px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<span class="badge">마이크로바이옴과 암 시리즈</span>
+<h1>🍄 암 속의 진균 — 종양에도 곰팡이가 산다?</h1>
+<p class="sub">Galloway-Peña, Iliev, McAllister · <em>Nature Reviews Cancer</em> 2024년 5월호 (온라인 공개 2024년 2월 12일) · Viewpoint(전문가 견해)</p>
+
+<div class="toolbar">
+<button type="button" onclick="document.body.classList.toggle('large-text'); this.textContent = document.body.classList.contains('large-text')? '🔎 글자 작게': '🔎 글자 크게';">🔎 글자 크게</button>
+<button type="button" onclick="copySummary()">📋 30초 요약 복사</button>
+</div>
+
+<a class="orig-link" href="https://doi.org/10.1038/s41568-024-00665-y" target="_blank" rel="noopener">📄 원문 보기 — Nature Reviews Cancer (DOI 링크)</a>
+
+<div class="card summary-box" id="summary-box">
+<h2>⏱️ 30초 요약</h2>
+<p>암 조직 안에는 세균뿐 아니라 <strong>진균(곰팡이·효모)</strong>도 아주 소량 존재한다는 연구가 쌓이고 있습니다. 대장암·위암에서는 <strong>칸디다(Candida)</strong>, 췌장암에서는 <strong>말라세지아(Malassezia)</strong> 같은 특정 진균이 자주 보고됐습니다.</p>
+<p>하지만 아직은 <strong>“연관성이 보인다”는 단계</strong>입니다. 진균이 암을 일으키는지, 암 치료에 쓸 수 있는지는 아직 증명되지 않았고, 검출 자체도 오염과 구분하기 어려워 조심스럽게 해석해야 합니다.</p>
+</div>
+
+<div class="card">
+<h2>💡 왜 회원들이 알아야 할까요?</h2>
+<p>지금까지 “장내 미생물과 암” 이야기는 대부분 <strong>세균</strong> 중심이었습니다. 그런데 종양 조직을 유전자로 분석해보니 <strong>진균 DNA도 함께 발견</strong>되는 것입니다. 진균이 암의 종류마다 다르게 나타난다면, 언젠가는 <strong>진단 표지자</strong>나 <strong>치료의 새로운 표적</strong>이 될 수도 있습니다.</p>
+<p>특히 이 글의 저자 중 한 명인 <strong>플로렌시아 맥앨리스터(Florencia McAllister) 박사는 미국 MD Anderson 암센터</strong> 소속으로, 종양 미생물 연구의 중심에 있는 연구자입니다. <span class="ai-tag">AI 판단</span>이 글은 “새로운 가능성”을 소개하는 것이지, “곰팡이가 암의 원인”이라거나 “항진균제가 암 치료제”라는 뜻이 아닙니다. 아직은 연구의 문이 열린 단계로 이해하는 것이 맞습니다.</p>
+</div>
+
+<div class="card">
+<h2>🔑 핵심 3가지</h2>
+
+<h3><span class="num">1</span>암 종류마다 다른 진균이 보인다</h3>
+<p>대장암·위암 주변 점막에서는 <strong>칸디다 알비칸스(<em>Candida albicans</em>)를 비롯한 여러 칸디다 종</strong>이 확인됐고, 췌장암에서는 <strong>말라세지아</strong>가 풍부하게 보고됐습니다. 저자들은 종양마다 환경(pH, 산소, 점막 미생물)이 달라서 진균 구성도 달라질 수 있다고 봅니다.</p>
+
+<h3><span class="num">2</span>진균은 세균보다 훨씬 적다 — 그래서 검출이 어렵다</h3>
+<p>종양 미생물 연구 두 건을 종합하면, 종양 내 미생물의 평균 상대 풍부도는 <strong>세균 약 96%, 진균 약 4%</strong>였습니다(게놈 크기 보정 기준). 양이 워낙 적다 보니 <strong>오염(false positive)과 진짜 신호를 가려내는 일</strong>이 핵심 과제입니다. 실제로 먹은 음식에서 온 효모(<em>Saccharomyces cerevisiae</em> 등)나 심지어 식용 버섯 DNA가 검출된 적도 있어, 연구팀이 엄격한 품질관리로 걸러냈다고 합니다.</p>
+<div class="bar-row"><span class="bar-label">세균</span><div class="bar-track"><div class="bar-fill-b"></div></div><span class="bar-val">96%</span></div>
+<div class="bar-row"><span class="bar-label">진균</span><div class="bar-track"><div class="bar-fill-f"></div></div><span class="bar-val">4%</span></div>
+<p class="caption">종양 미생물 내 평균 상대 풍부도 (Narunsky-Haziza 2022; Dohlman 2022 종합, 원문 인용)</p>
+
+<h3><span class="num">3</span>인과관계는 아직 증명되지 않았다 — 동물실험에서만 단서가 있다</h3>
+<p>췌장암 쥐 실험에서는 종양 내 진균이 <strong>IL-33 분비를 늘려 암 진행을 촉진</strong>하거나, 말라세지아가 <strong>보체(complement) 경로를 활성화</strong>한다는 결과가 나왔습니다. 또 유방암·흑색종 쥐 모델에서는 <strong>방사선 치료 후 면역 반응이 장내 세균과 진균의 균형에 영향</strong>을 받았습니다. 하지만 저자들은 한결같이 “사람에서는 아직 인과관계를 말할 단계가 아니다”라고 강조합니다.</p>
+
+<svg class="flow" viewBox="0 0 640 250" role="img" aria-label="연구의 흐름도: 종양 내 진균 발견, 오염 검증, 연관성 확인, 동물모델 인과관계 규명, 미래 임상 활용">
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#6b4fa1"/></marker>
+</defs>
+<rect x="10" y="20" width="110" height="56" rx="10" fill="#efe8fa" stroke="#6b4fa1" stroke-width="2"/>
+<text x="65" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">종양 내 진균</text>
+<text x="65" y="63" text-anchor="middle" font-size="13" fill="#333">발견</text>
+<line x1="120" y1="48" x2="145" y2="48" stroke="#6b4fa1" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="145" y="20" width="110" height="56" rx="10" fill="#fff4e5" stroke="#d98a00" stroke-width="2"/>
+<text x="200" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">오염 검증</text>
+<text x="200" y="63" text-anchor="middle" font-size="13" fill="#333">(가짜 신호 제거)</text>
+<line x1="255" y1="48" x2="280" y2="48" stroke="#6b4fa1" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="280" y="20" width="110" height="56" rx="10" fill="#efe8fa" stroke="#6b4fa1" stroke-width="2"/>
+<text x="335" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">암 종류별</text>
+<text x="335" y="63" text-anchor="middle" font-size="13" fill="#333">연관성 확인</text>
+<line x1="390" y1="48" x2="415" y2="48" stroke="#6b4fa1" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="415" y="20" width="110" height="56" rx="10" fill="#efe8fa" stroke="#6b4fa1" stroke-width="2"/>
+<text x="470" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">동물모델로</text>
+<text x="470" y="63" text-anchor="middle" font-size="13" fill="#333">인과관계 규명</text>
+<line x1="525" y1="48" x2="550" y2="48" stroke="#6b4fa1" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="550" y="20" width="80" height="56" rx="10" fill="#e8f4fd" stroke="#0b5fa5" stroke-width="2"/>
+<text x="590" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">미래</text>
+<text x="590" y="63" text-anchor="middle" font-size="13" fill="#333">임상 활용</text>
+<text x="320" y="120" text-anchor="middle" font-size="14" font-weight="bold" fill="#4a2f7a">지금 우리는 어디쯤? ── 2~3단계 (연관성 확인 중)</text>
+<rect x="60" y="140" width="520" height="14" rx="7" fill="#eee"/>
+<rect x="60" y="140" width="210" height="14" rx="7" fill="#6b4fa1"/>
+<text x="60" y="180" font-size="12" fill="#666">발견</text>
+<text x="215" y="180" font-size="12" fill="#666">오염 검증</text>
+<text x="370" y="180" font-size="12" fill="#666">인과관계 규명</text>
+<text x="510" y="180" font-size="12" fill="#666">임상 활용</text>
+<text x="320" y="215" text-anchor="middle" font-size="12" fill="#888">※ 이 흐름도는 원문 내용을 바탕으로 한 AI 정리입니다. <tspan font-weight="bold">AI 판단</tspan> 표시 구간은 해석을 돕기 위한 요약입니다.</text>
+</svg>
+<p class="caption"><span class="ai-tag">AI 판단</span>위 흐름도는 원문의 논의 순서를 쉽게 그린 것으로, “임상 활용” 단계는 아직 도달하지 못한 미래 목표입니다.</p>
+</div>
+
+<div class="card warn-box">
+<h2>⚠️ 주의할 점 / 근거 수준</h2>
+<ul>
+<li><strong>이 글은 Viewpoint(전문가 견해)입니다.</strong> 새로운 실험 결과가 아니라, 세 명의 전문가가 기존 연구를 해석하고 앞으로의 과제를 논한 글입니다.</li>
+<li><strong>증거는 아직 초기 단계입니다.</strong> 대부분이 “연관성” 수준이며, 사람에서 진균이 암을 일으킨다는 인과관계는 증명되지 않았습니다.</li>
+<li><strong>오염 문제가 큽니다.</strong> 진균의 양이 극히 적어 시약·환경·음식에서 온 DNA가 진짜 신호로 오인될 수 있습니다. 말라세지아는 어떤 분석에서는 가장 흔한 오염원으로 지적되기도 했습니다.</li>
+<li><strong>항진균제·프로바이오틱스 등을 암 치료로 쓰는 것은 아직 연구 단계입니다.</strong> 이 글은 가능성을 논할 뿐, 특정 약이나 용량, 복용법을 제시하지 않습니다. <span class="ai-tag">AI 판단</span>회원분들께서는 항진균제나 관련 보조제를 임의로 복용하지 마시고, 주치의와 상의하시기 바랍니다.</li>
+</ul>
+</div>
+
+<div class="card q">
+<h2>💬 함께 생각해 볼 질문</h2>
+<ol>
+<li>종양 속 진균이 암 종류마다 다르다면, 앞으로 암 진단에 어떻게 활용될 수 있을까요?</li>
+<li>“연관성”과 “인과관계”의 차이를 회원분들은 어떻게 이해하고 계신가요? 진균 연구에서 무엇이 더 필요할까요?</li>
+<li>장내 진균(장 마이코바이옴)과 종양 내 진균 중, 어느 쪽이 치료에 더 중요할 것 같나요? 그 이유는 무엇일까요?</li>
+</ol>
+</div>
+
+<a class="orig-link" href="https://doi.org/10.1038/s41568-024-00665-y" target="_blank" rel="noopener">📄 원문 보기 — Nature Reviews Cancer (DOI 링크)</a>
+
+<p class="source">출처: Galloway-Peña JR, Iliev ID, McAllister F. “Fungi in cancer.” <em>Nature Reviews Cancer</em> 2024;24(5):295–298. DOI: 10.1038/s41568-024-00665-y. 저자 소속: Galloway-Peña — Texas A&amp;M University; Iliev — Weill Cornell Medicine; McAllister — MD Anderson Cancer Center. 본 브리핑은 원문을 바탕으로 작성했으며, ‘AI 판단’으로 표시된 부분은 AI의 해석·정리입니다.</p>
+
+<footer>히포크라테스의 친구들 · 마이크로바이옴과 암 시리즈 · 이 브리핑은 정보 제공용이며 의학적 조언이 아닙니다.</footer>
+</div>
+
+<script>
+function copySummary() {
+var text = " 암 조직 안에는 세균뿐 아니라 진균(곰팡이·효모)도 아주 소량 존재한다는 연구가 쌓이고 있습니다. 대장암·위암에서는 칸디다(Candida), 췌장암에서는 말라세지아(Malassezia)가 자주 보고됐습니다. 하지만 아직은 '연관성이 보인다'는 단계로, 진균이 암을 일으키는지, 치료에 쓸 수 있는지는 증명되지 않았고 검출도 오염과 구분하기 어려워 조심스럽게 해석해야 합니다. 원문: https://doi.org/10.1038/s41568-024-00665-y";
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(text).then(function(){ alert("30초 요약이 복사되었습니다.");}, function(){ fallbackCopy(text);});
+} else { fallbackCopy(text);}
+}
+function fallbackCopy(text) {
+var ta = document.createElement("textarea");
+ta.value = text; document.body.appendChild(ta); ta.select();
+try { document.execCommand("copy"); alert("30초 요약이 복사되었습니다.");}
+catch(e) { alert("복사에 실패했습니다. 요약을 직접 선택해 복사해 주세요.");}
+document.body.removeChild(ta);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>장내·종양 미생물이 항암 치료를 바꾼다 — Hekmatshoar 2019 리뷰 브리핑</title>
+<meta name="description" content="장내·종양 미생물이 항암 치료의 효과와 부작용을 어떻게 바꾸는지 정리한 2019년 리뷰(TIMER 프레임워크) 요약 브리핑입니다.">
+<meta name="keywords" content="마이크로바이옴, 장내 미생물, 종양 미생물, 항암제 내성, 면역치료, 화학요법, 방사선치료, TIMER, 이란, 터키">
+<style>
+  :root { --bg:#fdfcf8; --ink:#222; --muted:#666; --accent:#2e7d6b; --accent-soft:#e6f2ee; --warn:#fdf3e3; --warn-border:#e0a53c; --card:#fff; --line:#e5e0d5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI","Noto Sans KR",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; font-size:17px; }
+  body.big { font-size:20px; }
+  .wrap { max-width:680px; margin:0 auto; padding:20px 18px 48px; }
+  header { border-bottom:3px solid var(--accent); padding-bottom:14px; margin-bottom:20px; }
+  .kicker { font-size:13px; color:var(--accent); font-weight:700; letter-spacing:.05em; }
+  h1 { font-size:24px; line-height:1.35; margin:8px 0 6px; }
+  .meta { font-size:14px; color:var(--muted); }
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0; }
+  .toolbar button { font-size:15px; padding:9px 14px; border-radius:999px; border:1px solid var(--accent); background:#fff; color:var(--accent); cursor:pointer; font-weight:600; }
+  .toolbar button:active { background:var(--accent-soft); }
+  .orig { display:block; background:var(--accent); color:#fff; text-align:center; text-decoration:none; font-weight:700; padding:13px; border-radius:12px; margin:18px 0; font-size:16px; }
+  h2 { font-size:20px; margin:30px 0 10px; padding-left:10px; border-left:5px solid var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .summary { background:var(--accent-soft); border:1px solid #bcd8cf; }
+  .summary p { margin:0; font-size:18px; }
+  .point h3 { margin:0 0 6px; font-size:18px; color:var(--accent); }
+  .point p { margin:0; }
+  .ai { display:inline-block; background:#eef2ff; color:#3b4a9e; border:1px solid #c3cdee; font-size:12.5px; font-weight:700; border-radius:6px; padding:1px 7px; margin-bottom:6px; }
+  .warn { background:var(--warn); border:1px solid var(--warn-border); border-radius:14px; padding:16px 18px; }
+  .warn li { margin-bottom:8px; }
+  .timer-svg { width:100%; height:auto; display:block; }
+  ol.q li { margin-bottom:12px; }
+  footer { margin-top:36px; font-size:13.5px; color:var(--muted); border-top:1px solid var(--line); padding-top:14px; }
+  .copied { color:var(--accent); font-weight:700; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">마이크로바이옴과 암 · 회원 브리핑</div>
+  <h1>장내·종양 미생물이 항암 치료를 바꾼다</h1>
+  <div class="meta">Hekmatshoar Y 외, “The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?”, <i>Life Sciences</i> 2019;233:116680 · 온라인 공개 2019년 7월 22일 · DOI 10.1016/j.lfs.2019.116680<br>저자 소속: 앙카라대학교(터키), 타브리즈 의과대학교(이란) 등 · <b>리뷰 논문</b>입니다 (새 임상시험이 아닙니다)</div>
+</header>
+
+<div class="toolbar">
+  <button id="fontBtn" type="button">글자 크게 보기</button>
+  <button id="copyBtn" type="button">요약 복사하기</button>
+  <span id="copyMsg" class="copied" aria-live="polite"></span>
+</div>
+
+<a class="orig" href="https://doi.org/10.1016/j.lfs.2019.116680" target="_blank" rel="noopener">📄 원문 보기 (DOI 링크)</a>
+
+<h2>⏱ 30초 요약</h2>
+<div class="card summary" id="summaryText">
+  <p>우리 몸속 미생물(마이크로바이옴)은 항암 치료의 ‘도우미’가 될 수도, ‘방해꾼’이 될 수도 있습니다. 2019년 리뷰 논문은 장내 미생물과 종양 속 미생물이 화학요법·방사선치료·면역치료의 효과와 부작용을 좌우하는 다섯 가지 길(TIMER)을 정리했습니다. 어떤 항암제는 장내 미생물의 도움 없이는 제대로 작동하지 않고, 반대로 어떤 미생물은 항암제를 무력화시켜 내성을 만듭니다.</p>
+</div>
+
+<h2>💡 왜 회원들이 알아야 할까요?</h2>
+<div class="card">
+  <p>같은 항암제를 써도 사람마다 효과가 다른 이유 중 하나가 바로 미생물 구성의 차이일 수 있기 때문입니다. 이 리뷰는 ‘왜 어떤 환자에게는 면역치료가 잘 듣고, 어떤 환자에게는 설사가 심하게 오는가’에 대한 단서를 미생물에서 찾습니다. 아직 임상 적용 단계는 아니지만, 앞으로 ‘내 미생물 상태에 맞는 항암 치료’라는 맞춤 치료의 방향을 보여줍니다.</p>
+</div>
+
+<h2>🗺 미생물이 치료에 작용하는 다섯 가지 길 — TIMER</h2>
+<svg class="timer-svg" viewBox="0 0 640 470" role="img" aria-label="TIMER 프레임워크 흐름도: 장내 미생물과 종양 미생물이 다섯 가지 길로 항암 치료에 영향을 준다">
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2e7d6b"/></marker></defs>
+  <rect x="180" y="10" width="280" height="46" rx="10" fill="#2e7d6b"/>
+  <text x="320" y="39" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">장내 미생물 + 종양 속 미생물</text>
+  <line x1="320" y1="56" x2="320" y2="80" stroke="#2e7d6b" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="180" y="80" width="280" height="46" rx="10" fill="#e6f2ee" stroke="#2e7d6b"/>
+  <text x="320" y="109" text-anchor="middle" fill="#222" font-size="18" font-weight="700">TIMER — 다섯 가지 작용 길</text>
+  <g font-size="15" fill="#222">
+    <rect x="20" y="150" width="290" height="58" rx="10" fill="#fff" stroke="#e5e0d5"/>
+    <text x="35" y="174" font-weight="700">T · Translocation (이동)</text>
+    <text x="35" y="196">세균이 장벽을 넘어 림프절로 이동</text>
+    <rect x="330" y="150" width="290" height="58" rx="10" fill="#fff" stroke="#e5e0d5"/>
+    <text x="345" y="174" font-weight="700">I · Immunomodulation (면역조절)</text>
+    <text x="345" y="196">면역 반응을 키우거나 억제</text>
+    <rect x="20" y="226" width="290" height="58" rx="10" fill="#fff" stroke="#e5e0d5"/>
+    <text x="35" y="250" font-weight="700">M · Metabolism (대사)</text>
+    <text x="35" y="272">약물 구조를 바꿔 효과·독성 변화</text>
+    <rect x="330" y="226" width="290" height="58" rx="10" fill="#fff" stroke="#e5e0d5"/>
+    <text x="345" y="250" font-weight="700">E · Enzymatic degradation (효소 분해)</text>
+    <text x="345" y="272">세균 효소가 항암제를 직접 분해</text>
+    <rect x="175" y="302" width="290" height="58" rx="10" fill="#fff" stroke="#e5e0d5"/>
+    <text x="190" y="326" font-weight="700">R · Reduced diversity (다양성 감소)</text>
+    <text x="190" y="348">치료로 미생물 다양성이 줄면 반응 변화</text>
+  </g>
+  <line x1="320" y1="360" x2="320" y2="384" stroke="#2e7d6b" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="120" y="384" width="400" height="66" rx="10" fill="#fdf3e3" stroke="#e0a53c"/>
+  <text x="320" y="412" text-anchor="middle" font-size="16" font-weight="700" fill="#7a5410">결과: 치료 효과 ↑ 또는 ↓ · 부작용 ↑ 또는 ↓</text>
+  <text x="320" y="436" text-anchor="middle" font-size="14" fill="#7a5410">→ 같은 약, 다른 반응의 이유 중 하나</text>
+</svg>
+<p style="font-size:14px;color:#666;">그림 설명: 장내·종양 미생물이 다섯 가지 길(T·I·M·E·R)로 항암 치료의 효과와 부작용을 좋게도, 나쁘게도 바꿉니다. (원문 Alexander 등 2017년 제안 프레임워크를 이 리뷰가 정리)</p>
+
+<h2>🔑 핵심 3가지</h2>
+<div class="card point">
+  <span class="ai">AI 판단</span>
+  <h3>① 항암제 효과는 장내 미생물의 도움을 받는다</h3>
+  <p>사이클로포스파미드는 장벽을 통해 이동한 장내 세균이 Th17 면역세포를 활성화시켜 항암 효과를 냅니다. 옥살리플라틴은 장내 미생물이 자극한 활성산소(ROS)를 통해 암세포를 공격합니다. 무균 마우스나 항생제를 쓴 마우스에서는 이런 효과가 크게 떨어졌습니다.</p>
+</div>
+<div class="card point">
+  <span class="ai">AI 판단</span>
+  <h3>② 면역치료 반응도 미생물과 연관된다</h3>
+  <p>면역관문억제제(항PD-1, 항CTLA-4) 연구에서 비피도박테리움(Bifidobacterium), 박테로이데스(Bacteroides), 아커만시아 뮤시니필라(Akkermansia muciniphila) 같은 장내 세균이 좋은 반응과 연관됐습니다. 마우스 실험에서는 특정 세균을 먹이자 면역치료 효과가 회복되기도 했습니다.</p>
+</div>
+<div class="card point">
+  <span class="ai">AI 판단</span>
+  <h3>③ 미생물이 항암제를 무력화시켜 내성을 만든다</h3>
+  <p>이리노테칸은 장내 세균의 베타-글루쿠로니다제 효소가 비활성 대사체를 다시 활성 독성 물질(SN-38)로 바꿔 심한 설사를 유발합니다. 췌장암 종양 속 감마프로테오박테리아는 젬시타빈을 분해하는 효소(CDD)를 만들어 약을 무력화합니다. 대장암의 푸소박테리움 뉴클레아툼(Fusobacterium nucleatum)은 자가포식(autophagy)을 통해 5-FU·옥살리플라틴 내성을 높입니다.</p>
+</div>
+
+<h2>⚠️ 주의할 점 · 근거 수준</h2>
+<div class="warn">
+  <ul>
+    <li>이 글은 <b>리뷰 논문</b>입니다. 새로운 임상시험 결과가 아니라, 기존 연구들을 정리·해석한 것입니다.</li>
+    <li>핵심 근거의 대부분은 <b>마우스(동물) 실험과 세포 실험</b>입니다. 사람에게서 같은 효과가 확인된 것은 아직 제한적입니다.</li>
+    <li>미생물과 치료 반응의 연관성은 연구마다 일치하지 않는 부분도 있습니다. 작용 기전은 아직 충분히 밝혀지지 않았습니다. <span class="ai">AI 판단</span> — 원문도 “기전은 잘 알려지지 않았다(poorly understood)”고 명시합니다.</li>
+    <li>프로바이오틱스·분변 이식·항생제 조절 같은 미생물 조절법은 연구 단계이며, 치료 중 임의로 시도해서는 안 됩니다. 반드시 담당 의료진과 상의하세요.</li>
+  </ul>
+</div>
+
+<h2>💬 함께 생각해보기</h2>
+<ol class="q">
+  <li>항암 치료 중 항생제를 써야 할 때, 미생물 변화가 치료 효과에 미칠 수 있다는 점을 의료진과 어떻게 논의하면 좋을까요?</li>
+  <li>이 리뷰에서 나온 세균들(비피도박테리움, 아커만시아 등)이 ‘좋은 세균’으로 소개됐는데, 이를 곧바로 프로바이오틱스 복용으로 연결해도 될까요? 왜 그럴까요?</li>
+  <li>종양 속 미생물을 표적으로 삼는 치료(예: 젬시타빈 무력화 세균 제거)가 현실화되려면 어떤 증거가 더 필요할까요?</li>
+</ol>
+
+<footer>
+  <p>출처: Hekmatshoar Y, Rahbar Saadat Y, Hosseiniyan Khatibi SM 외, “The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?”, <i>Life Sciences</i> 2019;233:116680. 원문: <a href="https://doi.org/10.1016/j.lfs.2019.116680">https://doi.org/10.1016/j.lfs.2019.116680</a></p>
+  <p>이 브리핑은 정보 제공 목적이며 의학적 조언이 아닙니다. 치료 결정은 반드시 담당 의료진과 상의하세요. <span class="ai">AI 판단</span> 표시가 있는 부분은 AI의 요약·편집 판단이 포함된 내용입니다.</p>
+</footer>
+</div>
+
+<script>
+  document.getElementById('fontBtn').addEventListener('click', function () {
+    document.body.classList.toggle('big');
+    this.textContent = document.body.classList.contains('big') ? '글자 원래대로' : '글자 크게 보기';
+  });
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    var t = document.getElementById('summaryText').innerText;
+    var msg = document.getElementById('copyMsg');
+    function done(){ msg.textContent = '복사됨 ✓'; setTimeout(function(){ msg.textContent=''; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(done, function(){ msg.textContent = '복사에 실패했습니다'; });
+    } else {
+      var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ msg.textContent = '복사에 실패했습니다'; }
+      document.body.removeChild(ta);
+    }
+  });
+</script>
+</body>
+</html>
