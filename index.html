@@ -244,22 +244,10 @@
         </div>
       </header>
 
-      <!-- ============ 흐름 지도 ============ -->
-      <section id="flow">
-        <div class="sec-head">
-          <h2>1. 흐름 지도 — 패러다임 전환의 연대기</h2>
-          <p>왼쪽 연대기에서 한 지점을 누르면 오른쪽에 설명이 바뀝니다. 초록 점은 기준 논문, 주황 점은 커뮤니티의 자리입니다.</p>
-        </div>
-        <div class="flow-layout">
-          <div class="timeline" id="timeline" role="list"></div>
-          <aside class="detail" id="detail" aria-live="polite"></aside>
-        </div>
-      </section>
-
       <!-- ============ 주제 관계 ============ -->
       <section id="topics">
         <div class="sec-head">
-          <h2>2. 주제 관계 지도</h2>
+          <h2>1. 주제 관계 지도</h2>
           <p>주제들은 따로 있지 않습니다. 진균은 면역치료와, 장내 미생물은 항암제 내성과 이어집니다. 주제를 누르면 연결된 주제가 켜지고, 아래 논문 목록도 그 주제로 걸러집니다.</p>
         </div>
         <div class="net-box">
@@ -269,10 +257,42 @@
         <p class="net-note">칩을 다시 누르면 걸러보기가 풀립니다. “전체”를 누르면 모든 논문이 다시 보입니다.</p>
       </section>
 
+      <!-- ============ 브리핑 목록 ============ -->
+      <section id="briefings">
+        <div class="sec-head">
+          <h2>2. 브리핑 목록 — 최신순</h2>
+          <p>회원용 3분 브리핑입니다. build_index.py가 briefings/ 폴더에서 이 목록을 다시 만듭니다.</p>
+        </div>
+        <!-- BRIEFING_LIST_START -->
+<ul class="briefing-list">
+<li><time>2026-12-01</time> <a href="briefings/2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html">백금 항암제 내성과 마이크로바이옴 — 분산형 바이오센싱과 스마트 나노의학 (Wang 2027 리뷰 브리핑) | 히포크라테스의 친구들</a> <span class="b-who">Zhe Wang 외</span><p class="b-desc">백금 항암제 내성의 다섯 번째 축으로 점막·종양 미생물을 제시하고, 현장 바이오센싱과 스마트 나노의학으로 내성을 재고 되돌리는 길을 정리한 TrAC 2027 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">백금 항암제</span><span class="b-tag">항암제 내성</span><span class="b-tag">스마트 나노의학</span><span class="b-tag">바이오센싱</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">중국</span></div></li>
+<li><time>2026-11-24</time> <a href="briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html">마이크로바이옴이 항암 치료를 조절한다 — 화학요법·면역치료·대사체 (Verma 2026 브리핑) | 히포크라테스의 친구들</a> <span class="b-who">Vivek Verma 외</span><p class="b-desc">마이크로바이옴이 항암 치료 결과를 바꾸는 세 가지 길(약물 노출·면역·내약성)을 13편의 연구 주제와 함께 정리한 Frontiers in Immunology 2026 에디토리얼 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">화학요법</span><span class="b-tag">면역치료</span><span class="b-tag">대사체</span><span class="b-tag">항암제 내성</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">미국</span></div></li>
+<li><time>2026-03-16</time> <a href="briefings/2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html">숨겨진 마이코바이옴: 항암 면역치료의 새로운 열쇠 — Peng 2026 브리핑</a> <span class="b-who">Ze-Chang Peng 외</span><p class="b-desc">종양 속 진균(마이코바이옴)이 면역세포와 종양 미세환경을 조절해 항암 면역치료를 돕는 가능성을 정리한 중국 상하이 자오퉁대 Peng 연구팀의 2026년 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">면역치료</span><span class="b-tag">종양 미세환경</span><span class="b-tag">항진균제</span><span class="b-tag">분변이식</span><span class="b-tag">중국</span><span class="b-tag">상하이 자오퉁대</span></div></li>
+<li><time>2025-08-03</time> <a href="briefings/2025-08-03_david_paradigm-shift-cancer-flow.html">암을 바라보는 관점의 변천사 — 커뮤니티 복용법은 지금 어디에, 어디로 가나 | 히포크라테스의 친구들</a> <span class="b-who">David Kang (꿈많은사람2)</span><p class="b-desc">1960년대 체세포 변이 이론에서 미생물·마이크로바이옴 관점으로 — 암 연구 패러다임 전환의 흐름과 커뮤니티 복용법의 위치를 정리한 회원 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">패러다임 전환</span><span class="b-tag">체세포 변이 이론</span><span class="b-tag">세포 억제 이론</span><span class="b-tag">용도 변경 약물</span><span class="b-tag">커뮤니티</span><span class="b-tag">한국</span></div></li>
+<li><time>2024-02-12</time> <a href="briefings/2024-02-12_galloway-pena_fungi-in-cancer.html">암 속의 진균 — 마이크로바이옴과 암 브리핑 | Galloway-Peña 2024</a> <span class="b-who">Jessica Galloway-Peña 외</span><p class="b-desc">종양 속 진균(마이코바이옴)은 암과 어떻게 연결될까? Nature Reviews Cancer 2024 관점 논문을 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">MD Anderson</span><span class="b-tag">McAllister</span></div></li>
+<li><time>2022-09-29</time> <a href="briefings/2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html">범암 분석이 밝힌 암종별 진균 생태계와 세균과의 상호작용 — Narunsky-Haziza 외, Cell 2022 | 히포크라테스의 친구들</a> <span class="b-who">Lian Narunsky-Haziza 외</span><p class="b-desc">35개 암종 17,401개 검체에서 종양 속 진균(마이코바이옴)이 암종마다 다르고 면역·예후·혈액 진단과 연관됨을 밝힌 Cell 2022 범암 분석 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">범암 분석</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">이스라엘</span><span class="b-tag">Knight</span><span class="b-tag">Straussman</span></div></li>
+<li><time>2021-03-26</time> <a href="briefings/2021-03-26_sepich-poore_microbiome-human-cancer.html">마이크로바이옴과 암 — Sepich-Poore 2021 브리핑</a> <span class="b-who">Gregory D. Sepich-Poore 외</span><p class="b-desc">장내 미생물과 종양 속 미생물이 면역과 암 치료에 어떻게 관여하는지 정리한 Science 2021 리뷰 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">분변이식</span><span class="b-tag">공학 세균</span><span class="b-tag">미국</span><span class="b-tag">Wargo</span><span class="b-tag">Knight</span></div></li>
+<li><time>2019-07-22</time> <a href="briefings/2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html">장내·종양 미생물이 항암 치료를 바꾼다 — Hekmatshoar 2019 리뷰 브리핑</a> <span class="b-who">Yalda Hekmatshoar 외</span><p class="b-desc">장내·종양 미생물이 항암 치료의 효과와 부작용을 어떻게 바꾸는지 정리한 2019년 리뷰(TIMER 프레임워크) 요약 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">항암제 내성</span><span class="b-tag">면역치료</span><span class="b-tag">화학요법</span><span class="b-tag">방사선치료</span><span class="b-tag">TIMER</span><span class="b-tag">이란</span><span class="b-tag">터키</span></div></li>
+</ul>
+<!-- BRIEFING_LIST_END -->
+      </section>
+
+      <!-- ============ 흐름 지도 ============ -->
+      <section id="flow">
+        <div class="sec-head">
+          <h2>3. 흐름 지도 — 패러다임 전환의 연대기</h2>
+          <p>왼쪽 연대기에서 한 지점을 누르면 오른쪽에 설명이 바뀝니다. 초록 점은 기준 논문, 주황 점은 커뮤니티의 자리입니다.</p>
+        </div>
+        <div class="flow-layout">
+          <div class="timeline" id="timeline" role="list"></div>
+          <aside class="detail" id="detail" aria-live="polite"></aside>
+        </div>
+      </section>
+
       <!-- ============ 계보 ============ -->
       <section id="lineage">
         <div class="sec-head">
-          <h2>3. 연구 계보 — 아이디어가 흘러가는 길</h2>
+          <h2>4. 연구 계보 — 아이디어가 흘러가는 길</h2>
           <p>누구 밑에서 공부했고, 어느 연구소 동료인가를 따라가면 아이디어가 퍼진 경로가 보입니다. 기준 논문 다섯 편의 저자들이 서로 어떻게 닿아 있는지를 정리했습니다.</p>
         </div>
         <div class="lineage">
@@ -312,7 +332,7 @@
       <!-- ============ 기준 자료 ============ -->
       <section id="papers">
         <div class="sec-head">
-          <h2>4. 기준 자료 — 물줄기를 잡는 논문들과 커뮤니티의 글</h2>
+          <h2>5. 기준 자료 — 물줄기를 잡는 논문들과 커뮤니티의 글</h2>
           <p>검색창에 제목·저자·주제를 입력하거나, 위 주제 지도에서 주제를 골라보세요. 새 브리핑이 쌓이면 이 목록에 같은 방식으로 붙습니다.</p>
         </div>
         <div class="tools">
@@ -323,29 +343,9 @@
         <div class="cards" id="cards"></div>
       </section>
 
-      <!-- ============ 브리핑 목록 ============ -->
-      <section id="briefings">
-        <div class="sec-head">
-          <h2>5. 브리핑 목록 — 최신순</h2>
-          <p>회원용 3분 브리핑입니다. build_index.py가 briefings/ 폴더에서 이 목록을 다시 만듭니다.</p>
-        </div>
-        <!-- BRIEFING_LIST_START -->
-<ul class="briefing-list">
-<li><time>2027-02-01</time> <a href="briefings/2027-02-01_wang_chemotherapy-microbiome-platinum-resistance.html">후보 노트 — 백금 항암제 내성과 마이크로바이옴 (Wang 2027)</a> <span class="b-who">Zhe Wang 외</span><p class="b-desc">Google Scholar 알림만으로 작성한 후보 노트: 백금 항암제 내성에서 화학요법–마이크로바이옴 축을 바이오센싱으로 살피고 스마트 나노의학으로 되돌린다는 TrAC 2027 논문의 제목과 알림 내용을 소개합니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">백금 항암제</span><span class="b-tag">항암제 내성</span><span class="b-tag">스마트 나노의학</span><span class="b-tag">바이오센싱</span><span class="b-tag">난소암</span><span class="b-tag">폐암</span><span class="b-tag">대장암</span></div></li>
-<li><time>2026-11-24</time> <a href="briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html">후보 노트 — 마이크로바이옴이 항암 치료를 조절한다? (Verma 2026)</a> <span class="b-who">Vivek Verma 외</span><p class="b-desc">구글 스칼라 알림만으로 작성한 후보 노트: Verma·Hilakivi-Clarke의 Frontiers in Immunology 2026 에디토리얼이 약속하는 마이크로바이옴과 항암 치료(화학요법·면역치료·대사체)의 연결을 소개합니다. 전문은 아직 읽지 않았습니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">화학요법</span><span class="b-tag">면역치료</span><span class="b-tag">대사체</span><span class="b-tag">항암제 내성</span></div></li>
-<li><time>2026-03-16</time> <a href="briefings/2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html">숨겨진 마이코바이옴: 항암 면역치료의 새로운 열쇠 — Peng 2026 브리핑</a> <span class="b-who">Ze-Chang Peng 외</span><p class="b-desc">종양 속 진균(마이코바이옴)이 면역세포와 종양 미세환경을 조절해 항암 면역치료를 돕는 가능성을 정리한 중국 상하이 자오퉁대 Peng 연구팀의 2026년 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">면역치료</span><span class="b-tag">종양 미세환경</span><span class="b-tag">항진균제</span><span class="b-tag">분변이식</span><span class="b-tag">중국</span><span class="b-tag">상하이 자오퉁대</span></div></li>
-<li><time>2025-08-03</time> <a href="briefings/2025-08-03_david_paradigm-shift-cancer-flow.html">암을 바라보는 관점의 변천사 — 커뮤니티 복용법은 지금 어디에, 어디로 가나 | 히포크라테스의 친구들</a> <span class="b-who">David Kang (꿈많은사람2)</span><p class="b-desc">1960년대 체세포 변이 이론에서 미생물·마이크로바이옴 관점으로 — 암 연구 패러다임 전환의 흐름과 커뮤니티 복용법의 위치를 정리한 회원 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">패러다임 전환</span><span class="b-tag">체세포 변이 이론</span><span class="b-tag">세포 억제 이론</span><span class="b-tag">용도 변경 약물</span><span class="b-tag">커뮤니티</span><span class="b-tag">한국</span></div></li>
-<li><time>2024-02-12</time> <a href="briefings/2024-02-12_galloway-pena_fungi-in-cancer.html">암 속의 진균 — 마이크로바이옴과 암 브리핑 | Galloway-Peña 2024</a> <span class="b-who">Jessica Galloway-Peña 외</span><p class="b-desc">종양 속 진균(마이코바이옴)은 암과 어떻게 연결될까? Nature Reviews Cancer 2024 관점 논문을 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">MD Anderson</span><span class="b-tag">McAllister</span></div></li>
-<li><time>2022-09-29</time> <a href="briefings/2022-09-29_narunsky-haziza_pan-cancer-fungal-ecologies.html">종양 속 진균 지도 — 35개 암종 범암 분석 (Cell 2022) | 히포크라테스의 친구들</a> <span class="b-who">Lian Narunsky-Haziza 외</span><p class="b-desc">35개 암종 17,401개 검체에서 종양 속 진균(마이코바이옴)이 암종마다 다르고 면역·예후·혈액 진단과 연관됨을 밝힌 Cell 2022 범암 분석 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">범암 분석</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">이스라엘</span><span class="b-tag">Knight</span><span class="b-tag">Straussman</span></div></li>
-<li><time>2021-03-26</time> <a href="briefings/2021-03-26_sepich-poore_microbiome-human-cancer.html">마이크로바이옴과 암 — Sepich-Poore 2021 브리핑</a> <span class="b-who">Gregory D. Sepich-Poore 외</span><p class="b-desc">장내 미생물과 종양 속 미생물이 면역과 암 치료에 어떻게 관여하는지 정리한 Science 2021 리뷰 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">면역치료</span><span class="b-tag">암 진단</span><span class="b-tag">분변이식</span><span class="b-tag">공학 세균</span><span class="b-tag">미국</span><span class="b-tag">Wargo</span><span class="b-tag">Knight</span></div></li>
-<li><time>2019-07-22</time> <a href="briefings/2019-07-22_hekmatshoar_tumor-gut-microbiotas-cancer-therapy.html">장내·종양 미생물이 항암 치료를 바꾼다 — Hekmatshoar 2019 리뷰 브리핑</a> <span class="b-who">Yalda Hekmatshoar 외</span><p class="b-desc">장내·종양 미생물이 항암 치료의 효과와 부작용을 어떻게 바꾸는지 정리한 2019년 리뷰(TIMER 프레임워크) 요약 브리핑입니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">항암제 내성</span><span class="b-tag">면역치료</span><span class="b-tag">화학요법</span><span class="b-tag">방사선치료</span><span class="b-tag">TIMER</span><span class="b-tag">이란</span><span class="b-tag">터키</span></div></li>
-</ul>
-<!-- BRIEFING_LIST_END -->
-      </section>
-
       <footer>
         <p>기준 자료: 대표 논문 5편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리] 암을 바라보는 관점의 변천사와 커뮤니티 복용법의 현재 위치와 앞으로 나갈 방향”(2025-08-03)의 흐름 정리를 바탕으로 그렸습니다.</p>
-        <p>기준 자료: 대표 논문 5편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리]”(2025-08-03), 그리고 후보 노트 2편(Wang · Verma)의 흐름 정리를 바탕으로 그렸습니다. 브리핑이 쌓일수록 각 시대와 주제에 새 항목이 붙고, 지도는 계속 자랍니다.</p>
+        <p>기준 자료: 대표 논문 5편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리]”(2025-08-03), 그리고 Verma 2026 에디토리얼과 Wang 2027 리뷰의 흐름 정리를 바탕으로 그렸습니다. 브리핑이 쌓일수록 각 시대와 주제에 새 항목이 붙고, 지도는 계속 자랍니다.</p>
       </footer>
 
     </div>
@@ -497,24 +497,24 @@
           cancers: ["전 암종 공통"], country: "한국 (커뮤니티)", era: "lintern", link: "https://cafe.naver.com/friendsofhippocrates/19657", briefing: "briefings/2025-08-03_david_paradigm-shift-cancer-flow.html"
         },
         {
-          id: "verma2026", year: 2026, kind: "candidate", journal: "Frontiers in Immunology (에디토리얼)",
-          title: "마이크로바이옴이 항암 치료를 조절한다? — 후보 노트",
+          id: "verma2026", year: 2026, kind: "paper", journal: "Frontiers in Immunology (에디토리얼)",
+          title: "마이크로바이옴이 항암 치료를 조절한다 — 화학요법·면역치료·대사체",
           titleEn: "Microbiome-driven modulation of cancer therapies: insights into chemotherapy, immunotherapy, and metabolomic approaches",
           authors: "Vivek Verma · Leena Hilakivi-Clarke",
-          sum: "후보 노트 — 구글 스칼라 알림만으로 작성했습니다. 마이크로바이옴이 화학요법·면역치료·대사체 접근법에 어떻게 영향을 미치는지 다룬 에디토리얼입니다. 전문은 아직 읽지 않았습니다.",
+          sum: "미생물이 항암 치료 결과를 바꾸는 세 가지 길(약물 노출·면역·내약성)을 13편의 연구 주제와 함께 정리한 에디토리얼입니다.",
           topics: ["면역치료", "대사체", "항암제 내성"],
-          cancers: ["전 암종 공통"], country: "", era: "peng2026",
+          cancers: ["전 암종 공통"], country: "미국", era: "peng2026",
           link: "https://doi.org/10.3389/fimmu.2026.2060401", briefing: "briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html"
         },
         {
-          id: "wang2027", year: 2027, kind: "candidate", journal: "TrAC Trends in Analytical Chemistry",
-          title: "백금 항암제 내성과 마이크로바이옴 — 후보 노트",
+          id: "wang2027", year: 2027, kind: "paper", journal: "TrAC Trends in Analytical Chemistry (리뷰)",
+          title: "백금 항암제 내성과 마이크로바이옴 — 분산형 바이오센싱과 스마트 나노의학",
           titleEn: "Decentralized Biosensing of the Chemotherapy–Microbiome Axis in Platinum Resistance and Its Reversal by Smart Nanomedicine",
           authors: "Zhe Wang · Bo Shao",
-          sum: "후보 노트 — 구글 스칼라 알림만으로 작성했습니다. 백금 항암제 내성에서 화학요법–마이크로바이옴 축을 바이오센싱으로 읽고 스마트 나노의학으로 되돌리는 내용을 다룬다고 합니다. 전문은 아직 읽지 않았습니다.",
+          sum: "백금 항암제 내성의 다섯 번째 축으로 점막·종양 미생물을 제시하고, 현장 바이오센싱과 스마트 나노의학으로 내성을 재고 되돌리는 길을 정리한 리뷰입니다. 초록·서론·각 절 도입부를 바탕으로 작성했습니다.",
           topics: ["항암제 내성", "장내 미생물"],
-          cancers: ["백금 항암제 사용 암종"], country: "", era: "peng2026",
-          link: "https://doi.org/10.1016/j.trac.2026.119319", briefing: "briefings/2027-02-01_wang_chemotherapy-microbiome-platinum-resistance.html"
+          cancers: ["백금 항암제 사용 암종"], country: "중국", era: "peng2026",
+          link: "https://doi.org/10.1016/j.trac.2026.119319", briefing: "briefings/2026-12-01_wang_chemotherapy-microbiome-platinum-resistance.html"
         }
       ];
 
