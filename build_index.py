@@ -42,6 +42,10 @@ def read_briefing_meta(path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
     title_match = re.search(r"<title>(.*?)</title>", text, re.S)
     title = html.unescape(title_match.group(1).strip()) if title_match else path.stem
+    # 목록에는 논문 제목만 보인다. 브라우저 탭용 사이트명 꼬리(" | 히포크라테스의 친구들")는 뗀다.
+    suffix = " | 히포크라테스의 친구들"
+    if title.endswith(suffix):
+        title = title[: -len(suffix)].rstrip()
     meta = {"title": title}
     for key in ("description", "keywords"):
         found = re.search(rf'<meta name="{key}" content="([^"]*)"', text)
