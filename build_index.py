@@ -30,6 +30,8 @@ AUTHORS = {
     "wang": "Zhe Wang 외",
     "verma": "Vivek Verma 외",
     "zong": "Zhi Zong 외",
+    "cao": "Yuanlong Cao 외",
+    "hu": "Zixuan Hu 외",
 }
 
 ROOT = Path(__file__).parent
