@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>백규현 교수는 왜 미생물을 봤을까 — 췌장암 종양 내 미생물 논문 소개</title>
+<meta name="description" content="기존 췌장암 치료의 성적이 오르지 않는 이유를 묻는 질문에서 출발해, 세계적으로 미생물과 암 치료에 관심이 쏠린 흐름과 그 안에서 백규현 교수 박사학위논문이 어디에 서 있는지를 시간축으로 보여주는 소개 브리핑.">
+<meta name="keywords" content="마이크로바이옴, 종양 내 미생물, 췌장암, 췌장선암, PDAC, 백규현, Paik, Streptococcus, 예후, 타임라인">
+<style>
+  :root { --bg:#fdfcf8; --ink:#222; --muted:#5a5a5a; --accent:#6b4fa1; --accent2:#4b3575; --teal:#0f766e; --orange:#c2610c; --card:#fff; --line:#e3ddd0; --warn:#b45309; --warnbg:#fef3c7; --red:#b91c1c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI","Noto Sans KR",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; font-size:17px; }
+  body.large { font-size:20px; }
+  .wrap { max-width:700px; margin:0 auto; padding:20px 18px 48px; }
+  header { border-bottom:3px solid var(--accent); padding-bottom:14px; margin-bottom:14px; }
+  .series { font-size:13px; color:var(--accent); font-weight:700; letter-spacing:.05em; }
+  h1 { font-size:25px; line-height:1.35; margin:8px 0 6px; }
+  body.large h1 { font-size:29px; }
+  .meta { font-size:14px; color:var(--muted); }
+  .toolbar { display:flex; gap:8px; flex-wrap:wrap; margin:14px 0; }
+  button { font-size:15px; padding:9px 14px; border-radius:999px; border:1px solid var(--accent); background:#fff; color:var(--accent); font-weight:700; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; }
+  button.on { background:var(--accent); color:#fff; }
+  h2 { font-size:20px; margin:32px 0 8px; padding-left:10px; border-left:5px solid var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .summary { background:#f0eaf8; border-color:#d8cbf0; }
+  .summary p { margin:6px 0; }
+  .plain { background:#fdf6e3; border-color:#ecd9a0; }
+  .warn { background:var(--warnbg); border:1px solid #f5c86e; border-radius:14px; padding:16px 18px; }
+  .warn h2 { border-color:var(--warn); }
+  .label { display:inline-block; font-size:13px; font-weight:800; border-radius:6px; padding:2px 9px; margin-bottom:6px; letter-spacing:.02em; }
+  .label-ai { background:var(--red); color:#fff; }
+  .label-q { background:#222; color:#ffd966; }
+  .label-fact { background:var(--teal); color:#fff; }
+  .ai-box { border:2px solid #f0b4b4; background:#fdf2f2; border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .q-box { border:2px solid #222; background:#fffdf2; border-radius:14px; padding:16px 18px; margin:12px 0; }
+  .q-box p { margin:6px 0; font-weight:600; }
+  #scene { width:100%; height:230px; border-radius:14px; background:radial-gradient(circle at 50% 45%, #efe7fa, #fdfcf8 75%); border:1px solid var(--line); overflow:hidden; }
+  .caption { font-size:13px; color:var(--muted); text-align:center; margin:4px 0 0; }
+  .flow { display:flex; flex-direction:column; align-items:center; gap:0; margin:14px 0; }
+  .flow .box { width:100%; max-width:560px; text-align:center; border-radius:12px; padding:12px 14px; font-weight:700; }
+  .flow .arrow { font-size:20px; color:var(--accent); line-height:1.3; }
+  .flow .split { display:flex; gap:10px; width:100%; max-width:560px; }
+  .flow .split .box { flex:1; font-size:15px; }
+  .flow small { display:block; font-weight:400; font-size:13px; color:var(--muted); margin-top:3px; }
+  .b-start { background:#4b3575; color:#fff; } .b-start small { color:#d8cbf0; }
+  .b-one { background:#e8eef7; border:1px solid #b9cbe4; }
+  .b-two { background:#fdeeda; border:1px solid #f2c894; }
+  .b-mid { background:#f0eaf8; border:1px solid #d8cbf0; }
+  .b-end { background:#e6f4f1; border:1px solid #9fd3c7; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:14px; margin:10px 0; }
+  .dot { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:5px; vertical-align:-1px; }
+  .tl { position:relative; margin:18px 0 6px 8px; padding-left:26px; border-left:3px solid #d8cbf0; }
+  .ev { position:relative; margin:0 0 18px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .ev::before { content:""; position:absolute; left:-35px; top:16px; width:14px; height:14px; border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 2px var(--line); }
+  .ev.world::before { background:var(--accent); }
+  .ev.paik::before { background:var(--orange); }
+  .ev.both::before { background:linear-gradient(90deg, var(--accent) 50%, var(--orange) 50%); }
+  .ev .yr { font-weight:800; font-size:15px; }
+  .ev.world .yr { color:var(--accent2); } .ev.paik .yr { color:var(--orange); } .ev.both .yr { color:var(--accent2); }
+  .ev h3 { margin:2px 0 4px; font-size:16px; }
+  .ev p { margin:0; font-size:15px; }
+  .ev .who { font-size:12px; font-weight:800; border-radius:999px; padding:1px 8px; margin-left:6px; vertical-align:2px; }
+  .who-w { background:#f0eaf8; color:var(--accent2); } .who-p { background:#fdeeda; color:var(--orange); }
+  .hide { display:none; }
+  table { width:100%; border-collapse:collapse; font-size:15px; margin:10px 0; }
+  th, td { border:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+  th { background:#f0eaf8; }
+  .num { font-size:22px; font-weight:800; color:var(--accent2); }
+  .grid3 { display:flex; gap:10px; flex-wrap:wrap; }
+  .grid3 .card { flex:1 1 180px; margin:0; text-align:center; }
+  footer { margin-top:32px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:12px; }
+  .tag { display:inline-block; background:#f0eaf8; border-radius:999px; padding:2px 10px; font-size:13px; margin:2px 4px 2px 0; }
+  svg { max-width:100%; height:auto; display:block; margin:6px auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="series">마이크로바이옴과 암 · 회원 브리핑</div>
+  <h1>백규현 교수는 왜 미생물을 봤을까?<br>췌장암 종양 내 미생물 논문 소개</h1>
+  <p class="meta">백규현(Kyu-Hyun Paik), 「Intratumor Microbiome of Pancreatic Cancer for Predicting Survival Outcomes」<br>
+  서울대학교 대학원 의학과 중개의학 전공 박사학위논문 · 2026년 8월 · 약 5분 읽기 · 글: 꿈많은사람2</p>
+</header>
+
+<div class="toolbar">
+  <button id="fontBtn" type="button">글자 크게 보기</button>
+  <button id="copyBtn" type="button" class="primary">요약 복사하기</button>
+</div>
+
+<div id="scene" aria-label="종양 덩어리 주변에 미생물이 떠다니는 3차원 그림"></div>
+<p class="caption">🟣 큰 덩어리는 종양, 주변의 작은 알갱이는 미생물을 나타낸 개념 그림입니다.</p>
+
+<section class="card summary" id="summaryBox">
+  <h2 style="margin-top:0">⏱ 30초 요약</h2>
+  <p>췌장선암 환자 <b>197명</b>의 종양 속 미생물을 분석한 박사학위논문입니다. 미생물 무리 패턴 10개 중 <b>Streptococcus 중심 패턴(MS-3)이 높은 상위 25%는 전체생존기간이 15.8개월로, 나머지 19.7개월보다 짧았습니다.</b> 항암치료 반응과는 연관이 없었습니다.</p>
+  <p>이 소개 글의 중심은 결과 자체보다 <b>이 논문이 왜 나왔고, 세계 흐름의 어디에 서 있는가</b>입니다.</p>
+</section>
+
+<section>
+  <h2>👨‍⚕️ 백규현 교수는 누구인가</h2>
+  <p>이 논문이 왜 나왔는지 이해하려면, 저자가 어떤 의사인지부터 봐야 합니다.</p>
+  <table>
+    <tr><th style="width:32%">분야</th><td>소화기내과, 그중에서도 췌장·담도 질환. ERCP(담췌관조영술)와 EUS(내시경 초음파) 같은 중재내시경을 직접 하는 의사입니다.</td></tr>
+    <tr><th>걸어온 길</th><td>2014–2016년 분당서울대병원 임상강사로 황진혁 교수 팀과 췌장암 연구를 시작했고, 대전성모병원을 거쳐 2025년부터 가톨릭대 서울성모병원 소화기내과 교수로 있습니다.</td></tr>
+    <tr><th>박사과정</th><td>2019년 서울대 대학원 의학과 중개의학 전공 박사과정을 시작해 2026년 8월 이 학위논문으로 마쳤습니다. 진료 현장의 질문을 연구로 옮기는 전공입니다.</td></tr>
+    <tr><th>연구 관심</th><td>본인 이력서에 적은 연구 분야는 "췌장암, 췌장암 마이크로바이옴과 바이오마커"입니다. 이전 논문도 전이 부위, 항암제 용량, 혈청 IL-6처럼 "이 환자는 어떻게 될까"를 미리 가르는 지표를 찾는 일이었습니다.</td></tr>
+  </table>
+  <p>🔗 <a href="https://new.ezv.kr//storage/uploads/faculty/1789460892_HvWT7FA7Zd.pdf" target="_blank" rel="noopener">백규현 교수 공개 이력서(CV) 보기</a></p>
+  <p>여기서 중요한 점이 두 가지입니다. 첫째, 이 논문의 검체인 <b>내시경 초음파 세침생검(EUS-FNB)은 백 교수 같은 췌장담도 의사가 진단 때 직접 하는 검사</b>입니다. 수술 검체만으로는 수술 가능한 환자밖에 볼 수 없다는 문제의식은, 생검 검체를 손에 쥐고 있는 사람에게 보이는 빈틈입니다. 둘째, <b>예후를 가르는 지표 찾기</b>가 오래된 관심이라, 이 논문 제목이 '생존 예후 예측'인 것도 그 연장선에 있습니다.</p>
+  <div class="ai-box">
+    <span class="label label-ai">「AI 뮤즈 판단」</span>
+    <p style="margin:4px 0">백 교수는 미생물 전문가로 출발한 사람이 아니라, 췌장암 환자를 보던 임상 의사가 예후 지표라는 오래된 질문을 들고 미생물 쪽으로 건너간 경우로 보입니다. 그래서 이 논문은 미생물학 논문이라기보다, 임상 의사의 질문에 미생물 분석을 붙인 논문에 가깝습니다.</p>
+  </div>
+</section>
+
+<section>
+  <h2>❓ 출발 질문</h2>
+  <div class="q-box">
+    <span class="label label-q">「꿈많은사람2 질문」</span>
+    <p>췌장암에서는 기존의 병원 치료법으로 왜 성적이 오르지 않는가?</p>
+    <p>이럴 때 길은 두 가지다. 첫째, 기존 치료법을 개선하고 발전시킨다. 둘째, 전혀 다른 것을 생각한다.</p>
+    <p>백규현 교수는 왜 "항암제를 써도 설명이 안 되는 차이"를 미생물에서 찾으려 했는가?</p>
+  </div>
+  <p>보통 의사들의 관심은 화학항암제, 수술, 방사선, 표적항암제에 있습니다. 그런데 췌장암은 그 도구들로도 성적이 잘 오르지 않는 암입니다. 같은 병기, 같은 항암제를 써도 환자마다 결과가 크게 갈리는데, 그 차이를 기존 변수만으로 다 설명하지 못합니다.</p>
+
+  <div class="flow" aria-label="성적 정체에서 두 갈래로 나뉘는 흐름도">
+    <div class="box b-start">🏥 췌장암, 기존 치료로 성적이 오르지 않는다<small>화학항암제 · 수술 · 방사선 · 표적항암제</small></div>
+    <div class="arrow">⬇</div>
+    <div class="split">
+      <div class="box b-one">1️⃣ 기존 치료를 개선한다<small>더 좋은 약, 정교한 수술, 용량 조절</small></div>
+      <div class="box b-two">2️⃣ 전혀 다른 것을 생각한다<small>설명 안 되는 차이는 어디서 오나?</small></div>
+    </div>
+    <div class="arrow">⬇</div>
+    <div class="box b-mid">🧬 후보들: 유전자 · 면역 · 종양 기질 · 대사 · <b>미생물 🦠</b></div>
+    <div class="arrow">⬇</div>
+    <div class="box b-end">❓ 왜 그중 미생물이었나 — 이 글은 그 흔적을 시간축으로 봅니다</div>
+  </div>
+</section>
+
+<section>
+  <h2>🌍 세계는 왜 미생물과 암을 보기 시작했나</h2>
+  <p>미생물이 암과 연결될 수 있다는 생각 자체는 오래됐습니다. 위 속 세균 헬리코박터가 위암의 원인이 된다는 것이 대표적입니다. 그런데 최근 10년 사이에 질문이 바뀌었습니다. "미생물이 암을 일으키나"에서 <b>"종양 안에 사는 미생물이 치료 결과를 가르나"</b>로요.</p>
+  <p>전환점은 세 가지 보고였습니다. 종양 속 세균이 항암제를 분해한다는 보고(<a href="https://doi.org/10.1126/science.aah5043" target="_blank" rel="noopener">Geller 등, Science 2017</a>), 췌장암 미생물이 면역을 억제한다는 보고(<a href="https://doi.org/10.1158/2159-8290.CD-17-1134" target="_blank" rel="noopener">Pushalkar 등, Cancer Discovery 2018</a>), 미생물 구성이 장기 생존과 연관된다는 보고(<a href="https://doi.org/10.1016/j.cell.2019.07.008" target="_blank" rel="noopener">Riquelme 등, Cell 2019</a>). 이 세 편은 백 교수 논문이 참고문헌으로 인용한 논문들입니다. "같은 약을 써도 왜 결과가 다른가"에 미생물이 답 후보로 올라온 것입니다. 여기에 시퀀싱 기술이 싸지고 빨라져, 적은 양의 조직에서도 세균 DNA를 읽을 수 있게 된 것도 겹쳤습니다.</p>
+  <div class="q-box">
+    <span class="label label-q">「꿈많은사람2 질문」</span>
+    <p>종양 안팎에 미생물이 모이는 이유는 무엇인가? 그곳이 미생물의 생존에 유리하기 때문인가?</p>
+  </div>
+  <p>미생물이 종양을 좋아해서라기보다, 종양이 만든 환경이 어떤 미생물에게는 살기 좋은 서식지가 되기 때문으로 봅니다. 죽은 세포와 새어 나온 영양분이 먹이가 되고, 종양 주변은 면역 감시가 약하며, 산소가 적은 내부는 장·구강 출신 혐기성 세균에게 익숙합니다. 장벽이 약해지거나 잇몸 염증이 있으면 장·구강 세균이 혈류를 타고 옮겨갈 수 있고, 췌장암에서는 담도가 막히거나 시술로 연결되면서 십이지장 쪽 세균이 거슬러 올라갈 길도 생깁니다. 종양도 미생물에게서 면역 억제 같은 이득을 볼 수 있어, 서로를 유지시키는 관계가 될 수도 있습니다. (배경 설명이며, 이 논문의 결과는 아닙니다.)</p>
+</section>
+
+<section>
+  <h2>🕰 시간의 흐름 — 세계와 백 교수</h2>
+  <p>보라색은 세계 연구 흐름, 주황색은 백규현 교수와 그 팀의 기록입니다. 버튼으로 골라 볼 수 있습니다.</p>
+  <div class="toolbar">
+    <button type="button" class="filter on" data-f="all">전체 보기</button>
+    <button type="button" class="filter" data-f="world">🌍 세계 흐름만</button>
+    <button type="button" class="filter" data-f="paik">🟠 백 교수·팀만</button>
+  </div>
+  <div class="legend">
+    <span><span class="dot" style="background:#6b4fa1"></span>세계 연구</span>
+    <span><span class="dot" style="background:#c2610c"></span>백규현 교수·팀</span>
+  </div>
+
+  <div class="tl" id="timeline">
+    <div class="ev world"><span class="yr">1982–2005</span><span class="who who-w">세계</span>
+      <h3>🦠 헬리코박터와 위암</h3>
+      <p>위 속 세균 헬리코박터 파일로리가 발견되고, 위궤양·위암의 원인으로 인정받아 2005년 노벨생리의학상이 주어졌습니다. "세균이 암을 일으킬 수 있다"는 첫 확실한 사례입니다.</p></div>
+
+    <div class="ev paik"><span class="yr">2011년경</span><span class="who who-p">백 교수</span>
+      <h3>🟠 담즙 속 세균을 건드리다</h3>
+      <p>전공의 시절 학회 초록에서 헬리코박터 감염과 담석의 연관을 보고했습니다(검진자 2,782명). 배경에 "사람 담즙에서 헬리코박터 DNA가 발견된다"는 보고를 적었습니다. 담즙 속 세균이라는 주제를 이때 이미 만난 기록입니다.</p></div>
+
+    <div class="ev world"><span class="yr">2015</span><span class="who who-w">세계</span>
+      <h3>💊 장 미생물이 면역치료 반응을 가르다</h3>
+      <p>장내 미생물 구성이 면역관문억제제 반응과 연관된다는 동물·환자 연구가 잇달아 나왔습니다. 미생물이 "치료 결과의 변수"로 올라온 시점입니다.</p></div>
+
+    <div class="ev paik"><span class="yr">2015–2017</span><span class="who who-p">백 교수</span>
+      <h3>📊 예후 지표 찾기 — 1번 길도 걸었다</h3>
+      <p>전이 부위와 예후, FOLFIRINOX 용량을 줄여도 반응이 유지되는지, 혈청 IL-6와 진행 양상을 연구했습니다. 기존 치료를 다듬는 길과 "이 환자는 어떻게 될까"를 가르는 지표 찾기가 이때의 주제였습니다.</p></div>
+
+    <div class="ev world"><span class="yr">2017</span><span class="who who-w">세계</span>
+      <h3>🧫 종양 속 세균이 항암제를 분해하다</h3>
+      <p><a href="https://doi.org/10.1126/science.aah5043" target="_blank" rel="noopener">Geller 등(Science 2017)</a>의 연구: 췌장암 속 감마프로테오박테리아가 항암제 젬시타빈을 분해해 약효를 떨어뜨릴 수 있다고 보고했습니다. "같은 약, 다른 결과"를 미생물로 설명한 대표 보고입니다.</p></div>
+
+    <div class="ev world"><span class="yr">2018–2019</span><span class="who who-w">세계</span>
+      <h3>🛡 면역 억제, 그리고 장기 생존과의 연관</h3>
+      <p><a href="https://doi.org/10.1158/2159-8290.CD-17-1134" target="_blank" rel="noopener">Pushalkar 등(Cancer Discovery 2018)</a>은 췌장암 미생물이 면역을 억제한다고, <a href="https://doi.org/10.1016/j.cell.2019.07.008" target="_blank" rel="noopener">Riquelme 등(Cell 2019)</a>은 미생물 구성이 장기 생존과 연관된다고 보고했습니다.</p></div>
+
+    <div class="ev both"><span class="yr">2019</span><span class="who who-w">세계</span><span class="who who-p">백 교수·팀</span>
+      <h3>🎓 박사과정 시작, 팀의 미생물 연구도 시작</h3>
+      <p>백 교수가 서울대 박사과정을 시작했습니다. 같은 해 말부터 분당서울대 팀은 췌장암 환자의 침·대변·혈액 미생물 검체를 모으기 시작했습니다(2019.12–2022.5, 2025년 게재). 본인과 팀의 미생물 연구가 세계 흐름이 뜨던 시기와 겹쳐 시작된 것입니다.</p></div>
+
+    <div class="ev world"><span class="yr">2020–2022</span><span class="who who-w">세계</span>
+      <h3>🔬 종양 속 미생물 지도, 곰팡이까지</h3>
+      <p><a href="https://doi.org/10.1126/science.aay9189" target="_blank" rel="noopener">Nejman 등(Science 2020)</a>이 암종별 종양 내 세균 지도를 그렸고, 2022년 Cell 연구들(<a href="https://doi.org/10.1016/j.cell.2022.09.005" target="_blank" rel="noopener">Narunsky-Haziza 등</a>, <a href="https://doi.org/10.1016/j.cell.2022.09.015" target="_blank" rel="noopener">Dohlman 등</a>)은 종양 속 곰팡이(마이코바이옴)까지 보고했습니다. 분야가 빠르게 넓어진 시기입니다.</p></div>
+
+    <div class="ev paik"><span class="yr">2025</span><span class="who who-p">팀</span>
+      <h3>🧪 침·대변·혈액 미생물 논문 게재</h3>
+      <p>황진혁 교수 팀이 췌장암 환자 31명의 침·대변·혈액 미생물 구성이 건강인과 다르다고 보고했습니다(<a href="https://doi.org/10.3389/fmicb.2025.1555479" target="_blank" rel="noopener">Kim B 등, Frontiers in Microbiology 2025</a>). 종양 밖 미생물을 본 연구입니다.</p></div>
+
+    <div class="ev paik"><span class="yr">2026년 8월</span><span class="who who-p">백 교수</span>
+      <h3>📘 이 박사학위논문</h3>
+      <p>종양 <b>안</b> 미생물을 생검 검체 중심으로 분석해, Streptococcus 중심 패턴(MS-3)과 생존기간의 연관을 보고했습니다. 박사과정 시작부터 7년이 걸린 결과입니다.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>📍 그래서 이 논문의 위치는</h2>
+  <svg viewBox="0 0 640 210" role="img" aria-label="세계 연구가 종양 밖에서 안으로, 원인에서 치료 반응으로 이동하는 흐름 속에서 백규현 논문이 종양 안 미생물과 생존 예후에 서 있음을 보여주는 그림">
+    <rect x="15" y="30" width="190" height="64" rx="10" fill="#f0eaf8"/>
+    <text x="110" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#4b3575">종양 밖 미생물</text>
+    <text x="110" y="76" text-anchor="middle" font-size="12" fill="#5a5a5a">장 · 구강 · 대변 · 혈액</text>
+    <text x="222" y="68" text-anchor="middle" font-size="18" fill="#6b4fa1">➡</text>
+    <rect x="240" y="30" width="190" height="64" rx="10" fill="#e6f4f1"/>
+    <text x="335" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#0f766e">종양 안 미생물</text>
+    <text x="335" y="76" text-anchor="middle" font-size="12" fill="#5a5a5a">조직 속 세균 · 곰팡이</text>
+    <text x="447" y="68" text-anchor="middle" font-size="18" fill="#6b4fa1">➡</text>
+    <rect x="465" y="30" width="160" height="64" rx="10" fill="#fdeeda"/>
+    <text x="545" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#c2610c">개입 연구</text>
+    <text x="545" y="76" text-anchor="middle" font-size="12" fill="#5a5a5a">항생제 · 이식 · 식이</text>
+    <rect x="240" y="118" width="190" height="56" rx="10" fill="#fff" stroke="#c2610c" stroke-width="2.5"/>
+    <text x="335" y="142" text-anchor="middle" font-size="13" font-weight="800" fill="#c2610c">📍 백규현 논문</text>
+    <text x="335" y="161" text-anchor="middle" font-size="12" fill="#5a5a5a">생검 검체 · 생존 예후</text>
+    <line x1="335" y1="94" x2="335" y2="118" stroke="#c2610c" stroke-width="2.5"/>
+    <text x="320" y="200" text-anchor="middle" font-size="12" fill="#5a5a5a">세계 흐름은 왼쪽에서 오른쪽으로 이동 중이고, 이 논문은 가운데 칸에 서 있습니다.</text>
+  </svg>
+  <p>세계 연구는 "암을 일으키나"에서 "치료 결과를 가르나"로, 종양 밖(장·구강)에서 종양 안으로, 그리고 미생물을 바꾸는 개입 연구로 이동하고 있습니다. 백 교수 논문은 그 가운데, <b>종양 안 미생물과 생존 예후</b> 칸에 있습니다. 차별점은 검체입니다. 기존 연구가 수술 검체 중심이라 수술 가능한 환자(약 20%)만 대표했던 반면, 이 연구는 진단 때 하는 생검(EUS-FNB) 검체가 93.9%라 진행성 환자까지 포함했습니다.</p>
+</section>
+
+<section>
+  <h2>🧪 이 논문이 시도한 것 — 쉽게 풀면</h2>
+  <div class="card plain">
+    <p style="margin:4px 0"><b>검체</b>란 검사를 위해 몸에서 떼어낸 재료입니다. 피, 소변, 조직 조각이 모두 검체입니다. 이 논문의 검체는 췌장 조직 조각입니다.</p>
+  </div>
+  <p>시도한 일을 순서대로 풀면 이렇습니다.</p>
+  <ol>
+    <li><b>조직 조각 모으기.</b> 췌장암 진단 때 내시경 초음파로 바늘을 찔러 떼어낸 작은 조직 조각(생검 검체)과, 수술로 떼어낸 조직을 모았습니다. 모두 251개였습니다.</li>
+    <li><b>세균 DNA 읽기.</b> 조직 조각 안에 섞인 세균의 DNA를 읽어, 어떤 세균이 얼마나 있는지 목록을 만들었습니다.</li>
+    <li><b>오염 걷어내기.</b> 조직 속 세균은 양이 아주 적어서, 검사 과정에 묻은 세균과 섞이기 쉽습니다. 사람 DNA, 시약 오염, 검사 방식 차이에서 온 신호를 여러 단계로 걷어냈습니다. 이 논문의 절반이 이 작업입니다.</li>
+    <li><b>무리 패턴 찾기.</b> 세균 한 종씩 보지 않고, 함께 나타나는 세균 무리의 모양을 10개 패턴으로 나눴습니다.</li>
+    <li><b>환자 결과와 맞춰 보기.</b> 어떤 패턴이 많은 환자가 더 오래 살았는지, 항암제가 잘 들었는지를 비교했습니다.</li>
+  </ol>
+  <p>결과를 쉽게 말하면, <b>입속 세균이 섞인 무리 패턴(MS-3)이 많은 환자들이 평균적으로 더 짧게 살았습니다.</b> 그러나 항암제가 듣는 정도는 패턴과 상관이 없었습니다. 즉 이 패턴은 "약이 듣는가"가 아니라 "얼마나 오래 사는가"와만 연결됐습니다. 왜 그런지는 아직 모릅니다. 면역이 눌려 있는 모습이 함께 보이기는 했지만, 세균이 원인인지 결과인지는 이 논문으로 알 수 없습니다.</p>
+</section>
+
+<section>
+  <h2>🔍 논문 결과는 짧게</h2>
+  <div class="grid3">
+    <div class="card"><div class="num">197명</div>최종 분석 췌장선암<br><small>생검 185 · 수술 12</small></div>
+    <div class="card"><div class="num">10개</div>미생물 무리 패턴<br><small>함께 나타나는 세균 무리</small></div>
+    <div class="card"><div class="num">15.8 vs 19.7개월</div>MS-3 높은 군 vs 낮은 군<br><small>전체생존기간, 보정 위험비 1.60</small></div>
+  </div>
+  <p style="margin-top:12px">MS-3는 <i>Streptococcus</i>, <i>Haemophilus</i>, <i>Veillonella</i>, <i>Neisseria</i>, <i>Prevotella</i>가 중심인 구강 세균이 섞인 패턴입니다. 다만 <b>FOLFIRINOX 치료 반응과 무진행생존기간과는 어떤 패턴도 연관이 없었습니다.</b> 생존기간만 갈렸습니다. MS-3 높은 군에서 면역 경로 억제가 보였다는 분석은 유전자 발현 데이터가 있는 60명만 본 것이고, 미생물 기능(다제내성·LPS 합성 등)은 종양에서 직접 측정한 게 아니라 참조 유전체에서 추론한 것입니다.</p>
+</section>
+
+<section>
+  <h2>🧾 확인된 사실과 모르는 것</h2>
+  <div class="q-box">
+    <span class="label label-q">「꿈많은사람2 질문」</span>
+    <p>오래된 연구 기록이 있다면, 유행을 따른 것이 아니라 오래 고민했다는 증거가 되지 않는가?</p>
+  </div>
+  <table>
+    <tr><th style="width:50%">✅ 확인된 사실</th><th>❓ 모르는 것</th></tr>
+    <tr>
+      <td>2011년경 담즙 속 세균(헬리코박터-담석) 학회 초록이 있다</td>
+      <td>그 초록이 15년 뒤 주제로 이어졌는지는 기록이 없다</td>
+    </tr>
+    <tr>
+      <td>본인과 팀의 미생물 연구는 2019년에 시작됐다</td>
+      <td>주제를 고른 시점에 세계 선행 보고들을 보고 골랐는지 알 수 없다 (논문 참고문헌에는 들어 있다)</td>
+    </tr>
+    <tr>
+      <td>박사과정 7년(2019–2026)을 이 주제로 지속했다</td>
+      <td>지도교수 팀 프로젝트의 필요, 코호트 자료의 가용성, 경력 차별화 중 무엇이 결정적이었는지 본인 진술이 없다</td>
+    </tr>
+    <tr>
+      <td>오염 제거 방법론에 논문의 절반을 썼다</td>
+      <td>외부 검증 코호트와 생검 음성 대조군이 없어, 패턴이 다른 병원에서도 재현되는지 아직 모른다</td>
+    </tr>
+  </table>
+  <div class="ai-box">
+    <span class="label label-ai">「AI 뮤즈 판단」</span>
+    <p style="margin:4px 0">시작 시점은 세계 유행과 겹칩니다. "유행 전부터 고민해 왔다"는 증거는 2011년 초록 하나뿐이라 약합니다. 반대로 유행만 따라 했다고 단정할 근거도 없습니다. 7년을 지속하고 오염 제거에 논문의 절반을 쓴 것은 가볍게 얹은 주제로 보기 어렵습니다. 정확한 표현은 <b>"시작은 유행과 겹치지만, 그 뒤 7년을 지속한 기록은 있다"</b>입니다. 고민의 깊이는 지속에서 읽을 수밖에 없고, 시작 동기는 기록에 없습니다.</p>
+  </div>
+  <div class="ai-box">
+    <span class="label label-ai">「AI 뮤즈 판단」</span>
+    <p style="margin:4px 0">이 논문이 독자에게 주는 의미는 "MS-3가 높으면 짧게 산다"는 숫자보다, <b>기존 치료로 설명이 안 되는 차이를 어디서 찾으려 했는가</b>라는 선택의 기록에 있다고 봅니다. 그 선택이 옳았는지는 외부 검증이 나와야 알 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="warn">
+  <h2>⚠ 주의할 점 / 근거 수준</h2>
+  <ul>
+    <li><b>학술지 게재 논문이 아니라 박사학위논문입니다.</b></li>
+    <li><b>외부 검증 코호트가 없고</b>, 생검 과정의 음성 대조군도 없었다고 저자가 밝혔습니다.</li>
+    <li>종양 위치와 담도 배액(스텐트 등)의 영향은 따로 평가하지 못했다고 밝혔습니다.</li>
+    <li>이 연구는 <b>연관</b>을 보여줍니다. MS-3 세균이 생존기간을 짧게 만든다는 인과나, 그 세균을 없애면 좋아진다는 근거는 없습니다.</li>
+    <li>브리핑 작성자 주석: 원문의 생존기간 신뢰구간 숫자는 두 군이 서로 바뀐 것으로 보여 인용하지 않았고, 병기별 인원 합계가 전체와 10명 차이 나는 부분도 원문 그대로 두었습니다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>💬 함께 생각해 볼 질문</h2>
+  <ol>
+    <li>치료 반응과는 무관한데 전체생존기간만 갈렸다면, 그 차이는 어디에서 생긴 것일까요?</li>
+    <li>구강 세균이 섞인 패턴이라는 점에서, 종양 속 세균의 출처를 확인하려면 어떤 검사가 필요할까요?</li>
+    <li>기존 치료 개선(1번 길)과 전혀 다른 것 생각하기(2번 길), 지금 췌장암에서는 어느 쪽에 더 무게가 실리고 있을까요?</li>
+  </ol>
+  <p><span class="tag">마이크로바이옴</span><span class="tag">종양 내 미생물</span><span class="tag">췌장암</span><span class="tag">PDAC</span><span class="tag">Streptococcus</span><span class="tag">예후</span><span class="tag">백규현</span><span class="tag">타임라인</span></p>
+</section>
+
+<section>
+  <h2>📖 용어 정리</h2>
+  <table>
+    <tr><th style="width:34%">검체</th><td>검사를 위해 몸에서 떼어낸 재료. 피·소변·조직 조각 등.</td></tr>
+    <tr><th>생검 (EUS-FNB)</th><td>내시경 초음파로 보면서 바늘을 찔러 조직 조각을 떼어내는 검사. 췌장암 진단 때 흔히 합니다.</td></tr>
+    <tr><th>마이크로바이옴</th><td>몸의 한 자리에 사는 미생물 전체와 그 유전정보.</td></tr>
+    <tr><th>종양 내 미생물</th><td>종양 조직 안에 있는 세균·곰팡이 등 미생물.</td></tr>
+    <tr><th>미생물 시그니처(패턴)</th><td>세균 한 종이 아니라, 함께 나타나는 세균 무리의 모양. 이 논문은 10개를 찾았습니다.</td></tr>
+    <tr><th>16S rRNA 시퀀싱</th><td>세균 DNA의 특정 부위를 읽어 어떤 세균이 있는지 알아내는 검사.</td></tr>
+    <tr><th>전체생존기간</th><td>진단·치료 시작부터 사망까지의 기간. 이 논문의 15.8개월·19.7개월이 이것입니다.</td></tr>
+    <tr><th>무진행생존기간</th><td>암이 커지지 않고 버틴 기간. 이 논문에서는 패턴과 연관이 없었습니다.</td></tr>
+    <tr><th>위험비 (HR)</th><td>두 군의 사망 위험을 비교한 숫자. 1.60이면 한쪽 위험이 1.6배라는 뜻입니다.</td></tr>
+    <tr><th>바이오마커</th><td>병의 경과나 치료 반응을 미리 가늠하게 해 주는 측정 지표.</td></tr>
+    <tr><th>담관염</th><td>담도가 막혀 고인 담즙에 세균이 번식한 감염. 막힘 자체로 생기는 염증과는 구분합니다.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>🔗 이 글에서 언급한 논문들</h2>
+  <ul>
+    <li><a href="https://doi.org/10.1126/science.aah5043" target="_blank" rel="noopener">Geller 등, Science 2017</a> — 종양 속 세균이 항암제 젬시타빈을 분해한다는 보고 (백 교수 논문 참고문헌)</li>
+    <li><a href="https://doi.org/10.1158/2159-8290.CD-17-1134" target="_blank" rel="noopener">Pushalkar 등, Cancer Discovery 2018</a> — 췌장암 미생물이 면역을 억제한다는 보고 (백 교수 논문 참고문헌)</li>
+    <li><a href="https://doi.org/10.1016/j.cell.2019.07.008" target="_blank" rel="noopener">Riquelme 등, Cell 2019</a> — 미생물 구성과 장기 생존의 연관 (백 교수 논문 참고문헌)</li>
+    <li><a href="https://doi.org/10.1126/science.aay9189" target="_blank" rel="noopener">Nejman 등, Science 2020</a> — 암종별 종양 내 세균 지도</li>
+    <li><a href="https://doi.org/10.1016/j.cell.2022.09.005" target="_blank" rel="noopener">Narunsky-Haziza 등, Cell 2022</a> — 종양 속 곰팡이(마이코바이옴)</li>
+    <li><a href="https://doi.org/10.1016/j.cell.2022.09.015" target="_blank" rel="noopener">Dohlman 등, Cell 2022</a> — 소화기·폐 종양의 곰팡이</li>
+    <li><a href="https://doi.org/10.3389/fmicb.2025.1555479" target="_blank" rel="noopener">Kim B 등, Frontiers in Microbiology 2025</a> — 황진혁 교수 팀, 췌장암 환자의 침·대변·혈액 미생물</li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4504638/" target="_blank" rel="noopener">백규현 등, Medicine 2015</a> — 전이 부위와 예후</li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/28324747/" target="_blank" rel="noopener">Lee 등(백규현 공저), 2017</a> — FOLFIRINOX 용량 조절</li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5293435/" target="_blank" rel="noopener">Kim 등(백규현 공저), Medicine 2017</a> — 혈청 IL-6와 진행 양상</li>
+  </ul>
+</section>
+
+<section>
+  <h2>📚 원문 정보</h2>
+  <p>백규현(Kyu-Hyun Paik). Intratumor Microbiome of Pancreatic Cancer for Predicting Survival Outcomes (췌장선암 종양 내 미생물군 분석을 통한 생존 예후 예측). 서울대학교 대학원 의학과 중개의학 전공 박사학위논문, 2026년 8월. 분당서울대병원 췌장암 유전체 연구 프로젝트(PCGR) 검체 사용, IRB X-2311-867-902 동의 면제. 공개 원문 링크는 확인되지 않았습니다.</p>
+  <p>시간축의 세계 연구: Geller et al., Science 2017; Pushalkar et al., Cancer Discovery 2018; Riquelme et al., Cell 2019; Nejman et al., Science 2020. 팀 연구: Kim B et al., Frontiers in Microbiology 2025. 백규현 교수 이력은 공개된 이력서와 과거 논문 기록을 바탕으로 정리했습니다.</p>
+</section>
+
+<footer>
+  <p>히포크라테스의 친구들 · 마이크로바이옴과 암 브리핑 시리즈 | 글: 꿈많은사람2 | 원문: 백규현, 서울대학교 박사학위논문 (2026년 8월) | 이 글에서 「AI 뮤즈 판단」 라벨이 붙은 부분은 원문이 아닌 작성 측 해석이며, 「꿈많은사람2 질문」은 뜻을 바꾸지 않고 문체만 다듬은 것입니다. 의료적 결정은 반드시 담당 의료진과 상의하세요.</p>
+</footer>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var el = document.getElementById('scene');
+  if (window.THREE && el) {
+    var w = el.clientWidth, h = 230;
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(45, w/h, 0.1, 100);
+    camera.position.z = 9;
+    var renderer = new THREE.WebGLRenderer({alpha:true, antialias:true});
+    renderer.setSize(w, h);
+    el.appendChild(renderer.domElement);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.75));
+    var light = new THREE.PointLight(0xffffff, 0.9);
+    light.position.set(5, 6, 8); scene.add(light);
+    var tumor = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(1.55, 3),
+      new THREE.MeshStandardMaterial({color:0x6b4fa1, roughness:0.55, flatShading:true})
+    );
+    scene.add(tumor);
+    var colors = [0xc2610c, 0x0f766e, 0xd9a441, 0x8a6fc0, 0xb45309];
+    var microbes = [];
+    for (var i=0;i<70;i++){
+      var r = 0.07 + Math.random()*0.13;
+      var m = new THREE.Mesh(
+        new THREE.SphereGeometry(r, 12, 12),
+        new THREE.MeshStandardMaterial({color:colors[i%colors.length], roughness:0.4})
+      );
+      var theta = Math.random()*Math.PI*2, phi = Math.acos(2*Math.random()-1);
+      var dist = 2.1 + Math.random()*1.7;
+      m.userData = {theta:theta, phi:phi, dist:dist, speed:0.15+Math.random()*0.35, bob:Math.random()*Math.PI*2};
+      microbes.push(m); scene.add(m);
+    }
+    var t = 0;
+    (function animate(){
+      requestAnimationFrame(animate);
+      t += 0.008;
+      tumor.rotation.y = t*0.5; tumor.rotation.x = Math.sin(t*0.7)*0.18;
+      microbes.forEach(function(m){
+        var u = m.userData, a = u.theta + t*u.speed;
+        m.position.set(
+          u.dist*Math.sin(u.phi)*Math.cos(a),
+          u.dist*Math.cos(u.phi)*0.72 + Math.sin(t*2+u.bob)*0.08,
+          u.dist*Math.sin(u.phi)*Math.sin(a)
+        );
+      });
+      renderer.render(scene, camera);
+    })();
+  }
+  document.getElementById('fontBtn').addEventListener('click', function(){
+    document.body.classList.toggle('large');
+    this.textContent = document.body.classList.contains('large') ? '글자 원래대로' : '글자 크게 보기';
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var t = document.getElementById('summaryBox').innerText;
+    var done = function(){ document.getElementById('copyBtn').textContent = '복사됨 ✓'; setTimeout(function(){ document.getElementById('copyBtn').textContent = '요약 복사하기'; }, 2000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(done); }
+    else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy');}catch(e){} document.body.removeChild(ta); done(); }
+  });
+  var filters = document.querySelectorAll('.filter');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var f = btn.getAttribute('data-f');
+      document.querySelectorAll('#timeline .ev').forEach(function(ev){
+        var show = (f === 'all') || ev.classList.contains(f) || ev.classList.contains('both');
+        ev.classList.toggle('hide', !show);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

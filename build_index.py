@@ -32,6 +32,12 @@ AUTHORS = {
     "zong": "Zhi Zong 외",
     "cao": "Yuanlong Cao 외",
     "hu": "Zixuan Hu 외",
+    "meng-jiayi": "Jiayi Meng 외",
+    "meng-yue": "Yue Meng 외",
+    "fan": "Y Fan, X Wang",
+    "lu": "Guan Lu 외",
+    "lin": "Gao-Yang Lin 외",
+    "paik": "백규현 (Kyu-Hyun Paik)",
 }
 
 ROOT = Path(__file__).parent
