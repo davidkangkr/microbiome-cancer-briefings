@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko" data-variant="briefing"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대장암 미생물 지문, 나이와 검사법이 달라도 비슷할까? — Pekel 등 메타분석</title>
+<meta name="description" content="Pekel 등 2026년 Cell Host & Microbe 메타분석 3분 브리핑. 27개 연구 대변 6,779개 재분석에서 대장암 미생물 패턴, 나이·병기·식이섬유와의 관계를 구분해 설명합니다.">
+<meta name="keywords" content="Pekel, colorectal cancer, 대장암, gut microbiome, 장 미생물, Fusobacterium, Lachnospira, meta-analysis, dietary fiber, 식이섬유, Cell Host and Microbe">
+<meta name="author" content="꿈많은사람2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Fenbendazole new-design theme, extracted 2026-12-28 from davidkangkr.github.io/drug-formulation-survey/docs/new-design/2026-12-14-fenbendazole-public-denial-institutional-patents.html (repo SHA 81e6d41c) */
+
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1530,#e9ecf6);--mute:light-dark(#4d5672,#a9b1c9);
+--band:light-dark(#0b1f4b,#0d1d45);--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#22305a);
+--p:light-dark(#0f8a7e,#3cc6b6);--b:light-dark(#2f5fd0,#7fa2ff);--hot:light-dark(#d00f56,#ff5c98)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding:clamp(30px,5vw,60px) max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+header.band{background:var(--band);color:var(--band-ink,#fff);padding-bottom:28px}
+h1{font:800 clamp(28px,4.8vw,46px)/1.2 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+header p{margin:0;max-width:44em;color:var(--band-mute,#cfd8f0)}
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:22px 0 0;padding:0;list-style:none}
+.wall a{display:block;color:var(--band-ink,#fff);text-decoration:none;font-size:14px;line-height:1.4}
+.wall a:focus-visible,summary:focus-visible,.toc a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.ph{background:#fff;border-radius:10px;display:block;overflow:hidden}
+.ph img{display:block;width:100%;height:100%;object-fit:contain}
+.wall .ph{aspect-ratio:5/6;padding:8px;margin-bottom:6px}
+.wall b{display:block}.wall span.s{color:var(--band-mute,#cfd8f0);font-size:13.5px}
+h2{font:800 clamp(24px,3.4vw,34px)/1.25 "Red Hat Display","Noto Sans KR",sans-serif;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.4;margin:30px 0 6px}
+p{margin:0 0 12px;max-width:44em}
+a{color:var(--b)}
+section+section{border-top:1px solid var(--line)}
+.term{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;margin:0 0 6px;font-size:16px;color:var(--mute)}
+.term .e{font-size:24px}.term b{font-size:20px;color:var(--ink)}
+.def{font-size:19px;font-weight:700;line-height:1.55}
+.small{font-size:14.5px;color:var(--mute)}
+.lay{list-style:none;margin:18px 0 0;padding:0}
+.lay li{display:grid;grid-template-columns:44px 15em minmax(0,1fr);gap:2px 12px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.lay .e{font-size:26px;line-height:1}
+.lay .n b{font-size:19px;margin-right:6px}.lay .n span{font-size:14px;color:var(--mute);margin-right:5px}
+.lay .x{color:var(--mute)}.lay .x b{color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 36px;align-items:start}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 14px;margin:18px 0}
+figure{margin:0}
+.four .ph{aspect-ratio:1/1.05;padding:10px;border:1px solid var(--line)}
+figcaption{font-size:14.5px;line-height:1.5;color:var(--mute);margin-top:7px}
+figcaption b{display:block;color:var(--ink);font-size:16.5px}
+.lbl{border:1px solid var(--line);padding:6px}
+.num{display:inline-grid;place-items:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--ink);color:var(--bg);font:700 .82em/1 "Red Hat Display",sans-serif;vertical-align:.08em}
+.wall .num{background:var(--band-ink,#fff);color:var(--band);margin-bottom:3px}
+.key{border-left:4px solid var(--hot);background:var(--panel);border-radius:0 10px 10px 0;padding:13px 16px;margin:18px 0;max-width:46em}
+.key p{margin:0}.key p+p{margin-top:8px}
+.bars{display:grid;gap:11px;margin:16px 0 10px;max-width:760px}
+.bars .r{display:grid;grid-template-columns:13.5em minmax(0,1fr) 5.8em;gap:2px 12px;align-items:center;font-size:15px}
+.bars .t small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4}
+.bars i{display:block;height:20px;border-radius:4px;background:var(--p)}
+.bars .tr{display:flex;height:26px;border-radius:13px;overflow:hidden;background:var(--line)}.bars .tr i{height:auto;border-radius:0}
+.bars .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.same i{background:var(--hot)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:10px 10px 10px 0;text-align:left;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:500}
+.en{font-weight:500;color:var(--mute);font-size:.88em;white-space:nowrap}.eq .sum .en{color:inherit}
+.fp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0 18px}
+.fp>div{border-radius:12px;padding:13px 16px;border:2px solid var(--b)}.fp .q{border-color:var(--p)}.fp small{display:block;font-size:14.5px;color:var(--mute)}.fp>div>b{font-size:18.5px;line-height:1.45}.fp p{margin:5px 0 0;font-size:15.5px}
+.tf{color:var(--b)!important}.tq{color:var(--p)!important}
+.cnt{max-width:760px}.cnt th,.cnt td{padding:9px 10px 9px 0;vertical-align:middle}.cnt thead th{font-size:16px;font-weight:700}.cnt thead small{display:block;font-weight:400;font-size:13.5px;color:var(--mute)}
+.cnt tbody th{color:var(--ink);font-size:15.5px;font-weight:400;width:15em}.cnt tbody th>i{display:inline-grid;place-items:center;width:26px;height:24px;border-radius:6px;background:var(--b);color:var(--bg);font:700 13.5px/1 "Red Hat Display",sans-serif;margin-right:9px}
+.cnt .d{display:flex;flex-wrap:wrap;gap:4px}.cnt .d i{width:13px;height:13px;border-radius:3px;background:var(--p)}
+.cnt td:last-child,.cnt th:last-child{text-align:right;padding-right:0;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.cnt .g>*{border-top:2px solid var(--mute)}.cnt tfoot>tr>*{font-size:18px;font-weight:800;border:0;border-top:2px solid var(--ink)}
+.uses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin:16px 0 4px}
+.uses div{border-top:3px solid var(--p);padding-top:10px}
+.uses b{font-size:18px}.uses span{color:var(--mute);font-size:14.5px}.uses p{margin:4px 0 10px;font-size:15.5px}
+details{border-top:1px solid var(--line);max-width:760px}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:48px;padding:12px 30px 12px 0;font-weight:700;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:8px;font:800 22px/1.4 "Red Hat Display",sans-serif;color:var(--b)}
+details[open] summary::after{content:"\2212"}
+.ans dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:9px 12px;margin:0}
+.ans dl{padding-bottom:14px}.ans dt{font-weight:700}.ans dd{margin:0}
+nav{border-block:1px solid var(--line);padding:clamp(24px,4vw,40px) max(5vw,16px)}
+.toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 28px}
+.toc h3{font-size:15px;color:var(--mute);margin:10px 0 2px}.toc ul{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:8px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);line-height:1.4;padding:6px 0}.toc a:hover{color:var(--b)}
+.sn{font:800 1em/1.4 "Red Hat Display","Noto Sans KR",sans-serif;color:var(--p);font-variant-numeric:tabular-nums}.term .sn{font-size:24px}.toc .sn{flex:0 0 2.3em}
+.sum30{background:var(--panel)}.sum30 ul{margin:0;padding-left:1.4em;max-width:46em;font-size:17.5px}.sum30 li{margin:0 0 10px;padding-left:4px}
+section[id],h2[id],h3[id]{scroll-margin-top:12px}
+footer.band{background:var(--panel);font-size:15px}
+footer h2{font-size:22px}footer ul{margin:0 0 16px;padding-left:20px}footer li{margin:6px 0;overflow-wrap:anywhere}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0}
+.eq div{background:var(--panel);border-radius:10px;padding:10px 16px}.eq small{display:block;color:var(--mute);font-size:14px}.eq b{font-size:18px}.eq i{font:800 22px/1 "Red Hat Display",sans-serif;color:var(--mute)}
+.eq .sum{background:var(--p);color:light-dark(#fff,#07231f)}.eq .sum small{color:inherit}
+.han{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0}
+.han>div{border:1px solid var(--line);border-radius:12px;padding:14px 18px}.han p{margin:0 0 4px}.han .w{font-size:18px;font-weight:700}.han .w span{font-size:36px;line-height:1.3;margin-right:6px}.han .m{font-size:20px;font-weight:800;color:var(--p)}
+.cmp{max-width:760px}.cmp small{display:block;color:var(--mute);font-size:13.5px;font-weight:400}.cmp td+td{font-weight:700}.cmp .no{color:var(--hot)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:640px;margin:14px 0}.pair .ph{aspect-ratio:5/7.4;background:#fff}
+.vs{max-width:640px}.vs td:first-child{color:var(--mute);width:8.5em}.vs td+td{font-weight:700}.vs .no{color:var(--hot)}
+.w3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:820px}.w2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px}.two2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.five{grid-template-columns:repeat(5,minmax(0,1fr))}.wide{max-width:640px;margin:14px 0 18px}.wide .ph{padding:12px}
+.nat{max-width:760px}.nat .g th{background:var(--panel);color:var(--ink);font-weight:700;font-size:15.5px;padding:8px 10px}.nat td:first-child{padding-left:10px;white-space:nowrap}
+.srcs td:first-child{white-space:nowrap}.srcs{font-size:14.5px}
+.glo{margin:6px 0 0;max-width:900px}.glo div{display:grid;grid-template-columns:19em minmax(0,1fr);gap:2px 14px;padding:9px 0;border-top:1px solid var(--line)}.glo dt{font-weight:700}.glo dt span{font-weight:400;font-size:14px;color:var(--mute);margin-left:3px}.glo dd{margin:0}
+.mix{max-width:640px}.mix td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.list{padding-left:20px;max-width:46em}.list li{margin:5px 0}
+.why{padding-left:1.4em;margin:18px 0;max-width:46em}.why li{margin:0 0 14px;padding-left:4px}.why li>b{font-size:18.5px}.why p{margin:3px 0 0}
+@media(max-width:760px){
+#read .two figure{order:-1}
+.han{gap:10px}.han>div{padding:12px}.han .w span{display:block}
+.eq{gap:8px}.eq div{padding:8px 12px}.eq b{font-size:16.5px}
+.wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+.four{grid-template-columns:repeat(2,minmax(0,1fr))}.glo div{grid-template-columns:minmax(0,1fr)}.five{grid-template-columns:repeat(2,minmax(0,1fr))}.w3{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px}.w3 .ph{padding:4px}.w3 figcaption b{font-size:15px}
+.cnt tbody th{width:9.2em}.cnt tbody th>span{display:inline-block;vertical-align:middle;max-width:5.6em}.cnt tbody .en{display:block}.cnt .d i{width:11px;height:11px}.fp{gap:10px}.fp>div{padding:11px 12px}.fp>div>b{font-size:16.5px}
+.two,.uses,.two2,.toc{grid-template-columns:minmax(0,1fr)}
+.lay li{grid-template-columns:38px minmax(0,1fr)}.lay .x{grid-column:2}
+.bars .r{grid-template-columns:minmax(0,1fr) auto}.bars .t{grid-column:1}.bars .v{grid-column:2;grid-row:1}.bars .g{grid-column:1/-1}
+.bars .t small{display:inline;margin-left:6px}
+.ans dl{grid-template-columns:minmax(0,1fr);gap:0}.ans dd{margin:0 0 12px}
+table.co,table.co tbody,table.co tr,table.co td{display:block}table.co thead{display:none}
+table.co tr{border-bottom:1px solid var(--line);padding:10px 0}table.co td{border:0;padding:1px 0}
+table.co td[data-l]::before{content:attr(data-l) " ";color:var(--mute);font-size:14px}
+}
+:root{--den:light-dark(#d00f56,#e8447f);--pat:light-dark(#2f5fd0,#5b82ec)}
+svg text{font-family:inherit}
+.t{fill:var(--ink)}.tm{fill:var(--mute)}.st{stroke:var(--ink);fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}.hd{fill:var(--bg);stroke:var(--ink);stroke-width:3.2}
+.fig{margin:20px 0 22px;max-width:600px}.fig svg{display:block;width:100%;height:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 44px;align-items:center}
+.hero .lead{font-size:clamp(19px,2.4vw,24px);font-weight:700;line-height:1.45;color:var(--band-ink,#fff);margin-bottom:14px}
+.hero svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+.hero .st{stroke:var(--band-ink,#fff)}.hero .hd{fill:var(--band);stroke:var(--band-ink,#fff)}
+/* 문서 지도 */
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:0 56px;align-items:start;margin:20px 0 0;max-width:980px}
+.doc{display:block;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;color:var(--ink);text-decoration:none;background:var(--bg);line-height:1.45}
+a.doc:hover{border-color:var(--b)}a.doc:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.doc b{display:block;font-size:17px}.doc small{display:block;color:var(--mute);font-size:14.5px}
+.root{position:relative}.now{background:var(--band);border-color:var(--b);color:var(--band-ink,#fff)}.root b{font-size:20px}.now small{color:var(--band-mute,#cfd8f0)}
+.here{display:inline-block;background:var(--band-ink,#fff);color:var(--band);font-weight:800;font-size:14px;border-radius:99px;padding:2px 12px;margin-bottom:8px}
+.root::after{content:"";position:absolute;left:100%;top:13px;width:28px;border-top:2px solid var(--mute)}
+.ways{display:grid;gap:22px;margin-left:-28px;padding-left:28px}
+.way{position:relative}.way::before{content:"";position:absolute;left:-28px;top:14px;width:20px;border-top:2px solid var(--mute)}
+.way::after{content:"";position:absolute;left:-28px;border-left:2px solid var(--mute)}.way:first-child::after{top:14px;bottom:-22px}.way:last-child::after{top:0;height:16px}
+.way h3{font-size:16.5px;margin:0 0 8px}.way ol{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.way .one{grid-template-columns:minmax(0,1fr)}
+/* 약 비교, 숫자 */
+.start{display:grid;gap:14px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;color:var(--mute);margin:0 0 4px}.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:start}
+.chart{max-width:440px;margin:0}.chart svg{width:100%;height:auto;display:block;margin:-10px 0}
+.big{display:flex;gap:16px;align-items:center;margin:14px 0}.big strong{flex:none;font:800 68px/1 "Red Hat Display","Noto Sans KR",sans-serif;white-space:nowrap}.big span{font-size:17px;line-height:1.5}
+.st7 td:nth-child(5){white-space:nowrap}.st7 td:first-child{white-space:nowrap;font-weight:700}
+.two-read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:14px 0 18px}
+.two-read>div{border:1.5px dashed var(--mute);border-radius:12px;padding:14px 16px}.two-read .near{border:2px solid var(--pat)}
+.two-read .e{font-size:26px;line-height:1.2;display:block}.two-read b{font-size:17.5px;line-height:1.45;display:block;margin:4px 0}.two-read p{margin:0;font-size:15px;color:var(--mute)}
+
+/* chips/src */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{display:inline-block;border:1.5px solid var(--line);border-radius:99px;font-size:14px;font-weight:700;line-height:1.4;padding:3px 11px;background:var(--bg)}
+.chip.on{background:var(--pat);border-color:var(--pat);color:light-dark(#fff,#040d26)}.chip.off{border-style:dashed;border-color:var(--mute);color:var(--mute)}
+.note{display:inline-block;font-size:13.5px;font-weight:700;color:var(--mute);border:1px dashed var(--mute);border-radius:6px;padding:0 7px;margin-right:6px}
+.pcs{display:grid;gap:18px;margin:18px 0;max-width:980px}
+.pc{border:1.5px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 24px;align-items:start}
+.pc>svg{width:132px;height:auto;display:block}.pc h3{margin:0;font-size:21px;line-height:1.35}.pc h3 small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.pc dl,.dl{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:6px 12px;margin:10px 0 0;font-size:15.5px}.pc dt,.dl dt{color:var(--mute)}.pc dd,.dl dd{margin:0}
+.pc details{margin-top:10px;border-bottom:0!important}.pc summary{font-size:15px;min-height:44px;padding:10px 30px 10px 0}
+.src{margin:14px 0 0}.src h3{margin:22px 0 4px;font-size:17.5px}
+.src ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;font-size:15px}
+.src li{border-top:1px solid var(--line)}.src li a{display:block;padding:8px 0;line-height:1.45;overflow-wrap:anywhere}.src li small{display:block;color:var(--mute);font-size:13.5px;text-decoration:none}
+.ic{fill:none;stroke-width:3;stroke:var(--mute)}
+@media(max-width:760px){.pc{grid-template-columns:84px minmax(0,1fr);padding:15px;gap:4px 14px}.pc>svg{width:84px}.pc .b{display:contents}.pc .b>*{grid-column:1/-1}.pc .b>.hd2{grid-column:2}
+.pc dl,.dl{grid-template-columns:minmax(0,1fr);gap:0}.pc dd,.dl dd{margin:0 0 8px}.pc dt,.dl dt{font-size:14px}.src ul{grid-template-columns:minmax(0,1fr)}}
+.know+p,.know+details{margin-top:20px}
+
+/* briefing-theme-fenbendazole — color variants (2026-12-28)
+   구조·레이아웃·폰트·그래픽 규칙은 모든 변형이 동일하다. 바뀌는 것은 아래 색 변수뿐이다.
+   사용법: <html lang="ko" data-variant="community"> 처럼 지정하고,
+   단일 파일이면 theme.css 뒤에 이 파일 내용을 같은 <style>에 이어 붙인다.
+   data-variant가 없으면 기본값 briefing(원본 펜벤다졸 테마)이다.
+   의미 매핑(전 변형 공통): --p 긍정/주요 수치, --b 링크/대비 입장(--pat),
+   --hot 신호/경고/AI 판단(--den), --ink 본문, --mute 보조, --line 테두리,
+   --panel 패널 바탕, --band 헤더 밴드, --band-ink 밴드 위 글자, --band-mute 밴드 위 보조 글자. */
+
+/* 1. briefing — 기본. 화요일/목요일 주간 브리핑, 30초 요약 중심 */
+:root, :root[data-variant="briefing"]{color-scheme:light dark;
+--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0e1530,#e9ecf6);--mute:light-dark(#4d5672,#a9b1c9);
+--band:light-dark(#0b1f4b,#0d1d45);--band-ink:#ffffff;--band-mute:#cfd8f0;
+--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#22305a);
+--p:light-dark(#0f8a7e,#3cc6b6);--b:light-dark(#2f5fd0,#7fa2ff);--hot:light-dark(#d00f56,#ff5c98);
+--den:light-dark(#d00f56,#e8447f);--pat:light-dark(#2f5fd0,#5b82ec)}
+
+/* 2. expert — 7단계 분석, 전문가 companion. 차분한 슬레이트+인디고, 경고는 앰버가 아닌 적색 유지 */
+:root[data-variant="expert"]{color-scheme:light dark;
+--bg:light-dark(#f7f8fa,#0b0e14);--ink:light-dark(#161a22,#e6e9f0);--mute:light-dark(#556070,#9aa6b8);
+--band:light-dark(#1c2433,#121826);--band-ink:#f2f5fa;--band-mute:#aebacd;
+--panel:light-dark(#eceff4,#161d2b);--line:light-dark(#d3d9e2,#28344a);
+--p:light-dark(#0e7c86,#38b8c4);--b:light-dark(#3d4fa8,#93a5f5);--hot:light-dark(#c2183f,#ff5c7a);
+--den:light-dark(#c2183f,#e84a68);--pat:light-dark(#3d4fa8,#7d90e8)}
+
+/* 3. community — 회원용 쉬운 설명. 따뜻한 크림+테라코타+세이지, 폰 가독성 우선 */
+:root[data-variant="community"]{color-scheme:light dark;
+--bg:light-dark(#fdf8f1,#1d1712);--ink:light-dark(#2b2118,#f3e9dc);--mute:light-dark(#6f5d4c,#c2ab93);
+--band:light-dark(#7a3b21,#3d2114);--band-ink:#fff7ee;--band-mute:#f0d3ba;
+--panel:light-dark(#f7ecdd,#2a2019);--line:light-dark(#e6d5bf,#4a3828);
+--p:light-dark(#4d7c4d,#8fc48f);--b:light-dark(#b3541e,#f0a266);--hot:light-dark(#c2183f,#ff7a93);
+--den:light-dark(#c2183f,#e84a68);--pat:light-dark(#b3541e,#e08a4c)}
+
+/* 4. newspaper — 가격·정책·사회 이슈 소개. 흰 바탕, 검정 밴드, 신문 빨강 */
+:root[data-variant="newspaper"]{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#555555,#b5b5b5);
+--band:light-dark(#111111,#000000);--band-ink:#ffffff;--band-mute:#d8d8d8;
+--panel:light-dark(#f4f4f2,#1e1e1e);--line:light-dark(#d9d9d9,#3a3a3a);
+--p:light-dark(#1a6b4a,#4cc38a);--b:light-dark(#14467c,#6cb2f5);--hot:light-dark(#c8102e,#ff5c6e);
+--den:light-dark(#c8102e,#e83a4e);--pat:light-dark(#14467c,#4c8fd6)}
+
+/* 5. academic — 논문 위치·연구자 선택 재구성. 아이보리+남색+버건디 */
+:root[data-variant="academic"]{color-scheme:light dark;
+--bg:light-dark(#fbfaf6,#10131c);--ink:light-dark(#1b2432,#e8ebf2);--mute:light-dark(#5a6577,#a3aec2);
+--band:light-dark(#1b3a5c,#122740);--band-ink:#f4f7fc;--band-mute:#bccfe6;
+--panel:light-dark(#f0f2f6,#182136);--line:light-dark(#d8dee8,#2a3852);
+--p:light-dark(#2e6e5e,#5cb8a2);--b:light-dark(#1b4f8a,#7db1e8);--hot:light-dark(#8a1f2d,#ff7a8a);
+--den:light-dark(#8a1f2d,#d94a5e);--pat:light-dark(#1b4f8a,#5c93d6)}
+
+/* 6. case — 해외 호전 사례. 모래색+깊은 녹색+녹슨색, 이야기 흐름 중심 */
+:root[data-variant="case"]{color-scheme:light dark;
+--bg:light-dark(#fdfaf3,#141a16);--ink:light-dark(#22302a,#e9f0ea);--mute:light-dark(#5f7268,#a8bcb0);
+--band:light-dark(#14532d,#0d3520);--band-ink:#f2fbf4;--band-mute:#bfe3cc;
+--panel:light-dark(#eef5ee,#1c2820);--line:light-dark(#d5e3d5,#2f4636);
+--p:light-dark(#15803d,#4ade80);--b:light-dark(#b45309,#fbbf24);--hot:light-dark(#c2183f,#ff7a93);
+--den:light-dark(#c2183f,#e84a68);--pat:light-dark(#b45309,#e8a33d)}
+
+
+.in{margin-inline:auto}
+.sum30 ul,.key,.fig,.know,.src,.glo{margin-inline:auto}
+p,.def{margin-inline:auto}
+.term,h2,h3{text-align:center;justify-content:center}
+.premise{background:var(--panel);border:1.5px dashed var(--mute);border-radius:12px;padding:14px 18px;max-width:760px;margin:0 auto}
+.premise ul{margin:6px 0 0;padding-left:1.3em}
+.easy{border-left:4px solid var(--p);background:var(--panel);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px auto;max-width:46em}
+.easy b{color:var(--p)}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:860px}
+.know>div{border:1.5px solid var(--line);border-radius:12px;padding:14px 18px}
+@media(max-width:760px){.know{grid-template-columns:minmax(0,1fr)}.big strong{font-size:44px}}
+
+</style></head><body>
+
+<header class="band"><div class="in">
+<p class="term" style="color:var(--band-mute)"><span class="e">🦠</span><b style="color:var(--band-ink)">마이크로바이옴과 암 · 3분 브리핑</b></p>
+<h1 style="text-align:center">대장암의 미생물 지문은 나이와 검사법이 달라도 비슷할까?</h1>
+<p class="lead" style="text-align:center;margin-inline:auto">기존 연구 27개의 대변 자료 6,779개를 같은 방식으로 다시 계산했더니, 대장암과 연결된 세균 패턴이 젊은 환자와 고령 환자에서 거의 같게 나타났습니다.</p>
+<p style="text-align:center;margin-inline:auto">Pekel 등 · <i>Cell Host &amp; Microbe</i> · 온라인 공개 2026년 6월 24일 · 학술지 호 2026년 7월 8일, 34(7):1462–1476.e5 · 꿈많은사람2</p>
+</div></header>
+
+<section class="band"><div class="in">
+<div class="premise"><b>먼저, 이 글의 전제</b>
+<ul>
+<li>새 환자를 모집한 치료 시험이 아닙니다. 이미 공개된 연구 자료를 다시 분석한 <b>메타분석</b>입니다.</li>
+<li>대변 미생물 패턴이 대장암과 <b>연관</b>됐다는 결과이며, 그 세균이 암을 일으켰다는 인과 증명은 아닙니다. 저자들도 인과를 가릴 수 없다고 적었습니다.</li>
+<li>지금 바로 쓰는 진단검사가 아닙니다. 저자들은 기존 대변 면역화학검사(FIT) 수준에 아직 못 미친다고 비교했습니다.</li>
+<li>원문 전문(공개본)을 읽고 썼습니다. Blacklight 난수 데이터 목록(500편)에서 이 논문의 DOI는 찾지 못했습니다. 목록에 없다는 것이 안전 보증은 아닙니다.</li>
+</ul></div>
+</div></section>
+
+<section class="band sum30"><div class="in">
+<p class="term"><span class="e">⏱️</span><b>30초 요약</b></p>
+<ul>
+<li><b>규모:</b> 15개국 27개 연구, 대변 샘플 6,779개. 여기에 종양 조직 906개(종양 457개, 옆 정상 조직 449개)를 따로 비교했습니다.</li>
+<li><b>패턴:</b> <i>Fusobacterium</i>, <i>Peptostreptococcus</i>, <i>Parvimonas</i>, <i>Porphyromonas</i>는 대장암 쪽에서 늘고, 단쇄지방산 생산과 연결된 <i>Lachnospira</i> 등은 줄었습니다.</li>
+<li><b>나이:</b> 50세 미만 조기 발병과 50세 이상에서 패턴이 거의 같았습니다.</li>
+<li><b>식이:</b> 식이섬유를 많이 먹을수록 대장암 미생물 점수가 낮았고, 섬유를 늘린 식이 개입 뒤 점수가 내려갔습니다. 암이 줄었다는 결과는 아닙니다.</li>
+</ul>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="sn">1</span><span class="e">🚶</span><b>연구의 흐름</b></p>
+<h2>새로 채취하지 않고, 흩어진 자료를 한 자로 다시 쟀습니다</h2>
+<figure class="fig" style="max-width:900px">
+<svg viewBox="0 0 900 240" role="img" aria-label="기존 대변과 종양 조직 자료를 같은 방식으로 다시 계산해 패턴을 비교하고 식이 자료와 대조하는 흐름도">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" style="fill:var(--mute)"/></marker></defs>
+<circle cx="70" cy="55" r="22" class="hd"/><path d="M70 77 V135 M70 95 L35 120 M70 95 L105 120 M70 135 L42 195 M70 135 L100 195" class="st"/>
+<text x="70" y="228" text-anchor="middle" class="t" font-size="17" font-weight="700">기존 연구의 사람들</text>
+<path d="M125 110 H185" style="stroke:var(--mute);stroke-width:3" marker-end="url(#ar)"/>
+<rect x="195" y="55" width="150" height="110" rx="14" style="fill:var(--panel);stroke:var(--line);stroke-width:2"/>
+<text x="270" y="95" text-anchor="middle" class="t" font-size="18" font-weight="700">대변 6,779개</text>
+<text x="270" y="125" text-anchor="middle" class="tm" font-size="15">27개 연구 · 15개국</text>
+<text x="270" y="148" text-anchor="middle" class="tm" font-size="15">종양 조직 906개 별도</text>
+<path d="M355 110 H415" style="stroke:var(--mute);stroke-width:3" marker-end="url(#ar)"/>
+<rect x="425" y="55" width="150" height="110" rx="14" style="fill:var(--panel);stroke:var(--b);stroke-width:2"/>
+<text x="500" y="95" text-anchor="middle" class="t" font-size="18" font-weight="700">같은 방식으로</text>
+<text x="500" y="125" text-anchor="middle" class="t" font-size="18" font-weight="700">다시 계산</text>
+<text x="500" y="150" text-anchor="middle" class="tm" font-size="15">두 검사법 통합</text>
+<path d="M585 110 H645" style="stroke:var(--mute);stroke-width:3" marker-end="url(#ar)"/>
+<rect x="655" y="35" width="220" height="82" rx="14" style="fill:var(--panel);stroke:var(--hot);stroke-width:2"/>
+<text x="765" y="68" text-anchor="middle" class="t" font-size="18" font-weight="700">암 쪽에서 늘어난 세균</text>
+<text x="765" y="95" text-anchor="middle" class="tm" font-size="15">나이·검사법이 달라도 비슷</text>
+<rect x="655" y="132" width="220" height="82" rx="14" style="fill:none;stroke:var(--mute);stroke-width:2;stroke-dasharray:7 6"/>
+<text x="765" y="165" text-anchor="middle" class="t" font-size="18" font-weight="700">진단·치료 시험 전</text>
+<text x="765" y="192" text-anchor="middle" class="tm" font-size="15">식이와 점수의 관계만 대조</text>
+</svg>
+<figcaption style="text-align:center">이해를 돕는 그림이며 실제 연구 절차의 사진이 아닙니다. 점선 상자는 이 연구가 하지 않은 단계입니다.</figcaption>
+</figure>
+<p><b>기초부터:</b> ‘미생물 지문(시그니처)’은 세균 한 종류가 아니라, 여러 세균이 늘고 주는 <b>조합 패턴</b>입니다. 연구마다 샘플 채취와 DNA 읽는 방법이 달라, 예전에는 연구끼리 비교하기 어려웠습니다.</p>
+<p>이 연구는 두 가지 DNA 읽기법의 원자료를 한 기준으로 다시 계산했습니다. 전장 유전체 샷건(WGS) 1,948개(14개 데이터셋)와 16S 4,831개(13개 데이터셋)입니다. 대변은 진단 시점, 치료 전에 얻은 자료였습니다.</p>
+<div class="easy"><b>쉽게 풀어 쓴 설명:</b> 서로 다른 저울로 잰 기록을 모아, 같은 저울 눈금으로 환산한 뒤 다시 비교한 셈입니다. 그래서 “연구마다 달라서 생긴 차이”와 “암과 연결된 차이”를 가르기 쉬워집니다.</div>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="sn">2</span><span class="e">🧬</span><b>무엇이 늘고, 무엇이 줄었나</b></p>
+<h2>입안과도 연결돼 온 세균 무리가 암 쪽에서 반복됐습니다</h2>
+<p>두 검사법 모두에서 <i>Peptostreptococcus</i>, <i>Parvimonas</i>, <i>Fusobacterium</i>, <i>Porphyromonas</i>가 대장암 쪽에서 늘었습니다. 반대로 단쇄지방산 생산에 관여하는 건강 연관 속으로 소개된 <i>Lachnospira</i>는 줄었습니다. 종양 조직에서도 비슷한 무리가 늘었고, <i>Faecalibacterium</i>과 <i>Lachnospira</i>는 줄었습니다.</p>
+<p>저자들은 이 세균들이 구강 미생물에서 먼저 나타났을 가능성을 논의했습니다. 다만 이 연구가 입에서 대장으로 이동하는 경로를 직접 추적한 것은 아닙니다.</p>
+<div class="easy"><b>쉽게 풀어 쓴 설명:</b> 암이 있는 동네에서는 특정 방문객 무리가 자주 보이고, 평소 동네를 돌보던 주민 일부는 적게 보인다는 기록입니다. 방문객이 동네를 망가뜨렸는지, 이미 바뀐 동네에 모였는지는 이 기록만으로 정할 수 없습니다.</div>
+<div class="big" style="justify-content:center"><strong style="color:var(--p)">0.84</strong><span>통합 분류 모델의 AUC. 대장암 2,983개와 대조군 2,983개를 맞춘 교차검증 값입니다.<br><b>검출률이 아닙니다.</b> 0.5는 동전 던지기 수준의 구분력입니다.</span></div>
+<figure class="fig" style="max-width:760px">
+<svg viewBox="0 0 760 150" role="img" aria-label="AUC 점 그래프. 기준 0.5, 통합 모델 0.84, 연구 하나를 빼고 검증한 범위 0.70에서 0.94">
+<line x1="80" y1="80" x2="700" y2="80" style="stroke:var(--line);stroke-width:4"/>
+<line x1="80" y1="45" x2="80" y2="105" style="stroke:var(--mute);stroke-width:2"/><text x="80" y="132" text-anchor="middle" class="tm" font-size="16">0.5 동전 던지기</text>
+<line x1="328" y1="80" x2="625" y2="80" style="stroke:var(--b);stroke-width:10;stroke-linecap:round;opacity:.45"/>
+<text x="476" y="42" text-anchor="middle" class="t" font-size="16" font-weight="700">연구 하나를 빼는 검증: 0.70–0.94</text>
+<circle cx="502" cy="80" r="13" style="fill:var(--hot)"/><text x="502" y="132" text-anchor="middle" class="t" font-size="17" font-weight="700">통합 모델 0.84</text>
+<text x="700" y="132" text-anchor="middle" class="tm" font-size="16">1.0 완전 구분</text>
+</svg>
+<figcaption style="text-align:center">AUC는 “암 환자의 84%를 찾아냈다”는 뜻이 아닙니다. 암 샘플과 대조 샘플을 순서대로 가르는 능력의 요약값입니다.</figcaption>
+</figure>
+<p>한 연구를 통째로 빼고 나머지로 학습해 그 연구를 맞히는 검증에서는 AUC가 0.70–0.94로 연구마다 달랐습니다. 선종(암 전 단계 용종)에서는 구분이 훨씬 약했고, 암으로 학습한 모델의 선종 AUC는 코호트에 따라 0.35–0.70이었습니다.</p>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="sn">3</span><span class="e">🎂</span><b>나이와 병기</b></p>
+<h2>젊은 대장암이라고 미생물 패턴이 따로 있지 않았습니다</h2>
+<p>나이 정보가 있는 22개 데이터셋, 5,663개에서 50세 미만 조기 발병과 50세 이상을 나눴습니다. 세균별 효과 크기의 상관은 R²=0.82로 높았고, 고령 환자 자료로 학습한 모델을 젊은 환자에게 적용해도 AUC 0.82였습니다. 젊은 환자만으로 교차검증한 값은 0.79였습니다.</p>
+<p>종양 조직에서는 초기 병기에서도 특징 세균이 보였습니다. 그러나 대변에서는 후기 병기와 직장·왼쪽 대장(원위부) 종양에서 더 잘 보였습니다. 저자들은 종양 세균이 대변에서 희석돼, 초기이거나 오른쪽 대장(근위부)에 있는 종양은 대변에서 약하게 잡힐 수 있다고 제안했습니다.</p>
+<div class="easy"><b>쉽게 풀어 쓴 설명:</b> 종양 현장에는 흔적이 일찍 있어도, 강물 같은 대변에 섞이면 멀리 있는 작은 흔적은 옅어질 수 있다는 뜻입니다. 그래서 대변에서 약하게 보인다고 종양에 없다는 뜻은 아닙니다.</div>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="sn">4</span><span class="e">🥦</span><b>식이섬유와 점수</b></p>
+<h2>섬유가 많을수록 점수는 낮았지만, 암 예방 효과와는 다릅니다</h2>
+<p>습관 식이를 기록한 연구들을 다시 분석하면, 추정 식이섬유 섭취량이 많을수록 대장암 미생물 점수가 낮았습니다. 한 환자-대조군 연구에서는 Spearman rho=-0.18(p=0.00026), 건강한 과체중 성인의 시작 자료에서는 rho=-0.20(p=0.013)이었습니다. 채식·비건 그룹도 잡식 그룹보다 점수가 낮았습니다(p=0.043).</p>
+<p>서구식 저섬유 식단에서 섬유가 풍부한 지중해식 식단으로 바꾼 연구, 섬유 보충을 위약과 비교한 연구, 완두 섬유 간식을 준 연구에서도 점수가 내려갔습니다. 위약 비교 연구에서는 섬유 보충 뒤에만 내려갔습니다.</p>
+<div class="key"><p><b>여기서 멈춰야 할 선:</b> 내려간 것은 미생물 패턴 점수입니다. 대장암 발생, 재발, 생존이 줄었는지는 이 연구가 측정하지 않았습니다. 저자들도 섬유 외 식물성 식단의 다른 성분이 기여했을 수 있어, 전향 연구가 더 필요하다고 적었습니다.</p></div>
+<div class="easy"><b>쉽게 풀어 쓴 설명:</b> 식단을 바꾸면 동네 주민 구성표의 점수는 움직였습니다. 그러나 그 점수가 실제 화재(암)를 막는지는, 화재가 일어나는지 오래 지켜보는 별도 연구가 필요합니다.</div>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="sn">5</span><span class="e">🌍</span><b>지역 차이와 이해관계</b></p>
+<h2>속 수준은 비슷해도, 아종은 지역마다 달랐습니다</h2>
+<p><i>Fusobacterium</i> 유전체 698개를 분석하면, 독성 관련 유전자들은 주로 <i>F. nucleatum</i>/<i>F. periodonticum</i> 무리에 몰려 있었습니다. <i>F. nucleatum</i> 아종 <i>animalis</i>는 모든 대륙에서 대장암 쪽으로 늘었지만, 다른 아종은 미국 환자에서는 약하고 아시아 환자에서는 더 강하게 나타나는 등 지역 차이가 있었습니다.</p>
+<p>저자들은 아프리카·아시아·남아메리카의 주요 인구가 여전히 적게 포함됐다고 한계로 적었습니다. 또 교신저자 Georg Zeller는 장 미생물 분석으로 선종·대장암을 진단하는 방법에 관한 특허 EP2955232A1의 발명자로 선언돼 있습니다.</p>
+<div class="know">
+<div><h3>✅ 기록이 보여 주는 것</h3><ul><li>27개 연구를 같은 기준으로 다시 계산해도 핵심 세균 패턴이 반복됨</li><li>조기·후기 발병, 두 DNA 검사법 사이에서 패턴이 비슷함</li><li>식이섬유와 미생물 점수 사이에 반대 방향 연관이 있고, 식이 개입 뒤 점수가 움직임</li></ul></div>
+<div><h3>🔍 아직 모르는 것</h3><ul><li>세균이 암의 원인인지, 암 환경에 모인 결과인지</li><li>대변 점수가 선종·초기암·오른쪽 대장암을 충분히 찾는지</li><li>점수를 낮추는 식이가 실제 암 발생을 낮추는지</li></ul></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<p class="term"><span class="e">📖</span><b>용어 풀이</b></p>
+<dl class="glo">
+<div><dt>메타분석</dt><dd>여러 연구의 원자료나 결과를 모아 한 번에 다시 분석하는 방법.</dd></div>
+<div><dt>16S / WGS</dt><dd>세균의 특정 유전자 조각을 읽는 방법과, DNA 전체를 넓게 읽는 방법.</dd></div>
+<div><dt>AUC</dt><dd>모델이 암 샘플과 대조 샘플을 가르는 능력의 요약값. 검출률과 다릅니다.</dd></div>
+<div><dt>단쇄지방산</dt><dd>장 세균이 식이섬유 등을 발효해 만드는 물질 무리.</dd></div>
+</dl>
+<div class="src"><h3>원본 링크</h3><ul>
+<li><a href="https://doi.org/10.1016/j.chom.2026.05.030">https://doi.org/10.1016/j.chom.2026.05.030<small>Pekel 등, Cell Host &amp; Microbe, 2026</small></a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/42341762/">https://pubmed.ncbi.nlm.nih.gov/42341762/<small>PubMed PMID 42341762</small></a></li>
+<li><a href="https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00223-4">https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00223-4<small>공개 전문</small></a></li>
+<li><a href="https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv">https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv<small>Blacklight 목록 대조용</small></a></li>
+</ul></div>
+</div></section>
+<footer class="band"><div class="in"><p class="small" style="text-align:center">꿈많은사람2 · 마이크로바이옴과 암 3분 브리핑 · 원문 전문과 PubMed를 대조해 작성</p></div></footer>
+
+</body></html>

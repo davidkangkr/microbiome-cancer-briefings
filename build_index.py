@@ -38,6 +38,11 @@ AUTHORS = {
     "lu": "Guan Lu 외",
     "lin": "Gao-Yang Lin 외",
     "paik": "백규현 (Kyu-Hyun Paik)",
+    "du": "Du 외",
+    "sokolovic": "Sokolović 외",
+    "pekel": "Pekel 외",
+    "zheng": "Zheng 외",
+    "yu": "Chaoyang Yu 외",
 }
 
 ROOT = Path(__file__).parent
