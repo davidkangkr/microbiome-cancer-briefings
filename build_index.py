@@ -1,4 +1,6 @@
-"""briefings/ 폴더의 HTML 브리핑을 읽어 index.html의 브리핑 목록 부분만 다시 만듭니다.
+"""briefings/ 폴더를 읽어 index.html의 자동 부분(이번 주 카드·키워드 클라우드·브리핑 목록·개수)을 다시 만듭니다.
+
+매주 화요일: 새 브리핑을 briefings/에 넣고 this_week.json의 date/label/items(파일명·짧은 제목·한 줄)를 이번 주 편으로 바꾼 뒤 python build_index.py 실행. 지도·시간축·계보·렌즈 등 나머지는 index.html 원본 그대로 유지됩니다.
 
 이 저장소의 index.html은 흐름 지도(타임라인·주제 관계·연구 계보)가 중심입니다.
 이 스크립트는 그 흐름 지도 부분을 건드리지 않고, 아래 두 주석 사이에 있는
@@ -17,7 +19,9 @@
 """
 
 import html
+import json
 import re
+from collections import Counter
 from pathlib import Path
 
 AUTHORS = {
@@ -88,7 +92,7 @@ def collect_briefings() -> tuple[list[dict], list[str]]:
     return found, skipped
 
 
-def render_list_item(item: dict) -> str:
+def render_list_item(item: dict, this_week: set = frozenset()) -> str:
     """브리핑 한 건을 목록의 <li> 한 줄로 만든다."""
     author_name = AUTHORS.get(item["author"], item["author"])
     summary = (
@@ -102,19 +106,47 @@ def render_list_item(item: dict) -> str:
         if tag.strip()
     )
     tags = f'<div class="b-tags">{tag_spans}</div>' if tag_spans else ""
+    cls = ' class="this-week"' if item["href"].split("/")[-1] in this_week else ""
     return (
-        f'<li><time>{item["date"]}</time> '
+        f'<li{cls}><time>{item["date"]}</time> '
         f'<a href="{item["href"]}">{html.escape(item["title"])}</a> '
         f'<span class="b-who">{html.escape(author_name)}</span>'
         f"{summary}{tags}</li>"
     )
 
 
-def render_list(items: list[dict]) -> str:
-    """브리핑 목록 전체를 <ul> 블록으로 만든다."""
-    rows = "\n".join(render_list_item(item) for item in items)
+def render_list(items: list[dict], this_week: set = frozenset()) -> str:
+    rows = "\n".join(render_list_item(item, this_week) for item in items)
     return f"<ul class=\"briefing-list\">\n{rows}\n</ul>"
 
+
+def load_this_week() -> dict:
+    f = ROOT / "this_week.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"date": "", "label": "", "items": []}
+
+def render_this_week(tw: dict) -> str:
+    cards = "".join(
+        f'<div class="nb-card"><span class="new">NEW · 이번 주</span><h3>{html.escape(i["short"])}</h3>'
+        f'<p>{html.escape(i["blurb"])}</p><a href="briefings/{i["file"]}">읽기</a></div>'
+        for i in tw["items"])
+    n = len(tw["items"])
+    return (f'<h2>이번 주 새 브리핑 {n}편</h2><p class="tw-lead">{html.escape(tw["label"])}에 올라온 '
+            f'{n}편입니다. 처음 오셨다면 여기서부터 읽으세요.</p>\n<div class="nb-cards">{cards}</div>')
+
+def render_cloud(items: list[dict]) -> str:
+    stop = {"마이크로바이옴", "microbiome", "cancer"}
+    c = Counter(t.strip() for i in items for t in i["keywords"].split(",")
+                if t.strip() and t.strip() not in stop and not re.search(r"\d{4}$", t.strip()))
+    top = c.most_common(22)
+    if not top: return ""
+    mx = top[0][1]
+    return "".join(f'<a class="s{1 + round(3 * n / mx)}" href="#papers" data-q="{html.escape(k)}">{html.escape(k)}</a>'
+                   for k, n in top)
+
+def replace_block(page: str, start: str, end: str, inner: str) -> str:
+    if start not in page: return page
+    a, b = page.index(start), page.index(end)
+    return page[:a] + f"{start}\n{inner}\n{end}" + page[b + len(end):]
 
 def main() -> None:
     items, skipped = collect_briefings()
@@ -122,10 +154,17 @@ def main() -> None:
     page = index_path.read_text(encoding="utf-8")
     start = page.index(START_MARKER)
     end = page.index(END_MARKER)
-    new_block = f"{START_MARKER}\n{render_list(items)}\n{END_MARKER}"
-    index_path.write_text(
-        page[: start] + new_block + page[end + len(END_MARKER) :], encoding="utf-8"
-    )
+    tw = load_this_week()
+    tw_files = {i["file"] for i in tw["items"]}
+    page = page[:start] + f"{START_MARKER}\n{render_list(items, tw_files)}\n{END_MARKER}" + page[end + len(END_MARKER):]
+    page = replace_block(page, "<!-- THIS_WEEK_START -->", "<!-- THIS_WEEK_END -->", render_this_week(tw))
+    page = replace_block(page, "<!-- KEYWORD_CLOUD_START -->", "<!-- KEYWORD_CLOUD_END -->", render_cloud(items))
+    crit = len(list((ROOT / "critical-readings").glob("*.html")))
+    page = re.sub(r"(<!--BRIEFING_COUNT-->)\d+(<!--/BRIEFING_COUNT-->)", rf"\g<1>{len(items)}\g<2>", page)
+    page = re.sub(r"(<!--CRITICAL_COUNT-->)\d+(<!--/CRITICAL_COUNT-->)", rf"\g<1>{crit}\g<2>", page)
+    if tw.get("date"):
+        page = re.sub(r"🆕 이번 주 · \d{4}-\d{2}-\d{2}", f"🆕 이번 주 · {tw['date']}", page)
+    index_path.write_text(page, encoding="utf-8")
     print(f"index.html 브리핑 목록: {len(items)}개")
     for name in skipped:
         print(f"  ! 파일명 규칙에 맞지 않아 제외: {name}")

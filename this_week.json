@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "label": "2026-12-29 화요일",
+  "items": [
+    {
+      "file": "2026-12-18_du_bidirectional-gut-bacteria-colorectal-cancer.html",
+      "short": "Du — 장내 세균의 두 얼굴",
+      "blurb": "대장암을 돕기도, 막기도 한다."
+    },
+    {
+      "file": "2026-12-17_sokolovic_microbiome-gastrointestinal-cancers.html",
+      "short": "Sokolović — 소화기암 다섯 곳",
+      "blurb": "식도·위·대장·간·췌장 한눈에."
+    },
+    {
+      "file": "2026-06-24_pekel_colorectal-cancer-microbiome-signature-meta-analysis.html",
+      "short": "Pekel — 대장암 미생물 지문",
+      "blurb": "나이·검사법이 달라도 비슷할까?"
+    },
+    {
+      "file": "2026-12-16_zheng_bacteroides-fragilis-strain-heterogeneity-digestive-cancers.html",
+      "short": "Zheng — 이름만으로는 부족하다",
+      "blurb": "같은 세균, 균주가 다르면 역할도 다르다."
+    },
+    {
+      "file": "2026-12-21_yu_sphingomonas-host-cancer.html",
+      "short": "Yu — 스핑고모나스",
+      "blurb": "환경 세균과 암 연구의 연결."
+    }
+  ]
+}

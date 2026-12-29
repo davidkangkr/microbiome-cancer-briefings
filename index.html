@@ -1,27 +1,22 @@
 <!doctype html>
-<html lang="ko">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="마이크로바이옴과 암 — 히포크라테스의 친구들 회원 브리핑 시리즈. 체세포 변이 이론에서 미생물로, 패러다임이 바뀌어 온 흐름을 따라가는 지도" />
-    <meta name="keywords" content="마이크로바이옴, 마이코바이옴, 종양 미생물, 암, 흐름 지도, Sepich-Poore, Wargo, Knight" />
-    <link rel="icon" href="data:," />
-    <title>마이크로바이옴과 암</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet" />
-    <style>
+<html lang="ko" data-variant="briefing"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마이크로바이옴과 암 — 히포크라테스의 친구들</title>
+<meta name="description" content="마이크로바이옴과 암 브리핑 <!--BRIEFING_COUNT-->22<!--/BRIEFING_COUNT-->편과 7단계 읽기 <!--CRITICAL_COUNT-->2<!--/CRITICAL_COUNT-->편. 이번 주 5편·이어지는 물음·키워드·읽는 법 뒤에 주제 관계 지도, 목록, 시간 축, 흐름 지도, 연구 계보, 기준 자료, 7단계를 전부 그대로 둡니다.">
+<meta name="keywords" content="마이크로바이옴,암,종양내미생물,대장암,Fusobacterium,면역치료,주제 관계 지도,연구 계보">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
       :root {
-        --bg: #f7f6f1;
+        --bg: #f2f8f3;
         --surface: #ffffff;
-        --surface-2: #efeee6;
+        --surface-2: #e6f2ea;
         --ink: #1d2621;
         --ink-soft: #4c584f;
         --ink-faint: #77816f;
-        --line: #ddd9c9;
-        --teal: #0d6a58;
-        --teal-soft: #dcebe4;
+        --line: #cfe3d6;
+        --teal: #0f8a5e;
+        --teal-soft: #d9f0e2;
         --rust: #b0512b;
         --rust-soft: #f6e3d8;
         --gold: #a97a12;
@@ -228,12 +223,117 @@
 
       footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--ink-faint); }
       footer p { margin: 0 0 6px; }
-    </style>
-  </head>
-  <body>
-    <div class="wrap">
+    
 
-      <header class="intro">
+:root{--band:#0b4b2e;--p:#0f8a5e;--hot:#d00f56}
+@media(prefers-color-scheme:dark){:root{--band:#0d3d27;--p:#3cc68a}}
+.nb-wrap{max-width:860px;margin-inline:auto;padding:0 20px}
+.nb-header{background:var(--band);color:#fff;padding:34px 0}
+.nb-header .k{color:#9fe8c0;font-weight:700;letter-spacing:.08em;font-size:.85em}
+.nb-header h1{font-size:2em;margin:.2em 0}.nb-header .lead{color:#d8f3e2;max-width:44em}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}.flow span{border:1px solid #3f8a5f;border-radius:999px;padding:4px 12px}.flow b{color:#9fe8c0}
+.nb-sec{padding:26px 0}.nb-alt{background:var(--surface-2)}
+.term{font-weight:800;color:var(--p);letter-spacing:.06em;font-size:.85em}
+.nb-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.nb-card{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface)}
+.nb-card h3{margin:.2em 0}.nb-card p{color:var(--ink-soft);margin:.3em 0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 12px;margin:3px;color:var(--ink);text-decoration:none;background:var(--surface)}
+.key{border-left:5px solid var(--p);background:var(--surface-2);padding:14px 18px;margin:16px 0}
+.dots{color:var(--p);letter-spacing:3px}
+#nb-q{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font-size:1em}
+.cloud{line-height:2.1;text-align:center;padding:10px 4px}
+.cloud a{text-decoration:none;color:var(--p);font-weight:700;margin:0 7px;white-space:nowrap}
+.cloud a:hover{text-decoration:underline}
+.cloud .s1{font-size:.85em;font-weight:500;color:var(--mute)}
+.cloud .s2{font-size:1.05em}
+.cloud .s3{font-size:1.35em}
+.cloud .s4{font-size:1.7em}
+.lens-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.lens-card{border:1px solid var(--line);border-top:5px solid var(--p);border-radius:12px;padding:16px;background:var(--surface)}
+.lens-card h3{margin:.1em 0 .4em}
+.lens-card .q{font-weight:800;color:var(--p)}
+.lens-card p{color:var(--mute);margin:.4em 0}
+.legacy-note{background:var(--band);color:#d8f3e2;padding:22px 0;margin-top:10px}
+.nb-footer{background:var(--band);color:#d8f3e2;padding:24px 0}
+
+/* 이번 주 outstanding */
+.nb-sec.this-week{background:linear-gradient(160deg,#0b4b2e 0%,#0f8a5e 130%);color:#fff;padding:44px 0 48px}
+.nb-sec.this-week .term{color:#ffe08a;font-size:1em}
+.nb-sec.this-week h2{font-size:clamp(30px,5.5vw,44px);line-height:1.2;margin:.15em 0 .25em;color:#fff}
+.nb-sec.this-week .tw-lead{color:#d8f3e2;font-size:1.08em;max-width:44em;margin:0 0 22px}
+.nb-sec.this-week .nb-cards{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.nb-sec.this-week .nb-card{background:var(--surface);color:var(--ink);border:none;border-top:6px solid #ffb703;border-radius:16px;padding:20px;box-shadow:0 12px 32px rgba(0,0,0,.28)}
+.nb-sec.this-week .nb-card h3{font-size:1.22em;line-height:1.35}
+.nb-sec.this-week .nb-card .new{display:inline-block;background:#d00f56;color:#fff;font-weight:800;font-size:.78em;letter-spacing:.08em;border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.nb-sec.this-week .nb-card a{display:inline-block;margin-top:8px;font-weight:800;color:var(--p)}
+.briefing-list li.this-week{background:var(--teal-soft);border:1px solid var(--p);border-left:8px solid #ffb703;border-radius:12px;padding:16px 18px;margin:12px 0}
+.briefing-list li.this-week::before{content:"🆕 이번 주 · 2026-12-29";display:block;font-weight:800;color:#d00f56;font-size:.85em;letter-spacing:.06em;margin-bottom:6px}
+@media(prefers-color-scheme:dark){.nb-sec.this-week{background:linear-gradient(160deg,#062d1c,#0b4b2e 130%)}}
+/* stickman flow */
+.stick-flow{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-end;margin-top:22px}
+.stick-step{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:76px;text-align:center}
+.stick-step svg{width:54px;height:64px;overflow:visible}
+.stick-step .lab{border:1px solid #3f8a5f;border-radius:999px;padding:3px 12px;font-size:.92em;white-space:nowrap}
+.stick-arrow{font-size:1.3em;padding-bottom:34px;color:#9fe8c0;font-weight:800}
+.stick-flow.light .stick-arrow{color:var(--p)}
+.stick-flow.light .stick-step .lab{border-color:var(--line);background:var(--surface);color:var(--ink)}
+@media(max-width:560px){.stick-step{min-width:60px}.stick-step svg{width:44px;height:52px}.stick-arrow{padding-bottom:28px}}
+</style></head><body>
+<header class="nb-header"><div class="nb-wrap">
+<div class="k">🦠 마이크로바이옴과 암</div>
+<h1>미생물은 암 곁에서<br>무엇을 하고 있을까요?</h1>
+<p class="lead">브리핑 <!--BRIEFING_COUNT-->22<!--/BRIEFING_COUNT-->편 · 7단계 읽기 <!--CRITICAL_COUNT-->2<!--/CRITICAL_COUNT-->편. 처음 오셨다면 이번 주 5편부터, 익숙하시면 지도부터 보세요. 판단은 독자가 합니다.</p>
+<div class="stick-flow" role="img" aria-label="회원 → 이번 주 → 지도 → 키워드 → 전체 순서로 읽는 흐름">
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="30" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M30 17v22M30 24l-12 8M30 24l12-6M30 39l-10 20M30 39l11 18"/></svg><span class="lab">🧑 회원</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="26" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M26 17v22M26 24l14-10M26 24l-10 10M26 39l-9 20M26 39l10 18"/><circle cx="46" cy="10" r="5" fill="#d00f56" stroke="none"/><path d="M43 10h6M46 7v6" stroke="#fff" stroke-width="2"/></svg><span class="lab">🆕 이번 주</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="20" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M20 17v22M20 24l14 4M20 24l-9 9M20 39l-8 20M20 39l9 18"/><path d="M34 20l14-4v22l-14 4z" fill="rgba(255,255,255,.18)"/><path d="M38 30l4-3 3 5" stroke="#9fe8c0" stroke-width="2.5"/></svg><span class="lab">🗺️ 지도</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="22" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M22 17v22M22 24l15 6M22 24l-10 8M22 39l-9 20M22 39l10 18"/><circle cx="45" cy="24" r="9" stroke="#9fe8c0"/><path d="M51 31l7 8" stroke="#9fe8c0"/></svg><span class="lab">🔎 키워드</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="10" r="7" fill="#ffe08a" stroke="none"/><path d="M24 17v20M24 23l13 7M24 23l-11 7M24 37l-9 22M24 37l10 20"/><path d="M37 24h14v20H37z" fill="rgba(255,255,255,.18)"/><path d="M40 30h8M40 35h8" stroke="#9fe8c0" stroke-width="2.5"/></svg><span class="lab">📚 전체</span></div>
+</div>
+</div></header>
+<section class="nb-sec this-week"><div class="nb-wrap">
+<div class="term">진입 1 · 🆕 이번 주 최신</div><!-- THIS_WEEK_START -->
+<h2>이번 주 새 브리핑 5편</h2><p class="tw-lead">2026-12-29 화요일에 올라온 5편입니다. 처음 오셨다면 여기서부터 읽으세요.</p>
+<div class="nb-cards"><div class="nb-card"><span class="new">NEW · 이번 주</span><h3>Du — 장내 세균의 두 얼굴</h3><p>대장암을 돕기도, 막기도 한다.</p><a href="briefings/2026-12-18_du_bidirectional-gut-bacteria-colorectal-cancer.html">읽기</a></div><div class="nb-card"><span class="new">NEW · 이번 주</span><h3>Sokolović — 소화기암 다섯 곳</h3><p>식도·위·대장·간·췌장 한눈에.</p><a href="briefings/2026-12-17_sokolovic_microbiome-gastrointestinal-cancers.html">읽기</a></div><div class="nb-card"><span class="new">NEW · 이번 주</span><h3>Pekel — 대장암 미생물 지문</h3><p>나이·검사법이 달라도 비슷할까?</p><a href="briefings/2026-06-24_pekel_colorectal-cancer-microbiome-signature-meta-analysis.html">읽기</a></div><div class="nb-card"><span class="new">NEW · 이번 주</span><h3>Zheng — 이름만으로는 부족하다</h3><p>같은 세균, 균주가 다르면 역할도 다르다.</p><a href="briefings/2026-12-16_zheng_bacteroides-fragilis-strain-heterogeneity-digestive-cancers.html">읽기</a></div><div class="nb-card"><span class="new">NEW · 이번 주</span><h3>Yu — 스핑고모나스</h3><p>환경 세균과 암 연구의 연결.</p><a href="briefings/2026-12-21_yu_sphingomonas-host-cancer.html">읽기</a></div></div>
+<!-- THIS_WEEK_END --></div></section>
+<section class="nb-sec nb-alt"><div class="nb-wrap">
+<div class="term">진입 2 · 🧵 이어지는 물음</div><h2>되풀이되는 질문 3개</h2>
+<p><b>종양 속 미생물은 치료 반응을 바꾸나?</b> <span class="dots">●●●●●</span></p>
+<p><b>세균만이 아니라 진균도 있나?</b> <span class="dots">●●●</span></p>
+<p><b>이름만으로 읽으면 왜 틀리나?</b> <span class="dots">●●●●</span></p>
+<div class="key">점 개수는 글 편수일 뿐, 치료 효과를 뜻하지 않습니다.</div>
+</div></section>
+<section class="nb-sec"><div class="nb-wrap">
+<div class="term">진입 3 · 🔎 키워드 찾기</div><h2>궁금한 말로 찾기</h2>
+<input type="search" id="nb-q" placeholder="예: 대장암, Fusobacterium, 면역치료" aria-label="브리핑 검색">
+<div class="cloud" aria-label="키워드 클라우드"><!-- KEYWORD_CLOUD_START -->
+<a class="s4" href="#papers" data-q="면역치료">면역치료</a><a class="s3" href="#papers" data-q="장내 미생물">장내 미생물</a><a class="s3" href="#papers" data-q="대장암">대장암</a><a class="s3" href="#papers" data-q="항암제 내성">항암제 내성</a><a class="s2" href="#papers" data-q="종양 내 미생물">종양 내 미생물</a><a class="s2" href="#papers" data-q="중국">중국</a><a class="s2" href="#papers" data-q="종양 미생물">종양 미생물</a><a class="s2" href="#papers" data-q="미국">미국</a><a class="s2" href="#papers" data-q="진균">진균</a><a class="s2" href="#papers" data-q="마이코바이옴">마이코바이옴</a><a class="s2" href="#papers" data-q="암 진단">암 진단</a><a class="s2" href="#papers" data-q="Fusobacterium nucleatum">Fusobacterium nucleatum</a><a class="s2" href="#papers" data-q="종양 미세환경">종양 미세환경</a><a class="s2" href="#papers" data-q="종양 진균">종양 진균</a><a class="s2" href="#papers" data-q="프로바이오틱스">프로바이오틱스</a><a class="s2" href="#papers" data-q="위암">위암</a><a class="s2" href="#papers" data-q="췌장암">췌장암</a><a class="s2" href="#papers" data-q="대식세포">대식세포</a><a class="s2" href="#papers" data-q="폐암">폐암</a><a class="s2" href="#papers" data-q="화학요법">화학요법</a><a class="s2" href="#papers" data-q="분변이식">분변이식</a><a class="s2" href="#papers" data-q="범암 분석">범암 분석</a>
+<!-- KEYWORD_CLOUD_END --></div>
+<p style="color:var(--mute)">글자 크기는 브리핑 <!--BRIEFING_COUNT-->22<!--/BRIEFING_COUNT-->편에서 자주 나온 정도일 뿐, 많이 나왔다고 효과가 있다는 뜻은 아닙니다. 누르면 아래 목록에서 그 말로 찾습니다.</p>
+</div></section>
+<section class="nb-sec nb-alt"><div class="nb-wrap">
+<div class="term">진입 4 · 🧭 읽는 법</div><h2>이렇게 만들어집니다</h2>
+<div class="stick-flow light" role="img" aria-label="Gmail 알림 → 원문 확인 → 3분 요약 → 판단은 독자 순서">
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="22" cy="10" r="7" fill="var(--gold-soft,#f3ead0)"/><path d="M22 17v22M22 24l14 4M22 24l-10 8M22 39l-9 20M22 39l10 18"/><path d="M36 20h18v14H36z"/><path d="M36 20l9 8 9-8" stroke-width="2.5"/></svg><span class="lab">✉️ Gmail 알림</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="22" cy="10" r="7" fill="var(--gold-soft,#f3ead0)"/><path d="M22 17v22M22 24l14 6M22 24l-10 8M22 39l-9 20M22 39l10 18"/><path d="M36 18h15v22H36z"/><path d="M39 24h9M39 29h9M39 34h6" stroke-width="2.5"/></svg><span class="lab">📄 원문 확인</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="22" cy="10" r="7" fill="var(--gold-soft,#f3ead0)"/><path d="M22 17v22M22 24l14-4M22 24l-10 10M22 39l-10 18M22 39l12 16"/><circle cx="45" cy="16" r="10"/><path d="M45 10v6l5 3" stroke-width="2.5"/></svg><span class="lab">⏱️ 3분 요약</span></div><div class="stick-arrow">→</div>
+<div class="stick-step"><svg viewBox="0 0 60 70" fill="none" stroke="var(--p)" stroke-width="3.5" stroke-linecap="round"><circle cx="30" cy="10" r="7" fill="var(--gold-soft,#f3ead0)"/><path d="M30 17v22M30 24l-13-8M30 24l13-8M30 39l-10 20M30 39l10 20"/><path d="M14 8c2-4 6-4 7 0M46 8c-2-4-6-4-7 0" stroke="var(--hot,#d00f56)" stroke-width="2.5"/></svg><span class="lab">🧑 판단은 독자</span></div>
+</div>
+<p>AI 판단이 들어가면 「AI 뮤즈 판단」 라벨을 붙이고, 프리프린트는 그렇게 표시합니다.</p>
+</div></section>
+<section class="nb-sec"><div class="nb-wrap">
+<div class="term">진입 5 · 👁️ 세 가지 눈 (David의 가설 틀)</div><h2>렌즈 1 · 렌즈 2 · 렌즈 3</h2>
+<p>이 시리즈를 읽는 David의 관점입니다. 확립된 사실이 아니라, 논문을 볼 때 쓰는 질문 틀입니다.</p>
+<div class="lens-grid">
+<div class="lens-card"><h3>렌즈 1 — 약 자체</h3><p class="q">종양을 직접 치는가?</p><p>약이 몸에서 어떻게 흡수·분해되고(PK), 종양에 닿아 무엇을 하는가(PD)를 봅니다.</p><p><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-12-itraconazole-dual-lens-through-david-hypothesis.html">이트라코나졸을 두 가지 눈으로 보기</a></p></div>
+<div class="lens-card"><h3>렌즈 2 — 이웃 끊기</h3><p class="q">종양을 돕는 이웃을 끊는가?</p><p>종양 곁의 미생물·미세환경이 암을 돕는 관계를 약이나 미생물 변화가 끊는지를 봅니다. 이 인덱스의 중심입니다.</p><p><a href="briefings/2026-11-15_cao_tumor-microbe-microenvironment.html">종양 속 미생물과 미세환경 (Cao)</a></p></div>
+<div class="lens-card"><h3>렌즈 3 — 미주신경 수송</h3><p class="q">무엇이 어느 경로로 어떻게 언제 이동하는가?</p><p>미주신경은 신호만이 아니라 물질도 옮깁니다. 흡수된 약이나 바뀐 장내 환경이 만든 단백질·소포가 미주신경망으로 암 부위에 닿을 수 있는지는 아직 검증 대기 가설입니다 (직접 추적된 화물은 병적 단백질·프리온뿐).</p><p><a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_community.html">미주신경과 암 — 커뮤니티 문서</a> · <a href="https://davidkangkr.github.io/Repurposing-Drugs-in-Oncology/2026-12-29_vagus-lens3_expert.html">전문가 문서</a></p></div>
+</div>
+</div></section>
+
+<div class="legacy-note"><div class="nb-wrap"><b>여기부터는 기존 마이크로바이옴 인덱스의 강점 전부입니다.</b> 주제 관계 지도 · 브리핑 목록 <!--BRIEFING_COUNT-->22<!--/BRIEFING_COUNT-->편 · 시간 축 1868–2026 · 흐름 지도 · 연구 계보 · 기준 자료 · 7단계 <!--CRITICAL_COUNT-->2<!--/CRITICAL_COUNT-->편을 자리표시가 아니라 원본 그대로 넣었습니다.</div></div>
+<div class="wrap">
+<header class="intro">
         <p class="series">마이크로바이옴과 암 · 회원 브리핑 시리즈</p>
         <h1>어디서 와서, 어디로 가는가</h1>
         <p class="lede">
@@ -285,10 +385,10 @@
         </div>
         <!-- BRIEFING_LIST_START -->
 <ul class="briefing-list">
-<li><time>2026-12-21</time> <a href="briefings/2026-12-21_yu_sphingomonas-host-cancer.html">환경 세균 스핑고모나스, 암 연구와 어떻게 연결되나? — Yu 등 리뷰</a> <span class="b-who">Chaoyang Yu 외</span><p class="b-desc">Yu 등 2026년 Microorganisms 리뷰 3분 브리핑. 환경 세균 Sphingomonas의 막 당스핑고지질(GSL)·CD1d·iNKT 면역, 배양 산물, 사람 관찰 연구의 서로 다른 증거를 구분해 설명합니다.</p><div class="b-tags"><span class="b-tag">Sphingomonas</span><span class="b-tag">스핑고모나스</span><span class="b-tag">glycosphingolipid</span><span class="b-tag">GSL</span><span class="b-tag">CD1d</span><span class="b-tag">iNKT</span><span class="b-tag">glionitrin</span><span class="b-tag">microbiome</span><span class="b-tag">cancer</span><span class="b-tag">Yu 2026</span></div></li>
-<li><time>2026-12-18</time> <a href="briefings/2026-12-18_du_bidirectional-gut-bacteria-colorectal-cancer.html">장내 세균은 대장암을 돕기도, 막기도 한다 — Du 외 2026 리뷰</a> <span class="b-who">Du 외</span><p class="b-desc">Gut Microbes 2026 Du 외 리뷰: 대장암에서 장내 세균의 양방향 역할, 돕는 세균과 해치는 세균, 항암·면역·방사선 치료 반응과의 관계, 바이오마커와 세균 조절 전략의 현재 한계를 회원용으로 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">대장암</span><span class="b-tag">장내 세균</span><span class="b-tag">장내 미생물</span><span class="b-tag">마이크로바이옴</span><span class="b-tag">프로바이오틱스</span><span class="b-tag">Fusobacterium nucleatum</span><span class="b-tag">dysbiosis</span><span class="b-tag">Gut Microbes</span><span class="b-tag">Du 2026</span></div></li>
-<li><time>2026-12-17</time> <a href="briefings/2026-12-17_sokolovic_microbiome-gastrointestinal-cancers.html">소화기 암 다섯 곳에서 미생물은 무엇을 하고 있을까요? — Sokolović 외 리뷰 브리핑</a> <span class="b-who">Sokolović 외</span><p class="b-desc">식도·위·대장·간·췌장암에서 마이크로바이옴이 암 발생과 치료 반응에 어떻게 연관되는지 정리한 Sokolović 외 서술형 리뷰(2026-12-17)의 한국어 회원 브리핑. 헬리코박터 파일로리, 푸조박테리움, FMT 연구까지, 사람 근거와 동물·세포 근거를 나눠 읽습니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">소화기 암</span><span class="b-tag">식도암</span><span class="b-tag">위암</span><span class="b-tag">대장암</span><span class="b-tag">간세포암</span><span class="b-tag">췌장암</span><span class="b-tag">헬리코박터 파일로리</span><span class="b-tag">Fusobacterium nucleatum</span><span class="b-tag">디스바이오시스</span><span class="b-tag">FMT</span><span class="b-tag">Sokolović</span></div></li>
-<li><time>2026-12-16</time> <a href="briefings/2026-12-16_zheng_bacteroides-fragilis-strain-heterogeneity-digestive-cancers.html">세균 이름만으로는 부족하다 — Zheng 외 B. fragilis 균주 리뷰 (2026)</a> <span class="b-who">Zheng 외</span><p class="b-desc">Zheng 외 2026 리뷰 3분 요약: Bacteroides fragilis는 종 이름이 아니라 균주, bft 유전자, 실제 독소 활성, 위치로 나눠 봐야 한다는 제안.</p><div class="b-tags"><span class="b-tag">Bacteroides fragilis</span><span class="b-tag">ETBF</span><span class="b-tag">NTBF</span><span class="b-tag">bft</span><span class="b-tag">BFT</span><span class="b-tag">균주</span><span class="b-tag">마이크로바이옴</span><span class="b-tag">대장암</span><span class="b-tag">Zheng</span></div></li>
+<li class="this-week"><time>2026-12-21</time> <a href="briefings/2026-12-21_yu_sphingomonas-host-cancer.html">환경 세균 스핑고모나스, 암 연구와 어떻게 연결되나? — Yu 등 리뷰</a> <span class="b-who">Chaoyang Yu 외</span><p class="b-desc">Yu 등 2026년 Microorganisms 리뷰 3분 브리핑. 환경 세균 Sphingomonas의 막 당스핑고지질(GSL)·CD1d·iNKT 면역, 배양 산물, 사람 관찰 연구의 서로 다른 증거를 구분해 설명합니다.</p><div class="b-tags"><span class="b-tag">Sphingomonas</span><span class="b-tag">스핑고모나스</span><span class="b-tag">glycosphingolipid</span><span class="b-tag">GSL</span><span class="b-tag">CD1d</span><span class="b-tag">iNKT</span><span class="b-tag">glionitrin</span><span class="b-tag">microbiome</span><span class="b-tag">cancer</span><span class="b-tag">Yu 2026</span></div></li>
+<li class="this-week"><time>2026-12-18</time> <a href="briefings/2026-12-18_du_bidirectional-gut-bacteria-colorectal-cancer.html">장내 세균은 대장암을 돕기도, 막기도 한다 — Du 외 2026 리뷰</a> <span class="b-who">Du 외</span><p class="b-desc">Gut Microbes 2026 Du 외 리뷰: 대장암에서 장내 세균의 양방향 역할, 돕는 세균과 해치는 세균, 항암·면역·방사선 치료 반응과의 관계, 바이오마커와 세균 조절 전략의 현재 한계를 회원용으로 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">대장암</span><span class="b-tag">장내 세균</span><span class="b-tag">장내 미생물</span><span class="b-tag">마이크로바이옴</span><span class="b-tag">프로바이오틱스</span><span class="b-tag">Fusobacterium nucleatum</span><span class="b-tag">dysbiosis</span><span class="b-tag">Gut Microbes</span><span class="b-tag">Du 2026</span></div></li>
+<li class="this-week"><time>2026-12-17</time> <a href="briefings/2026-12-17_sokolovic_microbiome-gastrointestinal-cancers.html">소화기 암 다섯 곳에서 미생물은 무엇을 하고 있을까요? — Sokolović 외 리뷰 브리핑</a> <span class="b-who">Sokolović 외</span><p class="b-desc">식도·위·대장·간·췌장암에서 마이크로바이옴이 암 발생과 치료 반응에 어떻게 연관되는지 정리한 Sokolović 외 서술형 리뷰(2026-12-17)의 한국어 회원 브리핑. 헬리코박터 파일로리, 푸조박테리움, FMT 연구까지, 사람 근거와 동물·세포 근거를 나눠 읽습니다.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">소화기 암</span><span class="b-tag">식도암</span><span class="b-tag">위암</span><span class="b-tag">대장암</span><span class="b-tag">간세포암</span><span class="b-tag">췌장암</span><span class="b-tag">헬리코박터 파일로리</span><span class="b-tag">Fusobacterium nucleatum</span><span class="b-tag">디스바이오시스</span><span class="b-tag">FMT</span><span class="b-tag">Sokolović</span></div></li>
+<li class="this-week"><time>2026-12-16</time> <a href="briefings/2026-12-16_zheng_bacteroides-fragilis-strain-heterogeneity-digestive-cancers.html">세균 이름만으로는 부족하다 — Zheng 외 B. fragilis 균주 리뷰 (2026)</a> <span class="b-who">Zheng 외</span><p class="b-desc">Zheng 외 2026 리뷰 3분 요약: Bacteroides fragilis는 종 이름이 아니라 균주, bft 유전자, 실제 독소 활성, 위치로 나눠 봐야 한다는 제안.</p><div class="b-tags"><span class="b-tag">Bacteroides fragilis</span><span class="b-tag">ETBF</span><span class="b-tag">NTBF</span><span class="b-tag">bft</span><span class="b-tag">BFT</span><span class="b-tag">균주</span><span class="b-tag">마이크로바이옴</span><span class="b-tag">대장암</span><span class="b-tag">Zheng</span></div></li>
 <li><time>2026-12-14</time> <a href="briefings/2026-12-14_lu_intratumoral-microbiota-triple-negative-breast-cancer-immunotherapy.html">삼중음성 유방암 속 미생물과 면역치료 반응 — Lu 2026 브리핑</a> <span class="b-who">Guan Lu 외</span><p class="b-desc">삼중음성 유방암 종양 내 미생물이 CD8·CD4 T세포, 대식세포, NK세포와 면역치료 반응에 어떻게 연관되는지, 항생제·대변미생물이식·식이 개입의 근거와 한계를 정리한 Frontiers in Immunology 2026 내러티브 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">종양 내 미생물</span><span class="b-tag">삼중음성 유방암</span><span class="b-tag">TNBC</span><span class="b-tag">면역치료</span><span class="b-tag">T세포</span><span class="b-tag">대식세포</span><span class="b-tag">대변미생물이식</span><span class="b-tag">Lu</span></div></li>
 <li><time>2026-12-11</time> <a href="briefings/2026-12-11_meng-yue_microbial-metabolites-colorectal-cancer-immune-microenvironment.html">미생물이 만든 물질이 대장암 면역 환경을 바꾼다 — 대사체로 보는 종양 면역 미세환경 — Meng 2026 브리핑</a> <span class="b-who">Yue Meng 외</span><p class="b-desc">장내 미생물 대사체를 출처별로 나누고 부티레이트·인돌·담즙산·키누레닌 등이 대장암 종양 면역 미세환경과 면역관문억제제 반응에 어떻게 연결되는지, 근거 수준과 함께 정리한 Frontiers in Physiology 2026 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">미생물 대사체</span><span class="b-tag">대장암</span><span class="b-tag">종양 면역 미세환경</span><span class="b-tag">면역관문억제제</span><span class="b-tag">부티레이트</span><span class="b-tag">담즙산</span><span class="b-tag">Meng Yue</span></div></li>
 <li><time>2026-12-03</time> <a href="briefings/2026-12-03_hu_gut-klebsiella-distant-cancer.html">장내 클렙시엘라가 먼 폐암을 키운다 — 트립토판 고갈과 대식세포 HPGDS–PPARγ 축 (Hu 2026 브리핑)</a> <span class="b-who">Zixuan Hu 외</span><p class="b-desc">항생제 뒤 장에 늘어난 클렙시엘라가 트립토판을 고갈시켜 대식세포 HPGDS–PGJ₂–PPARγ 축을 무너뜨리고 먼 폐암을 키운다는, 쥐 실험과 사람 상관 데이터를 묶은 Gut Microbes 2026 논문 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">클렙시엘라</span><span class="b-tag">장내 미생물</span><span class="b-tag">폐암</span><span class="b-tag">대식세포</span><span class="b-tag">HPGDS</span><span class="b-tag">PPARγ</span><span class="b-tag">트립토판</span><span class="b-tag">항암제 내성</span><span class="b-tag">항생제</span><span class="b-tag">중국</span><span class="b-tag">톈진의대</span></div></li>
@@ -299,7 +399,7 @@
 <li><time>2026-11-24</time> <a href="briefings/2026-11-24_verma_microbiome-modulation-cancer-therapies.html">마이크로바이옴이 항암 치료를 조절한다 — 화학요법·면역치료·대사체 (Verma 2026 브리핑)</a> <span class="b-who">Vivek Verma 외</span><p class="b-desc">마이크로바이옴이 항암 치료 결과를 바꾸는 세 가지 길(약물 노출·면역·내약성)을 13편의 연구 주제와 함께 정리한 Frontiers in Immunology 2026 에디토리얼 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">화학요법</span><span class="b-tag">면역치료</span><span class="b-tag">대사체</span><span class="b-tag">항암제 내성</span><span class="b-tag">장내 미생물</span><span class="b-tag">종양 미생물</span><span class="b-tag">미국</span></div></li>
 <li><time>2026-11-15</time> <a href="briefings/2026-11-15_cao_tumor-microbe-microenvironment.html">종양 속 미생물과 미세환경 — TMME라는 새 틀과 치료 전략 — Cao 2026 브리핑</a> <span class="b-who">Yuanlong Cao 외</span><p class="b-desc">종양 안에 사는 미생물이 면역과 치료 반응을 바꾼다는 TMME 틀을 제시하고, 파지·포자·프로바이오틱스·빛·나노전달로 종양 내 미생물을 겨냥하는 전략을 정리한 Cancer Biology &amp; Medicine 2026 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">종양 내 미생물</span><span class="b-tag">TMME</span><span class="b-tag">종양 미세환경</span><span class="b-tag">항암제 내성</span><span class="b-tag">면역치료</span><span class="b-tag">나노의학</span><span class="b-tag">파지</span><span class="b-tag">프로바이오틱스</span><span class="b-tag">Cao</span></div></li>
 <li><time>2026-08-01</time> <a href="briefings/2026-08-01_paik_intratumor-microbiome-pancreatic-cancer-survival-outcomes.html">백규현 교수는 왜 미생물을 봤을까 — 췌장암 종양 내 미생물 논문 소개</a> <span class="b-who">백규현 (Kyu-Hyun Paik)</span><p class="b-desc">기존 췌장암 치료의 성적이 오르지 않는 이유를 묻는 질문에서 출발해, 세계적으로 미생물과 암 치료에 관심이 쏠린 흐름과 그 안에서 백규현 교수 박사학위논문이 어디에 서 있는지를 시간축으로 보여주는 소개 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">종양 내 미생물</span><span class="b-tag">췌장암</span><span class="b-tag">췌장선암</span><span class="b-tag">PDAC</span><span class="b-tag">백규현</span><span class="b-tag">Paik</span><span class="b-tag">Streptococcus</span><span class="b-tag">예후</span><span class="b-tag">타임라인</span></div></li>
-<li><time>2026-06-24</time> <a href="briefings/2026-06-24_pekel_colorectal-cancer-microbiome-signature-meta-analysis.html">대장암 미생물 지문, 나이와 검사법이 달라도 비슷할까? — Pekel 등 메타분석</a> <span class="b-who">Pekel 외</span><p class="b-desc">Pekel 등 2026년 Cell Host &amp; Microbe 메타분석 3분 브리핑. 27개 연구 대변 6,779개 재분석에서 대장암 미생물 패턴, 나이·병기·식이섬유와의 관계를 구분해 설명합니다.</p><div class="b-tags"><span class="b-tag">Pekel</span><span class="b-tag">colorectal cancer</span><span class="b-tag">대장암</span><span class="b-tag">gut microbiome</span><span class="b-tag">장 미생물</span><span class="b-tag">Fusobacterium</span><span class="b-tag">Lachnospira</span><span class="b-tag">meta-analysis</span><span class="b-tag">dietary fiber</span><span class="b-tag">식이섬유</span><span class="b-tag">Cell Host and Microbe</span></div></li>
+<li class="this-week"><time>2026-06-24</time> <a href="briefings/2026-06-24_pekel_colorectal-cancer-microbiome-signature-meta-analysis.html">대장암 미생물 지문, 나이와 검사법이 달라도 비슷할까? — Pekel 등 메타분석</a> <span class="b-who">Pekel 외</span><p class="b-desc">Pekel 등 2026년 Cell Host &amp; Microbe 메타분석 3분 브리핑. 27개 연구 대변 6,779개 재분석에서 대장암 미생물 패턴, 나이·병기·식이섬유와의 관계를 구분해 설명합니다.</p><div class="b-tags"><span class="b-tag">Pekel</span><span class="b-tag">colorectal cancer</span><span class="b-tag">대장암</span><span class="b-tag">gut microbiome</span><span class="b-tag">장 미생물</span><span class="b-tag">Fusobacterium</span><span class="b-tag">Lachnospira</span><span class="b-tag">meta-analysis</span><span class="b-tag">dietary fiber</span><span class="b-tag">식이섬유</span><span class="b-tag">Cell Host and Microbe</span></div></li>
 <li><time>2026-03-16</time> <a href="briefings/2026-03-16_peng_hidden-mycobiome-anticancer-immunotherapy.html">숨겨진 마이코바이옴: 항암 면역치료의 새로운 열쇠 — Peng 2026 브리핑</a> <span class="b-who">Ze-Chang Peng 외</span><p class="b-desc">종양 속 진균(마이코바이옴)이 면역세포와 종양 미세환경을 조절해 항암 면역치료를 돕는 가능성을 정리한 중국 상하이 자오퉁대 Peng 연구팀의 2026년 리뷰 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">면역치료</span><span class="b-tag">종양 미세환경</span><span class="b-tag">항진균제</span><span class="b-tag">분변이식</span><span class="b-tag">중국</span><span class="b-tag">상하이 자오퉁대</span></div></li>
 <li><time>2025-08-03</time> <a href="briefings/2025-08-03_david_paradigm-shift-cancer-flow.html">암을 바라보는 관점의 변천사 — 커뮤니티 복용법은 지금 어디에, 어디로 가나</a> <span class="b-who">David Kang (꿈많은사람2)</span><p class="b-desc">1960년대 체세포 변이 이론에서 미생물·마이크로바이옴 관점으로 — 암 연구 패러다임 전환의 흐름과 커뮤니티 복용법의 위치를 정리한 회원 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">패러다임 전환</span><span class="b-tag">체세포 변이 이론</span><span class="b-tag">세포 억제 이론</span><span class="b-tag">용도 변경 약물</span><span class="b-tag">커뮤니티</span><span class="b-tag">한국</span></div></li>
 <li><time>2024-02-12</time> <a href="briefings/2024-02-12_galloway-pena_fungi-in-cancer.html">암 속의 진균 — 마이크로바이옴과 암 브리핑 | Galloway-Peña 2024</a> <span class="b-who">Jessica Galloway-Peña 외</span><p class="b-desc">종양 속 진균(마이코바이옴)은 암과 어떻게 연결될까? Nature Reviews Cancer 2024 관점 논문을 쉽게 정리한 3분 브리핑.</p><div class="b-tags"><span class="b-tag">마이크로바이옴</span><span class="b-tag">진균</span><span class="b-tag">마이코바이옴</span><span class="b-tag">종양 진균</span><span class="b-tag">암 진단</span><span class="b-tag">미국</span><span class="b-tag">MD Anderson</span><span class="b-tag">McAllister</span></div></li>
@@ -415,14 +515,13 @@
         </ul>
       </section>
 
-      <footer>
-        <p>기준 자료: 대표 논문 6편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Zong 외 2023 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리] 암을 바라보는 관점의 변천사와 커뮤니티 복용법의 현재 위치와 앞으로 나갈 방향”(2025-08-03)의 흐름 정리를 바탕으로 그렸습니다.</p>
-        <p>기준 자료: 대표 논문 6편(Hekmatshoar 2019 · Sepich-Poore 외 2021 · Narunsky-Haziza 외 2022 · Zong 외 2023 · Galloway-Peña 외 2024 · Peng 외 2026)과 커뮤니티 글 “[딴짓거리]”(2025-08-03), 그리고 Verma 2026 에디토리얼과 Wang 2027 리뷰의 흐름 정리를 바탕으로 그렸습니다. 브리핑이 쌓일수록 각 시대와 주제에 새 항목이 붙고, 지도는 계속 자랍니다.</p>
-      </footer>
-
-    </div>
-
-    <script>
+      
+<section class="nb-sec"><div class="term">진입 5 · 암종별 진입</div><h2>암종으로 바로 찾기</h2>
+<p><a class="chip" href="#papers" data-q="대장암">대장</a><a class="chip" href="#papers" data-q="췌장암">췌장</a><a class="chip" href="#papers" data-q="폐암">폐</a><a class="chip" href="#papers" data-q="위암">위</a><a class="chip" href="#papers" data-q="유방암">유방</a><a class="chip" href="#papers" data-q="방광암">방광</a></p>
+<p style="color:var(--ink-soft)">칩을 누르면 위 기준 자료 검색에 그 말이 들어갑니다.</p></section>
+</div>
+<footer class="nb-footer"><div class="nb-wrap">매주 화요일 새 브리핑이 이번 주 카드에 올라오고, 지도·목록·시간 축은 그대로 이어집니다.</div></footer>
+<script>
       /* ================= 데이터 ================= */
       var ERAS = [
         {
@@ -982,5 +1081,8 @@
       renderCountryChips();
       renderCards();
     </script>
-  </body>
-</html>
+<script>
+document.querySelectorAll('[data-q]').forEach(function(a){a.addEventListener('click',function(){var q=document.getElementById('q');if(q){q.value=a.dataset.q;q.dispatchEvent(new Event('input',{bubbles:true}));}});});
+var nbq=document.getElementById('nb-q');if(nbq){nbq.addEventListener('input',function(){var q=document.getElementById('q');if(q){q.value=nbq.value;q.dispatchEvent(new Event('input',{bubbles:true}));}});nbq.addEventListener('keydown',function(e){if(e.key==='Enter')document.getElementById('papers').scrollIntoView();});}
+</script>
+</body></html>
