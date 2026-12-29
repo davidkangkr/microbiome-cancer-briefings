@@ -47,6 +47,7 @@ AUTHORS = {
     "pekel": "Pekel 외",
     "zheng": "Zheng 외",
     "yu": "Chaoyang Yu 외",
+    "oagdi": "Oagdi 외",
 }
 
 ROOT = Path(__file__).parent
