@@ -9,6 +9,7 @@
     "seed_citations": true,
     "keyword_search": false
   },
+  "require_cancer_and_microbe_terms": true,
   "microbe_terms": [
     "microbiome",
     "microbiota",

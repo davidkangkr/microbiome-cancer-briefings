@@ -2,8 +2,8 @@ name: lens2-weekly-papers
 
 on:
   schedule:
-    # 매주 월요일 05:00 시드니 여름시간(AEDT) = 일요일 18:00 UTC (겨울시간 AEST에는 04:00)
-    - cron: "0 18 * * 0"
+    # 매주 화요일 05:00 시드니 여름시간(AEDT) = 월요일 18:00 UTC (겨울시간 AEST에는 04:00)
+    - cron: "0 18 * * 1"
   workflow_dispatch:
   # 시험용: 작업 브랜치에서 수집 스크립트·설정·워크플로가 바뀌면 한 번 실행
   push:

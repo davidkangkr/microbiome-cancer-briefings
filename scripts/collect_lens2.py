@@ -286,6 +286,13 @@ def alt_keys(r):
         ks.add("oa:" + r["openalex_id"].rsplit("/", 1)[-1])
     if r.get("doi"):
         ks.add("doi:" + r["doi"])
+    for d in r.get("other_dois") or []:
+        ks.add("doi:" + d)
+    for o in r.get("_other_ids") or []:
+        if o.get("s2"):
+            ks.add("s2:" + o["s2"])
+        if o.get("oa"):
+            ks.add("oa:" + o["oa"].rsplit("/", 1)[-1])
     return ks
 
 
@@ -344,6 +351,46 @@ def merge(s2, oa, stats):
     stats["overlap_by_doi"] = doi_overlap
     stats["overlap_by_title_no_doi"] = title_overlap
     return list(uniq.values())
+
+
+PREPRINT_DOI_PREFIXES = ("10.21203/", "10.1101/", "10.20944/", "10.2139/", "10.22541/", "10.31219/", "10.36227/", "10.48550/")
+
+
+def is_preprint(r):
+    return bool(r.get("doi")) and r["doi"].startswith(PREPRINT_DOI_PREFIXES)
+
+
+def dedupe_titles(pool):
+    """Merge records whose normalized titles are equal (e.g. preprint + journal version).
+    The journal version (non-preprint DOI) is kept; other DOIs go to other_dois."""
+    groups = {}
+    for k, r in pool.items():
+        t = norm_title(r.get("title"))
+        groups.setdefault(t or k, []).append(r)
+    out, merged_log = {}, []
+    for t, rs in groups.items():
+        if len(rs) == 1:
+            out[key_of(rs[0])] = rs[0]
+            continue
+        rs.sort(key=lambda r: (is_preprint(r), not r.get("doi"), -len(r.get("sources", []))))
+        main, others = rs[0], rs[1:]
+        extra = set(main.get("other_dois") or [])
+        for o in others:
+            if o.get("doi") and o["doi"] != main.get("doi"):
+                extra.add(o["doi"])
+            extra |= set(o.get("other_dois") or [])
+            keep_doi, keep_s2, keep_oa = main.get("doi"), main.get("s2_paper_id"), main.get("openalex_id")
+            merge_into(main, o)
+            main["doi"] = keep_doi or main.get("doi")
+            if keep_s2:
+                main["s2_paper_id"] = keep_s2
+            if keep_oa:
+                main["openalex_id"] = keep_oa
+            main.setdefault("_other_ids", []).append({"s2": o.get("s2_paper_id"), "oa": o.get("openalex_id")})
+        main["other_dois"] = sorted(extra)
+        merged_log.append({"title": main.get("title"), "kept_doi": main.get("doi"), "merged_dois": sorted(extra)})
+        out[key_of(main)] = main
+    return out, merged_log
 
 
 def annotate(r, microbe_rx, cancer_rx, exclude_rx, drug_rx):
@@ -414,6 +461,9 @@ def main():
         else:
             pool[k] = r
 
+    pool, title_merges = dedupe_titles(pool)
+    stats["title_dedupe_merged"] = title_merges
+
     microbe_rx = [(t, term_regex(t)) for t in cfg.get("microbe_terms", [])]
     cancer_rx = [(t, term_regex(t)) for t in cfg.get("cancer_terms", [])]
     exclude_rx = [(t, term_regex(t)) for t in cfg.get("exclude_terms", [])]
@@ -426,6 +476,8 @@ def main():
     dropped_by_seed_rule = {lab: 0 for lab in seed_require}
     dropped_no_valid_seed = 0
 
+    require_both = bool(cfg.get("require_cancer_and_microbe_terms", True))
+    topic_dropped = []
     fresh, already_seen, excluded = [], 0, 0
     seen_keys = set(seen)
     for k, r in pool.items():
@@ -435,6 +487,11 @@ def main():
         annotate(r, microbe_rx, cancer_rx, exclude_rx, drug_rx)
         if r["excluded_by"]:
             excluded += 1
+            continue
+        if require_both and not (r["has_cancer_term"] and r["has_microbe_term"]):
+            topic_dropped.append({"title": r.get("title"), "doi": r.get("doi"),
+                                  "has_cancer_term": r["has_cancer_term"], "has_microbe_term": r["has_microbe_term"],
+                                  "has_abstract": bool(r.get("abstract"))})
             continue
         text = " ".join(filter(None, [r.get("title"), r.get("abstract")]))
         seeds_here = set(r.get("cited_seeds") or [])
@@ -456,6 +513,9 @@ def main():
     stats["dropped_by_seed_rule"] = dropped_no_valid_seed
     stats["already_seen"] = already_seen
     stats["excluded"] = excluded
+    stats["require_cancer_and_microbe_terms"] = require_both
+    stats["dropped_by_topic_filter"] = len(topic_dropped)
+    stats["dropped_by_topic_filter_list"] = topic_dropped
     stats["new_candidates"] = len(fresh)
 
     # priority: more seeds cited > found in both sources > newest
@@ -487,7 +547,7 @@ def main():
     public_fields = ("title", "authors", "venue", "publication_date", "doi", "s2_paper_id",
                      "openalex_id", "abstract", "url", "sources", "cited_seeds", "cites_seed",
                      "matched_terms", "has_microbe_term", "has_cancer_term",
-                     "drug_match", "lens1_candidate", "first_seen_week")
+                     "drug_match", "lens1_candidate", "other_dois", "first_seen_week")
 
     def clean(r):
         return {f: r.get(f) for f in public_fields}
