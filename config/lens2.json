@@ -415,42 +415,96 @@
       "title": "The microbiome and human cancer",
       "doi": "10.1126/science.abc4552",
       "year": 2021,
-      "first_author": "Sepich-Poore"
+      "first_author": "Sepich-Poore",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "cf4470d9a071ad6ea40da114deb841e450ee310c",
+      "s2_matched_title": "The microbiome and human cancer",
+      "s2_citation_count": 1232,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W3138215020",
+      "openalex_matched_title": "The microbiome and human cancer",
+      "openalex_cited_by_count": 1495,
+      "title_mismatch": false
     },
     {
       "label": "S2",
       "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
       "doi": "10.1016/j.cell.2022.09.005",
       "year": 2022,
-      "first_author": "Narunsky-Haziza"
+      "first_author": "Narunsky-Haziza",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "6bd2ce06bdb2db937138a90e78e2f868d0b4e879",
+      "s2_matched_title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+      "s2_citation_count": 504,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W4298008749",
+      "openalex_matched_title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+      "openalex_cited_by_count": 584,
+      "title_mismatch": false
     },
     {
       "label": "S3",
       "title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
       "doi": "10.1038/s41392-023-01334-6",
       "year": 2023,
-      "first_author": "Zong"
+      "first_author": "Zong",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "a51c0b63a3e00acbbb63bd2459bd14bb34ffa442",
+      "s2_matched_title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
+      "s2_citation_count": 36,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W4318817263",
+      "openalex_matched_title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
+      "openalex_cited_by_count": 44,
+      "title_mismatch": false
     },
     {
       "label": "S4",
       "title": "Fungi in cancer",
       "doi": "10.1038/s41568-024-00665-y",
       "year": 2024,
-      "first_author": "Galloway-Peña"
+      "first_author": "Galloway-Peña",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "8fa523d5bbae88e523239705c203a1ded5d2fd25",
+      "s2_matched_title": "Fungi in cancer",
+      "s2_citation_count": 31,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W4391745684",
+      "openalex_matched_title": "Fungi in cancer",
+      "openalex_cited_by_count": 36,
+      "title_mismatch": false
     },
     {
       "label": "S5",
       "title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
       "doi": "10.1080/21501203.2026.2640728",
       "year": 2026,
-      "first_author": "Peng"
+      "first_author": "Peng",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "6b9be39beafeea0c1c3b231a6e9a6c6e52783812",
+      "s2_matched_title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
+      "s2_citation_count": 0,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W7138013414",
+      "openalex_matched_title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
+      "openalex_cited_by_count": 0,
+      "title_mismatch": false
     },
     {
       "label": "S6",
       "title": "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
       "doi": "10.1016/j.lfs.2019.116680",
       "year": 2019,
-      "first_author": "Hekmatshoar"
+      "first_author": "Hekmatshoar",
+      "s2_resolved_by": "doi",
+      "s2_paper_id": "5f6e23ff82f2cc8aad2e530bb45393c889cb36bc",
+      "s2_matched_title": "The impact of tumor and gut microbiotas on cancer therapy; Beneficial or detrimental?",
+      "s2_citation_count": 40,
+      "s2_doi_mismatch": false,
+      "openalex_id": "https://openalex.org/W2963961838",
+      "openalex_matched_title": "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
+      "openalex_cited_by_count": 50,
+      "title_mismatch": false
     }
   ]
 }

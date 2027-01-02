@@ -1,0 +1,1238 @@
+{
+  "lens": "lens2",
+  "lens_name": "장내·종양 미생물과 암 (microbiome and cancer)",
+  "week": "2026-W53",
+  "generated_at": "2027-01-02T23:29:16+11:00",
+  "window": {
+    "from": "2026-12-03",
+    "to": "2027-01-02"
+  },
+  "routes": {
+    "seed_citations": true,
+    "keyword_search": false
+  },
+  "seeds": [
+    {
+      "label": "S1",
+      "title": "The microbiome and human cancer",
+      "doi": "10.1126/science.abc4552",
+      "s2_paper_id": "cf4470d9a071ad6ea40da114deb841e450ee310c",
+      "openalex_id": "https://openalex.org/W3138215020",
+      "require_terms": null
+    },
+    {
+      "label": "S2",
+      "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+      "doi": "10.1016/j.cell.2022.09.005",
+      "s2_paper_id": "6bd2ce06bdb2db937138a90e78e2f868d0b4e879",
+      "openalex_id": "https://openalex.org/W4298008749",
+      "require_terms": null
+    },
+    {
+      "label": "S3",
+      "title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
+      "doi": "10.1038/s41392-023-01334-6",
+      "s2_paper_id": "a51c0b63a3e00acbbb63bd2459bd14bb34ffa442",
+      "openalex_id": "https://openalex.org/W4318817263",
+      "require_terms": null
+    },
+    {
+      "label": "S4",
+      "title": "Fungi in cancer",
+      "doi": "10.1038/s41568-024-00665-y",
+      "s2_paper_id": "8fa523d5bbae88e523239705c203a1ded5d2fd25",
+      "openalex_id": "https://openalex.org/W4391745684",
+      "require_terms": null
+    },
+    {
+      "label": "S5",
+      "title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
+      "doi": "10.1080/21501203.2026.2640728",
+      "s2_paper_id": "6b9be39beafeea0c1c3b231a6e9a6c6e52783812",
+      "openalex_id": "https://openalex.org/W7138013414",
+      "require_terms": null
+    },
+    {
+      "label": "S6",
+      "title": "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
+      "doi": "10.1016/j.lfs.2019.116680",
+      "s2_paper_id": "5f6e23ff82f2cc8aad2e530bb45393c889cb36bc",
+      "openalex_id": "https://openalex.org/W2963961838",
+      "require_terms": null
+    }
+  ],
+  "drug_match_note": "drug_match lists Part 1 repurposed drugs (57) named in title/abstract; lens1_candidate papers go to lens 1, lens 2 shows only a link.",
+  "counts": {
+    "s2_key_present": true,
+    "openalex_key_present": true,
+    "routes": {
+      "seed_citations": true,
+      "keyword_search": false
+    },
+    "s2_citing_undated_skipped": 57,
+    "citations_per_seed": [
+      {
+        "seed": "S1",
+        "title": "The microbiome and human cancer",
+        "s2": 12,
+        "openalex": 23,
+        "unique": 24
+      },
+      {
+        "seed": "S2",
+        "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+        "s2": 4,
+        "openalex": 6,
+        "unique": 6
+      },
+      {
+        "seed": "S3",
+        "title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
+        "s2": 0,
+        "openalex": 0,
+        "unique": 0
+      },
+      {
+        "seed": "S4",
+        "title": "Fungi in cancer",
+        "s2": 0,
+        "openalex": 0,
+        "unique": 0
+      },
+      {
+        "seed": "S5",
+        "title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
+        "s2": 0,
+        "openalex": 0,
+        "unique": 0
+      },
+      {
+        "seed": "S6",
+        "title": "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
+        "s2": 0,
+        "openalex": 0,
+        "unique": 0
+      }
+    ],
+    "s2_unique": 16,
+    "openalex_unique": 28,
+    "overlap_by_doi": 15,
+    "overlap_by_title_no_doi": 0,
+    "merged_unique": 29,
+    "seed_rule_removed_link": {},
+    "dropped_by_seed_rule": 0,
+    "already_seen": 0,
+    "excluded": 0,
+    "new_candidates": 29,
+    "kept": 29,
+    "carried_to_backlog": 0,
+    "not_carried": 0,
+    "kept_drug_match": 0,
+    "kept_no_cancer_term": 3,
+    "kept_no_microbe_term": 3
+  },
+  "attribution": "Data from Semantic Scholar (https://www.semanticscholar.org) and OpenAlex (https://openalex.org).",
+  "papers": [
+    {
+      "title": "Modulating the Tumor Microbiome: Hypoxia-Responsive Nanomaterials for Targeting Tumor-Associated Bacteria",
+      "authors": [
+        "Unqa Mustafa",
+        "Mostafa Yazdi"
+      ],
+      "venue": "Pharmaceutics",
+      "publication_date": "2026-12-30",
+      "doi": "10.3390/pharmaceutics0004735106",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7255224393",
+      "abstract": "Since the discovery of intratumoral bacteria, the understanding of the tumor microenvironment has substantially evolved, with the oncomicrobiome being an active area in cancer research. Our review aims to cover its recent progress, current challenges, and unresolved queries. This field has been undoubtedly shaped by a few methodological debates. Preliminary reports were highly vulnerable to contamination and database misassignment; this scrutiny led to more rigorous characterization tools. Orthogonal validation techniques are defining the evidential standard for tumor microbiome analysis. This advancement has revealed tumor-specific bacterial communities across different cancers, which govern critical biological effects, including immune responses, chronic inflammation, and therapy resistance. Tumor-associated bacteria also have diagnostic potential, indicating the abundance of specific bacterial genera in certain cancers. We further discuss the mechanistic rationale and potential risks of targeting the tumor microbiome, with hypoxia being a potential targeting handle for establishing stimuli-responsive nanomedicine to target hypoxic niches. The chemical design of hypoxia-sensitive nanostructures is explored by comparing oxygen activation thresholds of bioreductive linkers against human tumor oximetry distributions and hypoxic healthy organs. However, so far, the hypoxia-responsive nanotechnological approach is only supported by preclinical validation and has failed clinical translation; it is crucial to address low nanoparticle penetration in solid tumors, off-target activation in hypoxic tissues, and lack of patient stratification. Finally, we focus on standardized detection frameworks and mechanism-driven therapeutic design that may advance tumor microbiome research by using contamination controls, oximetry-verified preclinical end-points, and companion diagnostics, paving the way for targeted therapeutics against tumor-associated bacteria and advancing rigorous clinical translation.",
+      "url": "https://doi.org/10.3390/pharmaceutics0004735106",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1",
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "intratumoral bacteria",
+        "microbiome",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "N-Nitrosamines\nPromote Intracellular\n Fusobacterium periodonticum\n Invasion by Regulating\nthe Arginine-arlRS/yesNM–FadAL Axis to Remodel the Extracellular\nMatrix in Esophageal Squamous Cell Carcinoma",
+      "authors": [
+        "Ming-Jun Sun",
+        "Xian-Xian Liu",
+        "P. Ye",
+        "Han Wang",
+        "Zi-Han Li",
+        "Xian-Zhao Bai",
+        "Gao-Xin Li",
+        "N. Jiang",
+        "Wei-Tao Shen",
+        "Han Chen",
+        "Jia Wang",
+        "Ran Liu"
+      ],
+      "venue": "Environment &amp; Health",
+      "publication_date": "2026-12-24",
+      "doi": "10.1021/envhealth.6c00435",
+      "s2_paper_id": "1692143102393069674696903d425b8e39e12ca3",
+      "openalex_id": "https://openalex.org/W7254305662",
+      "abstract": "\n An increasing body of research has highlighted the significance of “chemical pollutant-microorganism” interactions in the initiation and progression of various human diseases. Our previous research showed that N-nitrosamines (NAs)-driven upregulation of Fusobacterium periodonticum (Fp)-FadAL promotes the formation of the epithelial-mesenchymal transition (EMT) subtype of esophageal squamous cell carcinoma (ESCC). However, the precise mechanism by which NAs modulate the pro-tumor effect of Fp remains to be elucidated. Here, we identified 485 “NAs-Epi” carcinogenic targets that were significantly enriched in bacteria-positive cancer epithelial cells at the single-cell resolution and were involved in extracellular matrix (ECM) remodeling. Clinically, exposure to NAs was associated with dysbiosis of the oral and esophageal microbiota, as evidenced by a positive correlation between Fp abundance and urinary NAs levels. In a mouse model, NAs-induced early stage ESCC carcinogenesis was accompanied by an increased abundance of Fusobacterium, including Fp. In addition, NAs enhanced the viability and adhesion of Fp. Mechanistically, NAs remodeled the arginine and proline metabolism pathway and increased intracellular arginine levels in Fp. Furthermore, exogenous arginine supplementation activated the arlRS and yesNM two-component system (TCS), thereby enhancing the adherence of Fp to host cells. Innovatively, Fp, as a potential facultative intracellular bacterium, potently promoted the migration, invasion and EMT phenotype of ESCC cells through ECM remodeling. Collectively, our study reveals a novel mechanism whereby NAs enhance Fp adhesion through arginine-mediated activation of the arlRS/yesNM, enabling Fp to invade host cells and remodel the ECM, thereby accelerating ESCC progression. These findings provide new insights for the prevention and treatment of chemical carcinogenesis.",
+      "url": "https://www.semanticscholar.org/paper/1692143102393069674696903d425b8e39e12ca3",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "bacterium",
+        "cancer",
+        "carcinogenesis",
+        "carcinoma",
+        "dysbiosis",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Intratumoral Fungi: An Emerging Regulator in the Tumor Microenvironment",
+      "authors": [
+        "Hui Huang",
+        "Jun-Peng Zhou",
+        "Han Chen",
+        "Wei-Xiu Li",
+        "Hong Tang"
+      ],
+      "venue": "Med Research",
+      "publication_date": "2026-12-22",
+      "doi": "10.1002/mdr2.70104",
+      "s2_paper_id": "9982b7b2b2a7fdf7941ea74dc86c0df002c2984a",
+      "openalex_id": "https://openalex.org/W7254144241",
+      "abstract": "\n Malignant tumors are one of the major health threats globally. Although traditional cancer research has focused on cancer cells themselves, recent studies have revealed the critical role of the tumor microenvironment (TME) and its microbiome, particularly intratumoral fungi, in tumor development and therapeutic response. Previously overlooked, intratumoral fungi are now considered active modulators of the TME, profoundly influencing tumor immune regulation, proliferation, and metastasis through the interaction of their components and metabolites with the host immune system. The composition and distribution of fungi exhibit specificity across different tumor types and are closely associated with patient prognosis and treatment efficacy, such as the response to immune checkpoint inhibitors. This review summarizes the ecology of intratumoral fungi, the methods used to study them, and evidence for their effects on tumor immunity and tumor‐cell behavior. It also discusses potential applications in biomarker development and cancer therapy, aiming to provide new perspectives for precision oncology.",
+      "url": "https://www.semanticscholar.org/paper/9982b7b2b2a7fdf7941ea74dc86c0df002c2984a",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "fungi",
+        "malignan*",
+        "metastasis",
+        "microbiome",
+        "oncology",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Bidirectional roles of gut bacteria in colorectal cancer: mechanisms and therapeutic applications",
+      "authors": [
+        "Zhen-Hua Du",
+        "Guang-Zhe Zhang",
+        "Ling-Xiao Li",
+        "Yan-Ke Li"
+      ],
+      "venue": "Gut microbes",
+      "publication_date": "2026-12-18",
+      "doi": "10.1080/19490976.2026.2778847",
+      "s2_paper_id": "67ed171267dd499fabd2f3f544e11c14409b025e",
+      "openalex_id": "https://openalex.org/W7252857877",
+      "abstract": "ABSTRACT Colorectal cancer (CRC) is the third most common malignant tumor in the world and poses a major threat to health. A prominent feature of CRC is its close association with gut microbiota, especially bacteria. Increasing evidence shows that gut bacteria disorder is not only a consequence of CRC, but also a key factor in its occurrence, development, and drug resistance. Some harmful bacteria induce tumors by sending inflammatory signals, evading the immune system, and damaging DNA. On the other hand, probiotics can enhance the epithelial barrier, improve immune surveillance, and use metabolites to help the body fight tumors. Gut bacteria also significantly affect the efficacy of common therapy, highlighting their importance as a factor affecting prognosis and treatment response. Given the key role of gut bacteria in CRC, it is time to systematically review how to use intestinal bacteria to assist CRC treatment. This article conducts an in-depth study of bacteria dysbiosis related to CRC, as well as explores the mechanism of action of common probiotics and tumor-promoting bacteria. This article also summarizes advances in using gut bacteria as diagnostic and prognostic biomarkers, their potential as novel drug-delivery systems, and emerging therapeutic strategies aimed at modulating the bacterial ecosystem, from enhancing probiotics to selectively eliminating harmful bacteria. In a word, this article emphasizes the potential of gut bacteria regulation in improving the efficacy of precise treatment for CRC.",
+      "url": "https://www.semanticscholar.org/paper/67ed171267dd499fabd2f3f544e11c14409b025e",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "dysbiosis",
+        "malignan*",
+        "microbiota",
+        "probiotic*",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Beyond species-level detection: strain heterogeneity and context-dependent roles of Bacteroides fragilis in digestive system cancers",
+      "authors": [
+        "Zhan Zheng",
+        "Jun Chen",
+        "A. Tong",
+        "Zi-Song Xu",
+        "Jian-Xiao Ge",
+        "Hao-Yang Liu",
+        "Xiao-Ling Song",
+        "Jing-Jing Qi",
+        "Wen-Guang Wu"
+      ],
+      "venue": "Frontiers in Cellular and Infection Microbiology",
+      "publication_date": "2026-12-16",
+      "doi": "10.3389/fcimb.2026.1996958",
+      "s2_paper_id": "94ff3b7ad4678f82c0d849e3690a894b8bca6365",
+      "openalex_id": "https://openalex.org/W7252545148",
+      "abstract": "Bacteroides fragilis comprises strains with different effects on mucosal homeostasis, tumor biology, and cancer treatment. Enterotoxigenic B. fragilis (ETBF) carries the toxin gene bft, but toxin carriage alone does not establish its expression or activity in a particular tissue. This narrative review examines four complementary dimensions of the evidence: microbial identity, virulence potential, functional activity, and spatial localization and viability. Colorectal cancer provides the strongest experimental basis for connecting B. fragilis toxin (BFT)-mediated epithelial injury to inflammatory tumor promotion. Comparisons among models show that bacterial access, metabolic adaptation, colonization order, and host susceptibility modify this process, while established tumors can themselves favor bacterial retention. Beyond the colorectum, the reported mechanisms involve local epithelial contact, gut-to-liver translocation, and circulating microbial metabolites. Experimental studies in pancreatic and gastric cancer models address chemotherapy response and cachexia, respectively, rather than primary tumor promotion. Preclinical interventions targeting bacterial populations, toxin activity, or host pathways have reduced epithelial injury, tumor burden, or treatment resistance in selected models. Overall, the reported effects of B. fragilis vary with strain properties, host conditions, and the biological outcome examined.",
+      "url": "https://www.semanticscholar.org/paper/94ff3b7ad4678f82c0d849e3690a894b8bca6365",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "microbial",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Pathogen-Preactivated Biomimetic Nanoparticles for Targeted Fusobacterium nucleatum Clearance and Microbiota Remodeling in Colorectal Cancer Therapy.",
+      "authors": [
+        "Zi-Lin Tan",
+        "Yi-Liang Qin",
+        "Tian-Qi Wang",
+        "Yu-Xia Guo",
+        "Wen-Wen Zhan",
+        "Jacky W. Y. Lam",
+        "Fang Zhou",
+        "B. Tang",
+        "Jing Zhang"
+      ],
+      "venue": "Advances in Materials",
+      "publication_date": "2026-12-15",
+      "doi": "10.1002/adma.76164",
+      "s2_paper_id": "f0fd07e7c431cbcd71402525078e8cffd4443fb0",
+      "openalex_id": "https://openalex.org/W7252546135",
+      "abstract": "Fusobacterium nucleatum (Fn) is a tumor-associated pathogen that contributes to colorectal cancer (CRC) progression, immune suppression and metastasis, yet current antimicrobial strategies lack selectivity and fail to simultaneously target malignant cells. Here, we develop a pathogen-preactivated biomimetic nanoplatform that integrates Fn-informed membrane engineering with high-efficiency phototherapy for precision treatment of Fn-positive CRC. By coating an Au(I)-engineered aggregation-induced emission photosensitizer with Fn-preconditioned macrophage membranes, the resulting platform acquires coordinated recognition of both intratumoral Fn and CRC cells, enabling selective bacterial eradication and tumor ablation. Notably, selective Fn depletion alleviates bacteria-associated immunosuppression, enhances antitumor immune activation and reshapes the intestinal microbial ecosystem toward a more homeostatic state. In orthotopic and metastatic Fn-positive CRC models, the platform effectively suppresses tumor progression while reducing lesion-associated bacterial burden. Our findings establish pathogen-informed biomimetic engineering as a materials strategy for integrating microbial editing with cancer therapy and demonstrate that selective manipulation of tumor-associated bacteria can therapeutically reprogram the tumor-microbiota-immune axis. This work provides a general design framework for multifunctional biomaterials targeting microbiota-associated malignancies.",
+      "url": "https://www.semanticscholar.org/paper/f0fd07e7c431cbcd71402525078e8cffd4443fb0",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "malignan*",
+        "metastasis",
+        "microbial",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Gut Microbiome in Cancer Pharmacotherapy: Effects on Drug Efficacy and Toxicity: A Review",
+      "authors": [
+        "Shipra Thakur",
+        "Abhilash Kutlehria",
+        "Praveen Kumar",
+        "K. Verma",
+        "Anshika Bhardwaj"
+      ],
+      "venue": "Journal of Drug Delivery and Therapeutics",
+      "publication_date": "2026-12-15",
+      "doi": "10.22270/jddt.v16i12.8127",
+      "s2_paper_id": "a03df3be5ed53997b64496c246abc84d745c57b4",
+      "openalex_id": "https://openalex.org/W7252470301",
+      "abstract": "The human gut microbiome is composed of a variety of microorganisms that are involved in the processes of digestion, metabolism, immune system regulation and the effects of medicines. Recently, studies have revealed that these microorganisms might also have an impact on the efficacy of cancer treatment and the occurrence of adverse effects in patients. Gut microorganisms may influence the process of anticancer drug degradation, the immune response of the human body to tumour cells and the complications of the therapy. The present paper reviews the involvement of the gut microbiome in cancer pharmacotherapy with a particular emphasis on the microbial composition, biological functions and metabolites (short-chain fatty acids (SCFAs), indole compounds and bile acids) of the gut microbiome. Moreover, the impact of gut microorganisms on chemotherapy, immunotherapy (immune checkpoint inhibitors (ICIs)), and radiotherapy, especially their efficacy and toxicity, will be considered. Furthermore, the potential use of probiotics, prebiotics and dietary interventions for the improvement of cancer therapy will be explored. The possibility of using the microbial profile and its metabolites as biomarkers for treatment response prediction and toxicity has also been investigated. While the research in this domain seems to yield positive results, there are certain difficulties that should be overcome: individual differences in microbial content, small study cohorts, methodological inconsistency and a lack of standardised techniques in analysis. The majority of studies done so far have been laboratory and observational, which means that more clinical research needs to be conducted. In general, gut microbiome can be an important factor that determines the effectiveness and safety of cancer treatment.\nKeywords: gut microbiome, pharmacomicrobiomics, anticancer drugs, immune checkpoint inhibitors, chemotherapy, radiation therapy, probiotics.",
+      "url": "https://www.semanticscholar.org/paper/a03df3be5ed53997b64496c246abc84d745c57b4",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "microbial",
+        "microbiome",
+        "probiotic*",
+        "tumour"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Prebiotic inulin modulates gut microbiota and short-chain fatty acid production in colorectal cancer via microbiota-immune crosstalk and colon-targeted delivery strategies",
+      "authors": [
+        "Dhanashree Dileep More",
+        "Sneha Tiwari",
+        "Aadil Khatik",
+        "Suprit D. Saoji",
+        "Sankha Bhattacharya"
+      ],
+      "venue": "Antonie van Leeuwenhoek",
+      "publication_date": "2026-12-15",
+      "doi": "10.1007/s10482-026-02476-7",
+      "s2_paper_id": "4e9313249c483d0c38dc7022e88d1433cce747ea",
+      "openalex_id": "https://openalex.org/W7252431558",
+      "abstract": null,
+      "url": "https://www.semanticscholar.org/paper/4e9313249c483d0c38dc7022e88d1433cce747ea",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Intratumoral microbiota as a driver of immunotherapy response in triple-negative breast cancer: translational insights and clinical implications",
+      "authors": [
+        "Guan Lu",
+        "Yu-Yan Su",
+        "Xiang-Yi Cheng",
+        "Qian Wang",
+        "Yan-Lin Li"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-14",
+      "doi": "10.3389/fimmu.2026.2032167",
+      "s2_paper_id": "9bd46a20c9ccd5a00fdbc77266a8c628ca4257eb",
+      "openalex_id": "https://openalex.org/W7251823821",
+      "abstract": "Triple-negative breast cancer (TNBC) is an aggressive subtype of breast cancer lacking effective targeted therapies. Recent studies have uncovered the presence of distinct microbial communities within TNBC tumors, collectively referred to as the intratumoral microbiota. These microbes influence the tumor immune microenvironment by modulating T cell infiltration, macrophage polarization, and immune checkpoint responses. Some bacterial species promote anti-tumor immunity, while others contribute to immune evasion. Moreover, the intratumoral microbiota has been linked to the efficacy of immunotherapies, including immune checkpoint inhibitors. Strategies such as antibiotics, fecal microbiota transplantation (FMT), and dietary interventions have shown potential to reshape the tumor microbiome and enhance therapeutic outcomes. Although these aspects have been increasingly investigated, studies on the TNBC immune microenvironment, intratumoral microbiota, and microbiota-targeted interventions are often addressed separately. In particular, intratumoral microbiota studies in TNBC mainly focus on compositional features or individual mechanisms, while existing reviews tend to adopt broader, tumor-agnostic perspectives without incorporating TNBC-specific immune characteristics. This narrative review summarizes current knowledge of the immunological roles of intratumoral microbiota in TNBC and discusses microbiota-targeted interventions, with a focus on how these previously disconnected areas can be considered together in the context of TNBC immunity. Understanding microbiota–immune interactions within the tumor microenvironment may provide new insights for improving therapeutic strategies in TNBC.",
+      "url": "https://www.semanticscholar.org/paper/9bd46a20c9ccd5a00fdbc77266a8c628ca4257eb",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "intratumoral microbiota",
+        "microbe*",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Microbial metabolites shape the tumor immune microenvironment in colorectal cancer",
+      "authors": [
+        "Yue Meng",
+        "Zhi-Wei Sun",
+        "Zhen Feng",
+        "Jia-Bao An",
+        "De-Liang Yu",
+        "Cong Xia",
+        "Qian-Shi Zhang"
+      ],
+      "venue": "Frontiers in Physiology",
+      "publication_date": "2026-12-11",
+      "doi": "10.3389/fphys.2026.1950871",
+      "s2_paper_id": "276915953bc363ee74c3fe2e3ac764cd573d4ba3",
+      "openalex_id": "https://openalex.org/W7250379370",
+      "abstract": "Colorectal cancer (CRC) remains one of the leading causes of cancer related mortality worldwide. Beyond conventional measures of microbial abundance, gut microbial metabolites serve as biochemical mediators of host microbiota crosstalk and may remodel the tumor immune microenvironment (TIME) and influence sensitivity or resistance to immune checkpoint inhibitors (ICIs). This review synthesizes evidence on microbial and host derived metabolites that shape the CRC TIME. We organize the literature by metabolite origin and integrate molecular mechanisms, immune cell targets, spatial context, and translational implications. We distinguish CRC specific mechanistic findings from human observational associations, evidence from other disease settings, and hypotheses that remain to be tested. We also propose the concept of “metabolite defined immune niches” as a hypothesis generating framework for considering how metabolite availability may vary across tumor regions, including the tumor core, invasive front, and necrotic areas. These niches have not yet been established as a validated spatial classification of CRC.",
+      "url": "https://www.semanticscholar.org/paper/276915953bc363ee74c3fe2e3ac764cd573d4ba3",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "microbial",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Urinary microbiota profiling for bladder cancer: a reproducible Lactobacillus–Finegoldia signal but a transportability ceiling for the microbial biopsy",
+      "authors": [
+        "Yao-Zong Xu",
+        "Zhi-Jun Zheng",
+        "Guo-Wei Shi",
+        "Jing Liu",
+        "Wan-Dong Yu",
+        "Nan Qin",
+        "Jun Zhang"
+      ],
+      "venue": "Frontiers in Oncology",
+      "publication_date": "2026-12-11",
+      "doi": "10.3389/fonc.2026.2048893",
+      "s2_paper_id": "6184df967f03cc2c8ea8e10745750c8e9bffbed1",
+      "openalex_id": "https://openalex.org/W7250346041",
+      "abstract": "Background Cystoscopy remains the reference standard for diagnosing bladder cancer (BCa) and urinary cytology is insufficiently sensitive for low-grade disease, so a non-invasive test that could rule out BCa or reduce surveillance procedures would be clinically valuable. Because urine is accessible without instrumentation, the urinary microbiota has been proposed as the substrate of a “microbial biopsy”. It is unclear whether individual markers survive multiplicity correction and whether a fixed model keeps its accuracy in a new cohort. Methods We analysed genus-level urinary microbiota profiles from 16S rRNA gene sequencing in a newly recruited discovery cohort (95 patients with histologically confirmed BCa and 108 healthy controls; Shanghai, January 2024 to January 2026) and in a previously reported external cohort (66 patients with BCa and 22 controls) used without modification. Differential abundance used two-sided Mann–Whitney U tests with Benjamini–Hochberg false discovery rate (FDR) correction across all genera tested (452 and 202). Four classifiers were compared by stratified five-fold cross-validation, and a 15-genus random forest was applied once to the external cohort without refitting. Results Thirty-three genera differed at nominal significance, but none survived FDR correction (smallest q = 0.087). Lactobacillus was depleted (1.93% versus 13.69%, P = 0.0057, q = 0.401) and Finegoldia enriched (2.19% versus 1.79%, P = 2.6 × 10−4, q = 0.087); both reproduced with concordant direction externally, where only Sneathia survived FDR correction (q = 0.036). The random forest reached an apparent area under the receiver operating characteristic curve (AUC) of 1.000, a cross-validated AUC of 0.708 and a transported AUC of 0.668 (95% confidence interval 0.55–0.79), equivalent to correct ranking of 66.8% of patient–control pairs. The four replicating genera carried only 34.4% of model importance; resubstitution overestimated transported performance by 0.332 and cross-validation by 0.040. Conclusions The reproducible component of the signal is a reciprocal Lactobacillus–Finegoldia shift rather than a diagnostic signature. A transported AUC of about 0.67 is below what triage or surveillance would require, and urinary microbiota profiling should not yet influence the decision to perform cystoscopy. Its present value is a benchmark and a compact, biologically coherent panel that could become a targeted PCR assay. Clinical trial registration https://www.medicalresearch.org.cn, identifier MR-31-25-036781.",
+      "url": "https://www.semanticscholar.org/paper/6184df967f03cc2c8ea8e10745750c8e9bffbed1",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "microbial",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Intratumoral bacteria across the stages of antitumor T cell immunity",
+      "authors": [
+        "Yi-Wen Kuang",
+        "Wei-Qun Ma",
+        "Pei Lin",
+        "Gui-Tao Pan",
+        "Yun-Fan Lin"
+      ],
+      "venue": "Frontiers in Immunology",
+      "publication_date": "2026-12-11",
+      "doi": "10.3389/fimmu.2026.2033383",
+      "s2_paper_id": "00a9e48ceaa5e225ced40712b7b13f792d401c0f",
+      "openalex_id": "https://openalex.org/W7250393103",
+      "abstract": "This critical narrative review examines the evidence linking bacterial activity to conventional αβ T-cell immunity. It covers antigen recognition and priming, recruitment and spatial access, effector regulation, and differentiation and functional maintenance. The evidence comes from observations of endogenous tumor-localized bacteria, experiments with introduced bacteria or their products, and studies of distal microbiome mechanisms. Evidence is strongest for defined molecular interactions and short-term effector responses, including Fap2-dependent inhibition through human T-cell immunoreceptor with Ig and ITIM domains (TIGIT). Human tissue studies document presentation of selected bacterial peptides. Direct evidence for recognition of native tumor targets, altered T-cell entry, and durable antigen-specific maintenance remains limited. We compare bacterial depletion, functional blockade, defined metabolites, and engineered delivery, distinguishing preclinical activity, human pharmacodynamic signals, and clinical efficacy. Mucosal-associated invariant T (MAIT) cell responses and γδ T-cell responses are outside the scope of this review. Together, these findings show that bacterial effects on antitumor T-cell immunity depend on microbial function, anatomical context, and the responding host cell, with distinct activities supporting or limiting different immune processes. By comparing these effects, this review distinguishes causally supported mechanisms from unresolved associations and highlights research priorities for linking microbial activity to sustained T-cell function and therapeutic benefit.",
+      "url": "https://www.semanticscholar.org/paper/00a9e48ceaa5e225ced40712b7b13f792d401c0f",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "intratumoral bacteria",
+        "microbial",
+        "microbiome",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Role and application of intratumoral microorganisms in cancer (Review).",
+      "authors": [
+        "Rui-Hua Li",
+        "Ling-Yu Zhu",
+        "Yong-Shuai Liu",
+        "Lin-Xuan Zhang",
+        "Qi Han",
+        "Hong-Bo Li",
+        "Hao-Bin Zhao"
+      ],
+      "venue": "International Journal of Oncology",
+      "publication_date": "2026-12-09",
+      "doi": "10.3892/ijo.2026.5973",
+      "s2_paper_id": "64c5a81dce3f7b176c00563e6baec920ec2c4202",
+      "openalex_id": "https://openalex.org/W7250076457",
+      "abstract": "Mounting evidence demonstrates that microorganisms stably colonize tumor tissues and participate in tumor‑microenvironment crosstalk. Intratumoral microbiota exerts multifaceted effects on tumor initiation, malignant progression, metastasis and therapeutic responses via genotoxic damage, oncogenic signaling activation, metabolite production and immunomodulation. The present review systematically summarized the origins, tissue‑specific distribution and compositional characteristics of intratumoral microorganisms across major human cancer types. Furthermore, key molecular mechanisms whereby intratumoral microbes drive oncogenesis, mediate chemoradiotherapy resistance and reshape anti‑tumor immunity were illustrated. The current investigational applications of intratumoral microbial signatures in tumor diagnosis, prognosis prediction and targeted therapy, as well as major translational challenges, were also discussed. Representative detection approaches for intratumoral microbiota were also outlined, with discussion of their respective strengths and technical limitations associated with low biomass in tumor samples. Furthermore, the investigational potential of intratumoral microbial signatures for cancer diagnosis and prognostication, as well as preclinical progress of microbiota‑targeted adjuvant therapeutic strategies, were discussed. However, most current findings remain correlative; many mechanistic insights are derived from animal‑model experiments rather than direct human tissue evidence. Major challenges, including sample contamination, host‑DNA interference, batch effects and insufficient independent‑cohort validation hinder clinical translation of intratumoral‑-microbiota‑based applications. Further standardized multi‑omics studies and large‑scale prospective clinical investigations are required to advance microbiota‑oriented precision oncology. This review provides a synthesized, evidence‑based overview of intratumoral microbiome research and offers future perspectives for microbiota‑targeted cancer precision therapy.",
+      "url": "https://www.semanticscholar.org/paper/64c5a81dce3f7b176c00563e6baec920ec2c4202",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "intratumoral microbiota",
+        "malignan*",
+        "metastasis",
+        "microbe*",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "oncology",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Clinically used triazoles attenuate Aspergillus fumigatus culture filtrate-associated inflammatory signaling and aggressive phenotypes in A549 cells",
+      "authors": [
+        "Ge-Ling Teng",
+        "Meng-Qi Zhang",
+        "Liang Su",
+        "Min Zhang",
+        "Liu-Hong Zhou",
+        "Ping Du",
+        "Ya-Jun Wang",
+        "Z. Piracha",
+        "U. Saeed",
+        "Wo-Gen Li"
+      ],
+      "venue": "Archives of Microbiology",
+      "publication_date": "2026-12-07",
+      "doi": "10.1007/s00203-026-05301-x",
+      "s2_paper_id": "52388ffbffde19af22d97e0e9d800089cceff5f7",
+      "openalex_id": "https://openalex.org/W7247659013",
+      "abstract": null,
+      "url": "https://www.semanticscholar.org/paper/52388ffbffde19af22d97e0e9d800089cceff5f7",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [],
+      "has_microbe_term": false,
+      "has_cancer_term": false,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Tannin-Rich Medicinal Plants in Supportive Cancer Care: From Traditional Medicine to Evidence-Based Symptom Management.",
+      "authors": [
+        "Sherouk Hussein Sweilam",
+        "O. Elgindi",
+        "A. Noman",
+        "Muhammad Tauseef Sultan",
+        "M. Salkini",
+        "W. Osman",
+        "A. Ashour",
+        "R. Hagag"
+      ],
+      "venue": "Journal of Ethnopharmacology",
+      "publication_date": "2026-12-05",
+      "doi": "10.1016/j.jep.2026.122752",
+      "s2_paper_id": "3e82eed08871127d04966181fb4146b5a166bf3e",
+      "openalex_id": "https://openalex.org/W7244379775",
+      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE\nAdvances in cancer treatment have markedly improved patient survival; however, therapy-related adverse effects continue to compromise quality of life and may limit adherence to treatment protocols. Frequently encountered complications include oral mucositis, gastrointestinal disturbances, and radiation-induced skin injury, emphasizing the importance of safe and effective supportive interventions.\n\n\nAIM OF THE REVIEW\nThis review critically examines the available evidence regarding tannin-rich medicinal plants as complementary agents in supportive oncology.\n\n\nMATERIALS AND METHODS\nEvidence from traditional medical systems, experimental investigations, and clinical studies was integrated, with particular attention to major tannin-rich plants including Punica granatum, Terminalia chebula, Quercus species, Hamamelis virginiana, and other medicinal botanicals containing hydrolysable or condensed tannins such as punicalagin, punicalin, chebulagic acid, chebulinic acid, castalagin, vescalagin, hamamelitannin, and proanthocyanidins.\n\n\nRESULTS\nCurrent evidence indicates that tannins may mitigate treatment-associated toxicities through several complementary mechanisms, including attenuation of inflammatory responses, antioxidant and antimicrobial activities, maintenance of mucosal barrier function, and stimulation of tissue repair. These biological effects suggest potential value in reducing oral mucositis, chemotherapy- and radiotherapy-related diarrhea, and radiation dermatitis. Although topical preparations, oral rinses, and nanotechnology-assisted delivery systems have demonstrated encouraging therapeutic potential, the available literature remains largely preclinical, and well-designed clinical trials remain limited.\n\n\nCONCLUSION\nOverall, tannin-rich medicinal plants appear promising as complementary options for supportive cancer care; however, standardized formulations supported by robust multicenter clinical trials are required before their routine incorporation into clinical oncology practice.",
+      "url": "https://www.semanticscholar.org/paper/3e82eed08871127d04966181fb4146b5a166bf3e",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "oncology"
+      ],
+      "has_microbe_term": false,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Gut Klebsiella pneumoniae drives distant cancer progression via metabolic reprogramming and disruption of the gut–macrophage axis",
+      "authors": [
+        "Zi-Xuan Hu",
+        "Jian-Fang Wang",
+        "Zhan-Rui Zhang",
+        "Ying-Jie Wang",
+        "Guo-Rui He",
+        "Di-Kai Ding",
+        "Peng-Hu Gao",
+        "Xuan-Guang Li",
+        "Shi-Jie Zhang",
+        "Y. Li",
+        "Hong-Yu Liu",
+        "Jun Chen"
+      ],
+      "venue": "Gut microbes",
+      "publication_date": "2026-12-03",
+      "doi": "10.1080/19490976.2026.2769718",
+      "s2_paper_id": "d786a779f42b2ffde4d8133a5cf7dd9620ab2da3",
+      "openalex_id": "https://openalex.org/W7242404547",
+      "abstract": "ABSTRACT The impact of antibiotic-induced gut dysbiosis on distant cancer progression remains unclear. After broad-spectrum antibiotic exposure, higher fecal Klebsiella pneumoniae abundance was associated with faster subcutaneous Lewis lung carcinoma tumor growth, and prospective colonization accelerated tumor growth in mice. Metabolomic profiling revealed that prostaglandin J2 (PGJ2) showed the most pronounced difference among downstream products of arachidonic acid metabolism, while single-cell profiles suggested that expression of Hpgds, the gene encoding hematopoietic prostaglandin D synthase (HPGDS), was enriched in macrophages. In organoid-based co-cultures, Klebsiella pneumoniae exposure reduced macrophage HPGDS and PGJ2. These changes were accompanied by increased PPARγ Ser273 phosphorylation, reduced PPARγ–RXRα complex formation and nuclear localization, and faster cell-cycle progression in cancer cells. These changes ultimately drove tumor resistance to the PPARγ agonist rosiglitazone. Klebsiella pneumoniae colonization lowered tryptophan availability in vivo and in vitro, and structural modeling suggested an HPGDS binding pose for L-tryptophan. Surface plasmon resonance detected binding, and cellular assays showed increased HPGDS stability with tryptophan. Supplementation with tryptophan and imipenem restored HPGDS expression and reduced tumor burden in germ-free mice mono-colonized with Klebsiella pneumoniae. Together, these findings reveal how gut Klebsiella pneumoniae remodels the tumor microenvironment, uncover a potential mechanism of PPARγ agonist resistance, and suggest novel therapeutic strategies to counteract microbiota-driven tumor progression.",
+      "url": "https://www.semanticscholar.org/paper/d786a779f42b2ffde4d8133a5cf7dd9620ab2da3",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "carcinoma",
+        "dysbiosis",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Smart facultative anaerobic bacteria in solid cancers: from immunotherapy to clinical applications",
+      "authors": [
+        "Zhe Li",
+        "Nana Li",
+        "Jingyi Liu",
+        "Liming Wang",
+        "Yuanxin Tang"
+      ],
+      "venue": "Cell Biology and Toxicology",
+      "publication_date": "2026-12-30",
+      "doi": "10.1007/s10565-026-10370-1",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7242651419",
+      "abstract": "A wide variety of tumour-infiltrating bacteria are involved in the immune regulation process in solid tumours. Compared with anaerobic and aerobic bacteria, facultative anaerobic bacteria (FAB) have unique survival and metabolic systems. Therefore, many engineered FAB are used as a potential strategy for antitumour treatment. Although numerous studies have clarified the relationship between bacteria and tumour immunity, the relationship between engineered FAB and tumour immunity has not yet been comprehensively summarized. Clarifying the regulatory role of engineered FAB in tumour immunity is conducive to evaluate their safety and improve immunotherapy. This review aims to conduct in-depth discussions on engineered FAB and tumour immunity, clarifying the mechanisms and functions of engineered FAB.",
+      "url": "https://doi.org/10.1007/s10565-026-10370-1",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "tumour"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Intratumoral Peptostreptococcus stomatis promotes the progression of oral squamous cell carcinoma through the integrin α6/β4–ERBB2–MAPK pathway",
+      "authors": [
+        "Kuichi Chen",
+        "Jingwen Zhang",
+        "Tianjiao Wu",
+        "Yu Zhang",
+        "Zhuoyan Luo",
+        "Li Yan",
+        "Shiping Lv",
+        "Bing Yang",
+        "Fangchun Chen",
+        "Ping Ji",
+        "Yunmei Dong",
+        "Jin Xin"
+      ],
+      "venue": "mSystems",
+      "publication_date": "2026-12-22",
+      "doi": "10.1128/msystems.01136-26",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7239403677",
+      "abstract": "The intratumoral microbiome is increasingly implicated in the progression of oral squamous cell carcinoma (OSCC), yet its compositional features and functional contributions remain incompletely defined. Here, through an integrated meta-analysis of nine public 16S rRNA sequencing data sets encompassing 578 samples, we revealed a significantly dysbiotic intratumoral microbiota in OSCC, characterized by reduced α-diversity and distinct β-diversity. Machine learning confirmed the diagnostic potential of this microbial signature, achieving an average cross-validation area under the curve of 0.83. Among the tumor-enriched taxa, Peptostreptococcus stomatis was consistently identified, and its intratumoral enrichment was validated by fluorescent in situ hybridization in clinical specimens. Functionally, P. stomatis enhances OSCC cell proliferation, migration, and invasion in vitro and accelerates tumor growth in a mouse xenograft model. Mechanistically, we demonstrated that P. stomatis directly adheres to OSCC cells and activates the integrin α6/β4-ERBB2-MAPK signaling axis. Genetic ablation of Erbb2 abrogated P. stomatis-induced malignant phenotypes in vitro and tumor growth in vivo, establishing ERBB2 as an essential mediator of this oncogenic pathway. Collectively, our findings establish P. stomatis as a functionally significant driver of OSCC progression, unveiling the bacterium and its host interaction interface as promising targets for microbiome-based diagnostics and therapeutic intervention.IMPORTANCEThe role of the intratumoral microbiome in oral squamous cell carcinoma (OSCC) remains poorly defined. Through a large-scale meta-analysis of 578 samples, we reveal a consistent microbial dysbiosis in OSCC and establish Peptostreptococcus stomatis as a functionally significant driver of tumor progression. We demonstrate that P. stomatis directly activates the integrin α6/β4-ERBB2-MAPK signaling axis, and that genetic ablation of ERBB2 abrogates its oncogenic effects. These findings position P. stomatis and its host interaction interface as promising targets for microbiome-based diagnostics and therapeutic intervention in OSCC.",
+      "url": "https://doi.org/10.1128/msystems.01136-26",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacterium",
+        "carcinoma",
+        "dysbiosis",
+        "intratumoral microbiota",
+        "malignan*",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Microbiome–Drug Interactions and Personalized Pharmacotherapy: Implications for Drug Metabolism, Therapeutic Response, and Clinical Pharmacy",
+      "authors": [
+        "Theabi Yahya Oagdi",
+        "Wadha Abdullah Qaed Alotaibi",
+        "Reem obaidallah Alharbi",
+        "Tasneem Ahmad Mohammed Sabi",
+        "Soureah Abdullah Alsobai",
+        "Mousa Mohammed Abuhaselah",
+        "Abdullah Mubarak Almughyirah",
+        "Ghofran Abdulelah Abdulrahman Alshahrani",
+        "Asmahan Shoei Ahmed Thallami",
+        "Mohamed Shahathah Alanazi",
+        "Reem Abdulaziz Al-Hazzaa",
+        "Dema Wahid Hammami"
+      ],
+      "venue": "Saudi Toxicology Journal",
+      "publication_date": "2026-12-22",
+      "doi": "10.70957/1658-9823.1200",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7254209945",
+      "abstract": "The trillions of microbes in the human gut can metabolize drugs, alter their activation and toxicity, and be changed by the drugs patients take. This narrative review synthesizes literature from 2017 to 2025 on microbiome–drug interactions and personalized pharmacotherapy, with attention to drug metabolism, therapeutic response, and clinical pharmacy. It examines direct microbial transformation of drugs, the effects of non-antibiotic drugs and antibiotics on the microbiome, links between microbiome composition and response to immunotherapy and other treatments, fecal microbiota transplantation, and pharmacist roles. A flow model and a pharmacomicrobiomic workflow are proposed. Mechanistic evidence is strong for selected drugs, but clinical evidence is mostly observational, confounded, and not yet ready for routine dosing decisions. Pharmacists can support cautious, evidence-based, and equitable adoption of microbiome-informed care through medication review, stewardship, and counseling.",
+      "url": "https://doi.org/10.70957/1658-9823.1200",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "microbe*",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": false,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Sphingomonas–Host Interactions and Bioactive Products: Implications for Cancer Research",
+      "authors": [
+        "Chaoyang Yu",
+        "Yanlong Yang",
+        "Xudong Yang",
+        "Xiaobo Chen",
+        "Yunping Zhao"
+      ],
+      "venue": "Microorganisms",
+      "publication_date": "2026-12-21",
+      "doi": "10.3390/microorganisms14123018",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7253810606",
+      "abstract": "Sphingomonas is a genus of widely distributed environmental bacteria characterized by glycosphingolipids (GSLs) in the cell envelope. Research relevant to cancer includes the immune activity of GSLs from Sphingomonas and selected species formerly assigned to this genus, bioactive products isolated from culture systems, and clinical microbial associations. Certain bacterial GSLs activate natural killer T (NKT) cells through CD1d-mediated antigen presentation. Liposomal formulations containing bacterial GSLs have shown antitumor activity in mouse fibrosarcoma models. Selected culture-derived compounds have shown cytotoxic or anti-invasive activity in vitro, and glionitrin A also inhibited tumor growth in a mouse xenograft model. Observational studies have linked Sphingomonas to tumor characteristics, prognosis, and treatment response, with associations varying across cancer types and sampling contexts. This review summarizes these findings, examines the supporting mechanisms, and discusses their relevance to therapeutic development and biomarker research. Particular attention is given to differences between the effects of bacterial components, culture-derived compounds, and genus-level microbial associations. Current evidence provides leads for further investigation, but strain-specific functional characterization, contamination control, causal validation, and clinical evaluation remain essential for determining the role and application potential of Sphingomonas in cancer.",
+      "url": "https://doi.org/10.3390/microorganisms14123018",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "microbial",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "The Influence of the Microbiome and Tumour Microenvironment on Pancreatic Ductal Adenocarcinoma Outcomes",
+      "authors": [
+        "Nabeel Hussain Merali"
+      ],
+      "venue": "University of Surrey Open Research repository",
+      "publication_date": "2026-12-18",
+      "doi": "10.15126/thesis.902384",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7252917918",
+      "abstract": "Background Pancreatic cancer, predominantly pancreatic ductal adenocarcinoma (PDAC), has a poor prognosis, despite advances in both medical and surgical therapies. The disease is often diagnosed at an advanced stage with a lack of effective early detection strategies. There is a small subset of PDAC patients who remain disease-free several years post-resection, and the study of these patients may reveal crucial factors that determine survival, and novel therapeutic opportunities to improve life expectancy. Emerging evidence suggests that both tumour-associated microbiota and immune spatial organisation may play critical roles in shaping tumour behaviour and response to therapy. However, the relationship between the biliary microbiome, the intratumoural microbiome, and the immune architecture of PDAC remains poorly understood. This thesis aimed to characterise the microbial and immune ecosystems of PDAC by integrating microbiome profiling of bile and tumour tissue with spatial analysis of tertiary lymphoid structures (TLSs) within the tumour microenvironment. Methods Three complementary experimental studies were performed. First, prospective bile samples from patients presenting with obstructive jaundice were analysed using 16S rRNA sequencing to determine whether bile microbial signatures could distinguish PDAC from benign pancreaticobiliary disease. Second, matched intraoperative bile, tumour, and adjacent normal pancreatic tissue were analysed using full-length nanopore 16S rRNA sequencing to investigate whether bile microbiota reflects the intratumoural microbiome and correlates with clinical outcomes. Third, the spatial immune architecture of PDAC was investigated using multiplex immunohistochemistry and NanoString PanCancer IO360 transcriptomic profiling to characterise tertiary lymphoid structures in tumours from long-term and short-term survivors. Results Microbiome profiling revealed that bile harbours a diverse microbial community that differs significantly between PDAC and benign pancreaticobiliary disease. Distinct microbial signatures were identified, including enrichment of Streptococcus in PDAC bile samples, while other genera including Escherichia were significantly reduced. These findings demonstrate that the biliary microbiome contains disease-specific microbial patterns associated with malignant pathology. Analysis of matched intraoperative samples demonstrated substantial overlap between bile and tumour microbial communities, with approximately 71% of tumour-associated genera shared with bile. A microbial signature comprising Streptococcus, Klebsiella, Enterobacter, and Veillonella accurately distinguished PDAC from benign disease and other pancreaticobiliary malignancies, with strong predictive performance in both tumour tissue and bile samples. Importantly, microbial abundance correlated with overall survival, disease-free survival, and postoperative complications, highlighting the clinical relevance of microbiome profiling in PDAC. Spatial analysis of the tumour immune microenvironment revealed that long-term survival is associated with organised, spatially integrated TLSs exhibiting coordinated B and T cell zoning, whereas short-term survival is characterised by disorganised, Treg-enriched, and spatially isolated TLSs, despite similar immune cell abundance. Conclusion This thesis provides an integrated analysis of the microbial and immune landscapes of pancreatic cancer, demonstrating that the bile microbiome reflects the intratumoural microbiome and may serve as a minimally invasive biomarker for disease detection and prognostication. Furthermore, spatial organisation of TLSs emerges as a key determinant of immune competence and long-term survival in PDAC. Together, these findings provide a foundation for future strategies that combine microbiome-based diagnostics with spatially informed immunotherapy.",
+      "url": "https://doi.org/10.15126/thesis.902384",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "malignan*",
+        "microbial",
+        "microbiome",
+        "microbiota",
+        "tumour"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Guaraná (Paullinia cupana) in Oncology: Preclinical Anticancer Evidence and Potential Applications in Cancer Supportive Care",
+      "authors": [
+        "Betsy Barrueta Alvarez",
+        "Sabyasachi Banerjee",
+        "Masaru Tanaka",
+        "Kátia Portero Sloan",
+        "Lance Alan Sloan",
+        "Milton Nascimento Da Silva",
+        "Sandra Maria Barbalho",
+        "Émerson Silva Lima",
+        "Tania Pithon-Curi",
+        "Rui Curi",
+        "Anupam Bishayee"
+      ],
+      "venue": "Nutrients",
+      "publication_date": "2026-12-18",
+      "doi": "10.3390/nu18244271",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7252925559",
+      "abstract": "Guaraná (Paullinia cupana) is a medicinal plant native to the Amazon. The caffeine content in this plant provides various stimulant effects to the body. Recently, there has been growing interest in the role of guaraná in cancer due to the presence of several compounds within the plant that may influence various biological processes related to cancer. The purpose of this paper is to review the phytochemistry, molecular mechanisms, anticancer effects, bioavailability, pharmacokinetics, and safety of guaraná. Primary studies were identified using PubMed, Scopus, and ScienceDirect databases without publication year restrictions and were evaluated based on the different topics discussed in this review. Preclinical studies have reported antioxidant, anti-inflammatory, antiproliferative, and proapoptotic effects, as well as changes in the antiproliferative effects of certain chemotherapeutic agents when combined with guaraná. However, the reported anticancer effects have not been consistent across all experimental models, and their clinical relevance remains uncertain. Clinical studies involving patients with cancer have mainly focused on the use of guaraná to alleviate treatment-related fatigue and cancer-related anorexia, rather than evaluating its direct anticancer efficacy. Although some studies have reported beneficial outcomes, the findings remain inconsistent and are limited by small sample sizes and methodological differences. Guaraná was generally well tolerated at the doses and durations evaluated in some studies; however, long-term safety data, particularly in patients with cancer, remain limited. Information regarding the pharmacokinetics of guaraná phytochemicals is also limited, and differences in guaraná preparations make comparisons between studies difficult. Overall, the available evidence suggests that guaraná warrants further investigation as a source of bioactive compounds, but its effectiveness in cancer prevention, treatment, or supportive care has not been established. Additional mechanistic, pharmacokinetic, and well-designed clinical studies are needed to clarify its role in oncology and to determine its clinical relevance.",
+      "url": "https://doi.org/10.3390/nu18244271",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "oncology"
+      ],
+      "has_microbe_term": false,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
+      "authors": [
+        "Yi-Ping Xin",
+        "Wen-Lu Zong",
+        "Yu-Ning Chu",
+        "Xiao-Ya Yin",
+        "Xiao-Yu Li"
+      ],
+      "venue": "BMC Microbiology",
+      "publication_date": "2026-12-16",
+      "doi": "10.21203/rs.3.rs-10241818/v1",
+      "s2_paper_id": "f3b7598245271749dc11f60581b6f1c04f880362",
+      "openalex_id": null,
+      "abstract": "Abstract",
+      "url": "https://www.semanticscholar.org/paper/f3b7598245271749dc11f60581b6f1c04f880362",
+      "sources": [
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
+      "authors": [
+        "Yiping Xin",
+        "Wenlu Zong",
+        "Yuning Chu",
+        "Xiaoyan Yin",
+        "Xiaoyu Li"
+      ],
+      "venue": "BMC Microbiology",
+      "publication_date": "2026-12-16",
+      "doi": "10.1186/s12866-026-06034-z",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7171531756",
+      "abstract": "Gastric cancer (GC) remains a major cause of cancer-related morbidity and mortality worldwide. Although accumulating evidence links oral microbiota alterations to GC, differences in oral microbial profiles across clinical groups representing the spectrum of gastric carcinogenesis and their diagnostic potential remain incompletely characterized. This study aimed to characterize differences in the oral microbiota and evaluate their potential for non-invasive discrimination. We prospectively enrolled 129 participants, including individuals with chronic non-atrophic gastritis (nor-cancer controls, NC), precancerous lesions of gastric cancer (PLGC), early gastric cancer (EGC), and advanced gastric cancer (AGC), confirmed by endoscopy and histopathology. Saliva samples underwent 16 S rRNA gene sequencing to characterize microbial community composition, diversity, and correlation patterns. LEfSe and PICRUSt2 were used to identify differential taxa and infer predicted functional profiles, respectively. Group-specific classification models were developed separately for PLGC, EGC, and AGC versus NC using LASSO-penalized logistic regression within a nested cross-validation framework comprising outer leave-one-out cross-validation and inner 10-fold cross-validation. Model performance was evaluated using out-of-fold predictions, including ROC-AUC, Brier scores, calibration metrics, and decision curve analysis. Bacteroidota , Firmicutes , Proteobacteria , and Fusobacteriota predominated across all groups, while differences in microbial community composition and group-associated taxonomic signatures were observed among the groups. The relative abundance of Streptococcus was highest in the AGC group, whereas other group-associated microbial features were identified in PLGC and EGC. The nested cross-validated models demonstrated varying stage-specific discriminatory performance, with AUCs of 0.846 (95% CI: 0.743–0.950) for PLGC, 0.745 (95% CI: 0.628–0.861) for EGC, and 0.760 (95% CI: 0.634–0.885) for AGC. Calibration characteristics varied across models, and decision curve analysis indicated potential net benefit across certain ranges of threshold probabilities. Differences in oral microbial community composition and inferred functional profiles were observed among groups representing different stages of gastric carcinogenesis. Saliva-based microbiome models demonstrated varying discriminatory performance in internal validation, suggesting that oral microbial features warrant further investigation as potential non-invasive adjunctive biomarkers. Larger, independent, multi-center cohorts are needed to validate the diagnostic performance and generalizability of these microbial signatures. Clinical trial number: not applicable.",
+      "url": "https://doi.org/10.1186/s12866-026-06034-z",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "carcinogenesis",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Primary gastrointestinal lymphoma: epidemiology, types, pathogenicity, clinical features, diagnosis and management",
+      "authors": [
+        "Takuya Watanabe"
+      ],
+      "venue": "Signal Transduction and Targeted Therapy",
+      "publication_date": "2026-12-16",
+      "doi": "10.1038/s41392-026-03123-3",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7252479298",
+      "abstract": "Primary gastrointestinal lymphoma encompasses a heterogeneous group of lymphoid malignancies arising within the unique immune environment of the digestive tract. Clinical presentation, anatomical distribution and biological behaviour vary substantially according to histological subtype, cell of origin and molecular characteristics. Mucosa-associated lymphoid tissue lymphoma and diffuse large B-cell lymphoma predominate, while follicular lymphoma, mantle cell lymphoma and intestinal T-cell lymphomas further contribute to disease complexity. Recent advances have highlighted multiple mechanisms underlying gastrointestinal lymphomagenesis, including chronic antigenic stimulation, aberrant B-cell receptor, NF-κB, PI3K-AKT-mTOR and JAK-STAT signalling, epigenetic dysregulation, tumour-microenvironment interactions and the intestinal microbiome. Clinically, these lymphomas range from localised indolent lesions to aggressive disseminated disease, requiring integration of endoscopic findings, histopathology, molecular pathology and clinical staging for accurate diagnosis and risk stratification. In this Review, we summarise current knowledge of the epidemiology, classification, pathogenesis, clinical features, diagnosis and management of primary gastrointestinal lymphoma, with particular emphasis on biological similarities and differences among histological subtypes. Current evidence suggests that several biological mechanisms are shared across distinct entities, although their relative contributions differ substantially. We therefore present a hypothesis-generating conceptual framework exploring how differing contributions of antigen dependence, tumour-microenvironment interaction and intrinsic oncogenic activity may help explain clinicopathological diversity. This framework is speculative and requires validation through molecular, spatial and longitudinal studies before broader biological implications can be established.",
+      "url": "https://doi.org/10.1038/s41392-026-03123-3",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "lymphoma",
+        "malignan*",
+        "microbiome",
+        "tumour"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Ecological inference from fungal microbiome data with q2-fungal-traits",
+      "authors": [
+        "Anton Lavrinienko",
+        "Vinzent Risch",
+        "Chumei Tang",
+        "A Meyer",
+        "Lena Flörl",
+        "Nicholas A. Bokulich"
+      ],
+      "venue": "ISME Communications",
+      "publication_date": "2026-12-16",
+      "doi": "10.1093/ismeco/ycag375",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7165196122",
+      "abstract": "Fungi are key members of microbial communities, yet microbiome surveys often lack trait-based information required for ecologically meaningful interpretation of mycobiome data. To demonstrate the value of fungal trait-based phenotyping in microbiome research, we re-analyzed N=3,221 samples across four case studies spanning human, agricultural, and environmental systems. In human cancer and vineyard datasets, trait-based analysis detected fungi producing macroscopic fruiting bodies, likely introduced via airborne spore dispersal, indicating widespread contributions of transient fungi that can confound interpretation of sequencing data from tumor biopsies and grape berries. In sourdough fermentations, filamentous fungi were highly abundant alongside traditionally recognized yeast and occupied distinct ecological niches. In forest soils, increasing habitat disturbance was associated with increased prevalence and abundance of plant pathogens, and a marked decline in ectomycorrhizal and lichenized fungi. These changes were accompanied by a shift toward large-spored taxa in urban soils, consistent with enhanced stress tolerance. To facilitate broader adoption of fungal phenotyping in microbiome studies, we introduce q2-fungal-traits, a QIIME2 plugin for automated integration of fungal taxonomy derived from marker-gene or shotgun metagenome sequencing surveys with ecological and functional trait data. The plugin assigns lifestyle-related traits and spore size estimates through hierarchical taxonomic matching and integrates directly into standard microbiome workflows. Our case studies demonstrate that integrating trait-based ecology with mycobiota datasets can generate novel findings and testable hypotheses, enabling inference of the functional (ir)relevance of community constituents. Our work contributes to bridging the gap between descriptive community profiling and functional ecology in microbiome research.",
+      "url": "https://doi.org/10.1093/ismeco/ycag375",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S2"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "fungal",
+        "fungi",
+        "microbial",
+        "microbiome",
+        "mycobiome",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "A Multigenus Intratumoral Microbiota Pattern Associated With Gleason‐Defined Aggressiveness in Prostate Adenocarcinoma",
+      "authors": [
+        "Langxi Zhou",
+        "Yi Zhang"
+      ],
+      "venue": "Cancer Reports",
+      "publication_date": "2026-12-09",
+      "doi": "10.1002/cnr2.70788",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250210334",
+      "abstract": "BACKGROUND: Prostate adenocarcinoma (PRAD) is clinically heterogeneous, and the Gleason score remains central to identifying aggressive disease. Tumor-associated microbiota have been detected in multiple tumor types, but microbiota patterns associated with aggressive PRAD remain incompletely characterized. AIMS: To determine whether a genus-level tumor-associated microbiota pattern derived from the Bacteria in Cancer resource and The Cancer Genome Atlas PRAD cohort is associated with Gleason-defined aggressive disease (Gleason score ≥ 8), and to characterize its associated host transcriptomic and immune-context features. METHODS AND RESULTS: Clinical and transcriptomic data from The Cancer Genome Atlas PRAD cohort were integrated with genus-level bacterial abundances from the Bacteria in Cancer resource. Aggressive disease was defined as Gleason score ≥ 8. After matching and filtering, 494 tumors were analyzed. Univariable screening followed by least absolute shrinkage and selection operator (LASSO) logistic regression was used to construct a 27-genus microbiota score. Robustness was evaluated using repeated nested cross-validation, alternative lambda selection, feature-stability assessment, exclusion of three environmentally associated genera, prevalence-based filtering, International Society of Urological Pathology (ISUP) Grade Group sensitivity analyses, and clinicopathologic incremental-value analyses. The cohort included 203 high-grade and 291 low-/intermediate-grade tumors. High-grade disease occurred in 62.8% of high-score versus 19.4% of low-score tumors (odds ratio 6.99, 95% confidence interval 4.65-10.50; p < 0.001), and the continuous score remained associated after adjustment for age and pathologic nodal status (adjusted odds ratio 3.96, 95% confidence interval 2.88-5.45; p < 0.001). Apparent area under the receiver operating characteristic curve (AUC) was 0.807, whereas repeated nested cross-validation showed modest discrimination (mean AUC 0.632 for lambda.min and 0.640 for lambda.1se). Held-out microbial predictions were associated with increasing ISUP Grade Group and modestly distinguished Gleason 3 + 4 from 4 + 3 disease. High- and low-score tumors also differed across hormone-response, inflammatory, oxidative-phosphorylation, DNA-repair, and E2F-target transcriptomic gene sets. The univariable association with biochemical recurrence was substantially attenuated after adjustment for ISUP Grade Group and pathologic stage, and immune-cell gene-set analyses remained exploratory. CONCLUSION: A multigenus tumor-associated microbiota pattern was associated with Gleason-defined aggressive PRAD and distinct host transcriptomic features, but internally validated discrimination was modest, and the recurrence association was not independent of established clinicopathologic factors. These findings provide a hypothesis-generating biological perspective on aggressive PRAD rather than a validated clinical prediction or prognostic tool. Independent technical, biological, and external cohort validation is required before clinical application.",
+      "url": "https://doi.org/10.1002/cnr2.70788",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "intratumoral microbiota",
+        "microbial",
+        "microbiota",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Microbial Vesicle‐Gated Mitochondrial Signaling as an Interorgan Communication Layer in Health and Disease",
+      "authors": [
+        "Muhammad Saeed Akhtar",
+        "Wajid Zaman"
+      ],
+      "venue": "Comprehensive physiology",
+      "publication_date": "2026-12-09",
+      "doi": "10.1002/cph4.70328",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250231480",
+      "abstract": "The human microbiome influences host physiology through diffusible metabolites, immune education, neural reflexes, and barrier‐dependent translocation of microbial structures. An emerging, incompletely integrated mechanism is the release of bacterial and microbiota‐derived extracellular vesicles that package proteins, lipids, glycans, nucleic acids, peptidoglycan, lipopolysaccharide, and metabolites into nanoscale carriers. This review evaluates a proposed framework in which microbial vesicles may link local mucosal ecology with host mitochondrial physiology. Experimental studies support transfer of microbial biomolecules by vesicles, commensal vesicle‐mediated immune modulation, and mitochondrial dysfunction after exposure to selected Gram‐negative bacterial vesicles. By contrast, direct cargo targeting of mitochondria and causal vesicle‐mediated mitochondrial signaling across distant organs remain incompletely demonstrated. We examine how vesicle‐associated cargo may influence respiration, mitophagy, mitochondrial DNA release, inflammasome activation, ferroptosis sensitivity, and redox tone, while distinguishing direct experimental effects from inflammatory or metabolite‐mediated changes. The direction and magnitude of these responses may depend on vesicle source, cargo, exposure concentration, epithelial barrier status, and recipient‐cell metabolic state. We synthesize evidence from microbiome physiology, extracellular vesicle biology, mitochondrial immunometabolism, and gut‐organ axis studies to identify testable criteria for causal work. This framework provides a focused basis for testing whether microbial vesicles contribute to mitochondrial quality control across organs.",
+      "url": "https://doi.org/10.1002/cph4.70328",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": false,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Shotgun Metagenomic Profiling Reveals Multi-Kingdom Gut Microbiome and Functional Alterations Following DVC Therapy in Advanced Colorectal Cancer",
+      "authors": [
+        "Nurislam Mukhanbetzhanov",
+        "Artur Kovenskiy",
+        "Alibek Kossumov",
+        "Zharkyn Jarmukhanov",
+        "Dinara A. Begimbetova",
+        "Farkhad Olzhayev",
+        "Bakytgul Yermekbayeva",
+        "Alexander Gulyayev",
+        "Samat Kozhakhmetov",
+        "Almagul R. Kushugulova"
+      ],
+      "venue": "Cancers",
+      "publication_date": "2026-12-09",
+      "doi": "10.3390/cancers18243961",
+      "s2_paper_id": null,
+      "openalex_id": "https://openalex.org/W7250265349",
+      "abstract": "Background: Colorectal cancer (CRC) is associated with alterations in the gut microbiome that may influence tumor biology and therapeutic responses. However, the effects of D-VC, a combination of arsenic trioxide and D-isoascorbic acid, on the gut microbiome of patients with advanced CRC remain poorly understood. This study investigated longitudinal taxonomic and functional changes in the gut microbiome of patients with advanced or metastatic CRC before and after D-VC therapy using a multi-kingdom shotgun metagenomic approach. Methods: Stool samples were collected from 17 patients with advanced or metastatic CRC at baseline (ONC) and after a 14-day D-VC treatment course (ONC + DVC), together with samples from 13 healthy controls (HC). In total, 42 stool samples were analyzed, including 12 matched pre- and post-treatment pairs. Shotgun metagenomic sequencing was used to characterize bacterial, viral, and fungal communities, while microbial metabolic pathways were functionally profiled using HUMAnN. Longitudinal taxonomic changes, effect sizes, metabolic pathway associations, and relationships between microbial features and clinical characteristics were evaluated. Results: Advanced CRC was characterized by distinct multi-kingdom microbial signatures compared with healthy controls. Following D-VC therapy, selective bacterial changes were observed, including decreased relative abundance of Thermodesulfobacteriota, Alphaproteobacteria, Desulfovibrionia, Desulfovibrionales, and Hyphomicrobiales, whereas no significant genus- or species-level bacterial changes were detected. Functional profiling indicated alterations in pathways related to membrane phospholipid synthesis, amino acid metabolism, isoprenoid biosynthesis, and vitamin B6 production. Viral profiling revealed pronounced disease-associated differences, with Autographivirales, Autotranscriptaviridae, and Kayfunavirus showing strong enrichment in CRC patients. In contrast, fungal alterations were comparatively modest. Several microbial taxa and functional pathways were also associated with clinical characteristics, including tumor status and disease stage. Conclusions: Advanced CRC is associated with distinct bacterial, viral, fungal, and functional gut microbiome signatures. Short-term D-VC therapy was accompanied by selective taxonomic and metabolic alterations rather than broad microbiome restructuring. These findings highlight the potential importance of integrated multi-kingdom and functional microbiome profiling for understanding microbiome dynamics during CRC treatment.",
+      "url": "https://doi.org/10.3390/cancers18243961",
+      "sources": [
+        "openalex"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "bacteria*",
+        "cancer",
+        "fungal",
+        "microbial",
+        "microbiome",
+        "tumor"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "first_seen_week": "2026-W53"
+    }
+  ]
+}
