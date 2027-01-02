@@ -1,0 +1,52 @@
+name: lens2-weekly-papers
+
+on:
+  schedule:
+    # 매주 월요일 05:00 시드니 여름시간(AEDT) = 일요일 18:00 UTC (겨울시간 AEST에는 04:00)
+    - cron: "0 18 * * 0"
+  workflow_dispatch:
+  # 시험용: 작업 브랜치에서 수집 스크립트·설정·워크플로가 바뀌면 한 번 실행
+  push:
+    branches:
+      - "claude/**"
+    paths:
+      - ".github/workflows/lens2-weekly.yml"
+      - "scripts/collect_lens2.py"
+      - "config/lens2.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lens2-weekly-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect lens 2 papers
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/collect_lens2.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add data/ config/lens2.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "lens2: weekly paper list $(TZ=Australia/Sydney date +%G-W%V)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

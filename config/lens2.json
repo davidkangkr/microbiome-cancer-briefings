@@ -1,0 +1,456 @@
+{
+  "lens": "lens2",
+  "name": "장내·종양 미생물과 암 (microbiome and cancer)",
+  "window_days": 30,
+  "max_per_week": 50,
+  "backlog_max_weeks": 8,
+  "backlog_max_size": 200,
+  "routes": {
+    "seed_citations": true,
+    "keyword_search": false
+  },
+  "microbe_terms": [
+    "microbiome",
+    "microbiota",
+    "microbial",
+    "microbe*",
+    "mycobiome",
+    "bacteria*",
+    "bacterium",
+    "fungi",
+    "fungal",
+    "fungus",
+    "virome",
+    "probiotic*",
+    "dysbiosis",
+    "intratumoral bacteria",
+    "intratumoral microbiota"
+  ],
+  "cancer_terms": [
+    "cancer",
+    "tumor",
+    "tumour",
+    "neoplasm",
+    "carcinoma",
+    "metastasis",
+    "oncology",
+    "malignan*",
+    "carcinogenesis",
+    "leukemia",
+    "lymphoma",
+    "sarcoma",
+    "melanoma",
+    "glioma"
+  ],
+  "drug_list_source": "20261128-anticancer_repurposed_drugs_and_supplements.md Part 1 (57 drugs); DCA abbreviation left out because deoxycholic acid is also written DCA",
+  "drugs": [
+    {
+      "drug": "Fenbendazole",
+      "terms": [
+        "fenbendazole"
+      ]
+    },
+    {
+      "drug": "Mebendazole",
+      "terms": [
+        "mebendazole"
+      ]
+    },
+    {
+      "drug": "Albendazole",
+      "terms": [
+        "albendazole"
+      ]
+    },
+    {
+      "drug": "Ivermectin",
+      "terms": [
+        "ivermectin"
+      ]
+    },
+    {
+      "drug": "Niclosamide",
+      "terms": [
+        "niclosamide"
+      ]
+    },
+    {
+      "drug": "Pyrvinium",
+      "terms": [
+        "pyrvinium"
+      ]
+    },
+    {
+      "drug": "Levamisole",
+      "terms": [
+        "levamisole"
+      ]
+    },
+    {
+      "drug": "Chloroquine",
+      "terms": [
+        "chloroquine"
+      ]
+    },
+    {
+      "drug": "Artesunate",
+      "terms": [
+        "artesunate"
+      ]
+    },
+    {
+      "drug": "Artemisinin",
+      "terms": [
+        "artemisinin"
+      ]
+    },
+    {
+      "drug": "Metformin",
+      "terms": [
+        "metformin"
+      ]
+    },
+    {
+      "drug": "Sitagliptin",
+      "terms": [
+        "sitagliptin",
+        "januvia"
+      ]
+    },
+    {
+      "drug": "Simvastatin",
+      "terms": [
+        "simvastatin"
+      ]
+    },
+    {
+      "drug": "Atorvastatin",
+      "terms": [
+        "atorvastatin"
+      ]
+    },
+    {
+      "drug": "Lovastatin",
+      "terms": [
+        "lovastatin"
+      ]
+    },
+    {
+      "drug": "Fluvastatin",
+      "terms": [
+        "fluvastatin"
+      ]
+    },
+    {
+      "drug": "Mevastatin",
+      "terms": [
+        "mevastatin"
+      ]
+    },
+    {
+      "drug": "Pravastatin",
+      "terms": [
+        "pravastatin"
+      ]
+    },
+    {
+      "drug": "Itraconazole",
+      "terms": [
+        "itraconazole"
+      ]
+    },
+    {
+      "drug": "Doxycycline",
+      "terms": [
+        "doxycycline"
+      ]
+    },
+    {
+      "drug": "Azithromycin",
+      "terms": [
+        "azithromycin"
+      ]
+    },
+    {
+      "drug": "Clarithromycin",
+      "terms": [
+        "clarithromycin"
+      ]
+    },
+    {
+      "drug": "Salinomycin",
+      "terms": [
+        "salinomycin"
+      ]
+    },
+    {
+      "drug": "Celecoxib",
+      "terms": [
+        "celecoxib",
+        "celebrex"
+      ]
+    },
+    {
+      "drug": "Diclofenac",
+      "terms": [
+        "diclofenac"
+      ]
+    },
+    {
+      "drug": "Aspirin",
+      "terms": [
+        "aspirin",
+        "acetylsalicylic acid"
+      ]
+    },
+    {
+      "drug": "Ketorolac",
+      "terms": [
+        "ketorolac"
+      ]
+    },
+    {
+      "drug": "Propranolol",
+      "terms": [
+        "propranolol",
+        "inderal"
+      ]
+    },
+    {
+      "drug": "Syrosingopine",
+      "terms": [
+        "syrosingopine"
+      ]
+    },
+    {
+      "drug": "Digoxin",
+      "terms": [
+        "digoxin"
+      ]
+    },
+    {
+      "drug": "Dipyridamole",
+      "terms": [
+        "dipyridamole"
+      ]
+    },
+    {
+      "drug": "Pentoxifylline",
+      "terms": [
+        "pentoxifylline"
+      ]
+    },
+    {
+      "drug": "Amiloride",
+      "terms": [
+        "amiloride"
+      ]
+    },
+    {
+      "drug": "Acetazolamide",
+      "terms": [
+        "acetazolamide"
+      ]
+    },
+    {
+      "drug": "Sildenafil",
+      "terms": [
+        "sildenafil",
+        "viagra"
+      ]
+    },
+    {
+      "drug": "Tadalafil",
+      "terms": [
+        "tadalafil",
+        "cialis"
+      ]
+    },
+    {
+      "drug": "Vardenafil",
+      "terms": [
+        "vardenafil"
+      ]
+    },
+    {
+      "drug": "Cimetidine",
+      "terms": [
+        "cimetidine"
+      ]
+    },
+    {
+      "drug": "Omeprazole",
+      "terms": [
+        "omeprazole"
+      ]
+    },
+    {
+      "drug": "Disulfiram",
+      "terms": [
+        "disulfiram"
+      ]
+    },
+    {
+      "drug": "Valproic acid",
+      "terms": [
+        "valproic acid",
+        "valproate"
+      ]
+    },
+    {
+      "drug": "Lithium carbonate",
+      "terms": [
+        "lithium carbonate",
+        "lithium"
+      ]
+    },
+    {
+      "drug": "Low-dose Naltrexone",
+      "terms": [
+        "low-dose naltrexone",
+        "low dose naltrexone",
+        "naltrexone",
+        "LDN"
+      ]
+    },
+    {
+      "drug": "Mepazine",
+      "terms": [
+        "mepazine"
+      ]
+    },
+    {
+      "drug": "Biperiden",
+      "terms": [
+        "biperiden"
+      ]
+    },
+    {
+      "drug": "Rapamycin",
+      "terms": [
+        "rapamycin",
+        "sirolimus"
+      ]
+    },
+    {
+      "drug": "Thalidomide",
+      "terms": [
+        "thalidomide"
+      ]
+    },
+    {
+      "drug": "Auranofin",
+      "terms": [
+        "auranofin"
+      ]
+    },
+    {
+      "drug": "Zoledronic acid",
+      "terms": [
+        "zoledronic acid",
+        "zoledronate"
+      ]
+    },
+    {
+      "drug": "Mifepristone",
+      "terms": [
+        "mifepristone",
+        "RU-486"
+      ]
+    },
+    {
+      "drug": "Thymosin alpha-1",
+      "terms": [
+        "thymosin alpha-1",
+        "thymosin alpha 1",
+        "thymosin α1",
+        "thymalfasin"
+      ]
+    },
+    {
+      "drug": "Dichloroacetate",
+      "terms": [
+        "dichloroacetate"
+      ]
+    },
+    {
+      "drug": "Sodium phenylbutyrate",
+      "terms": [
+        "sodium phenylbutyrate",
+        "phenylbutyrate"
+      ]
+    },
+    {
+      "drug": "Ammonium tetrathiomolybdate",
+      "terms": [
+        "tetrathiomolybdate"
+      ]
+    },
+    {
+      "drug": "Benzethonium chloride",
+      "terms": [
+        "benzethonium"
+      ]
+    },
+    {
+      "drug": "2-Deoxy-D-glucose",
+      "terms": [
+        "2-deoxy-d-glucose",
+        "2-deoxyglucose",
+        "2-DG"
+      ]
+    },
+    {
+      "drug": "3-Bromopyruvate",
+      "terms": [
+        "3-bromopyruvate",
+        "3-BP",
+        "3BP"
+      ]
+    }
+  ],
+  "seeds": [
+    {
+      "label": "S1",
+      "title": "The microbiome and human cancer",
+      "doi": "10.1126/science.abc4552",
+      "year": 2021,
+      "first_author": "Sepich-Poore"
+    },
+    {
+      "label": "S2",
+      "title": "Pan-cancer analyses reveal cancer-type-specific fungal ecologies and bacteriome interactions",
+      "doi": "10.1016/j.cell.2022.09.005",
+      "year": 2022,
+      "first_author": "Narunsky-Haziza"
+    },
+    {
+      "label": "S3",
+      "title": "The fungal mycobiome: a new hallmark of cancer revealed by pan-cancer analyses",
+      "doi": "10.1038/s41392-023-01334-6",
+      "year": 2023,
+      "first_author": "Zong"
+    },
+    {
+      "label": "S4",
+      "title": "Fungi in cancer",
+      "doi": "10.1038/s41568-024-00665-y",
+      "year": 2024,
+      "first_author": "Galloway-Peña"
+    },
+    {
+      "label": "S5",
+      "title": "The hidden mycobiome: emerging role in anticancer immunotherapy",
+      "doi": "10.1080/21501203.2026.2640728",
+      "year": 2026,
+      "first_author": "Peng"
+    },
+    {
+      "label": "S6",
+      "title": "The impact of tumor and gut microbiotas on cancer therapy: Beneficial or detrimental?",
+      "doi": "10.1016/j.lfs.2019.116680",
+      "year": 2019,
+      "first_author": "Hekmatshoar"
+    }
+  ]
+}
