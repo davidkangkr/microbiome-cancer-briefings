@@ -2,7 +2,7 @@
   "lens": "lens2",
   "lens_name": "장내·종양 미생물과 암 (microbiome and cancer)",
   "week": "2026-W53",
-  "generated_at": "2027-01-02T23:29:16+11:00",
+  "generated_at": "2027-01-02T23:38:37+11:00",
   "window": {
     "from": "2026-12-03",
     "to": "2027-01-02"
@@ -119,17 +119,65 @@
     "overlap_by_doi": 15,
     "overlap_by_title_no_doi": 0,
     "merged_unique": 29,
+    "title_dedupe_merged": [
+      {
+        "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
+        "kept_doi": "10.1186/s12866-026-06034-z",
+        "merged_dois": [
+          "10.21203/rs.3.rs-10241818/v1"
+        ]
+      }
+    ],
     "seed_rule_removed_link": {},
     "dropped_by_seed_rule": 0,
     "already_seen": 0,
     "excluded": 0,
-    "new_candidates": 29,
-    "kept": 29,
+    "require_cancer_and_microbe_terms": true,
+    "dropped_by_topic_filter": 5,
+    "dropped_by_topic_filter_list": [
+      {
+        "title": "Tannin-Rich Medicinal Plants in Supportive Cancer Care: From Traditional Medicine to Evidence-Based Symptom Management.",
+        "doi": "10.1016/j.jep.2026.122752",
+        "has_cancer_term": true,
+        "has_microbe_term": false,
+        "has_abstract": true
+      },
+      {
+        "title": "Clinically used triazoles attenuate Aspergillus fumigatus culture filtrate-associated inflammatory signaling and aggressive phenotypes in A549 cells",
+        "doi": "10.1007/s00203-026-05301-x",
+        "has_cancer_term": false,
+        "has_microbe_term": false,
+        "has_abstract": false
+      },
+      {
+        "title": "Microbial Vesicle‐Gated Mitochondrial Signaling as an Interorgan Communication Layer in Health and Disease",
+        "doi": "10.1002/cph4.70328",
+        "has_cancer_term": false,
+        "has_microbe_term": true,
+        "has_abstract": true
+      },
+      {
+        "title": "Guaraná (Paullinia cupana) in Oncology: Preclinical Anticancer Evidence and Potential Applications in Cancer Supportive Care",
+        "doi": "10.3390/nu18244271",
+        "has_cancer_term": true,
+        "has_microbe_term": false,
+        "has_abstract": true
+      },
+      {
+        "title": "Microbiome–Drug Interactions and Personalized Pharmacotherapy: Implications for Drug Metabolism, Therapeutic Response, and Clinical Pharmacy",
+        "doi": "10.70957/1658-9823.1200",
+        "has_cancer_term": false,
+        "has_microbe_term": true,
+        "has_abstract": true
+      }
+    ],
+    "new_candidates": 23,
+    "kept": 23,
     "carried_to_backlog": 0,
     "not_carried": 0,
     "kept_drug_match": 0,
-    "kept_no_cancer_term": 3,
-    "kept_no_microbe_term": 3
+    "kept_no_cancer_term": 0,
+    "kept_no_microbe_term": 0
   },
   "attribution": "Data from Semantic Scholar (https://www.semanticscholar.org) and OpenAlex (https://openalex.org).",
   "papers": [
@@ -165,6 +213,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -212,6 +261,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -251,6 +301,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -289,6 +340,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -329,6 +381,47 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
+      "first_seen_week": "2026-W53"
+    },
+    {
+      "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
+      "authors": [
+        "Yiping Xin",
+        "Wenlu Zong",
+        "Yuning Chu",
+        "Xiaoyan Yin",
+        "Xiaoyu Li"
+      ],
+      "venue": "BMC Microbiology",
+      "publication_date": "2026-12-16",
+      "doi": "10.1186/s12866-026-06034-z",
+      "s2_paper_id": "f3b7598245271749dc11f60581b6f1c04f880362",
+      "openalex_id": "https://openalex.org/W7171531756",
+      "abstract": "Gastric cancer (GC) remains a major cause of cancer-related morbidity and mortality worldwide. Although accumulating evidence links oral microbiota alterations to GC, differences in oral microbial profiles across clinical groups representing the spectrum of gastric carcinogenesis and their diagnostic potential remain incompletely characterized. This study aimed to characterize differences in the oral microbiota and evaluate their potential for non-invasive discrimination. We prospectively enrolled 129 participants, including individuals with chronic non-atrophic gastritis (nor-cancer controls, NC), precancerous lesions of gastric cancer (PLGC), early gastric cancer (EGC), and advanced gastric cancer (AGC), confirmed by endoscopy and histopathology. Saliva samples underwent 16 S rRNA gene sequencing to characterize microbial community composition, diversity, and correlation patterns. LEfSe and PICRUSt2 were used to identify differential taxa and infer predicted functional profiles, respectively. Group-specific classification models were developed separately for PLGC, EGC, and AGC versus NC using LASSO-penalized logistic regression within a nested cross-validation framework comprising outer leave-one-out cross-validation and inner 10-fold cross-validation. Model performance was evaluated using out-of-fold predictions, including ROC-AUC, Brier scores, calibration metrics, and decision curve analysis. Bacteroidota , Firmicutes , Proteobacteria , and Fusobacteriota predominated across all groups, while differences in microbial community composition and group-associated taxonomic signatures were observed among the groups. The relative abundance of Streptococcus was highest in the AGC group, whereas other group-associated microbial features were identified in PLGC and EGC. The nested cross-validated models demonstrated varying stage-specific discriminatory performance, with AUCs of 0.846 (95% CI: 0.743–0.950) for PLGC, 0.745 (95% CI: 0.628–0.861) for EGC, and 0.760 (95% CI: 0.634–0.885) for AGC. Calibration characteristics varied across models, and decision curve analysis indicated potential net benefit across certain ranges of threshold probabilities. Differences in oral microbial community composition and inferred functional profiles were observed among groups representing different stages of gastric carcinogenesis. Saliva-based microbiome models demonstrated varying discriminatory performance in internal validation, suggesting that oral microbial features warrant further investigation as potential non-invasive adjunctive biomarkers. Larger, independent, multi-center cohorts are needed to validate the diagnostic performance and generalizability of these microbial signatures. Clinical trial number: not applicable.",
+      "url": "https://doi.org/10.1186/s12866-026-06034-z",
+      "sources": [
+        "openalex",
+        "semanticscholar"
+      ],
+      "cited_seeds": [
+        "S1"
+      ],
+      "cites_seed": true,
+      "matched_terms": [
+        "cancer",
+        "carcinogenesis",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "has_microbe_term": true,
+      "has_cancer_term": true,
+      "drug_match": [],
+      "lens1_candidate": false,
+      "other_dois": [
+        "10.21203/rs.3.rs-10241818/v1"
+      ],
       "first_seen_week": "2026-W53"
     },
     {
@@ -372,6 +465,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -409,6 +503,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -443,6 +538,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -483,6 +579,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -521,6 +618,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -558,6 +656,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -595,6 +694,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -639,79 +739,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Clinically used triazoles attenuate Aspergillus fumigatus culture filtrate-associated inflammatory signaling and aggressive phenotypes in A549 cells",
-      "authors": [
-        "Ge-Ling Teng",
-        "Meng-Qi Zhang",
-        "Liang Su",
-        "Min Zhang",
-        "Liu-Hong Zhou",
-        "Ping Du",
-        "Ya-Jun Wang",
-        "Z. Piracha",
-        "U. Saeed",
-        "Wo-Gen Li"
-      ],
-      "venue": "Archives of Microbiology",
-      "publication_date": "2026-12-07",
-      "doi": "10.1007/s00203-026-05301-x",
-      "s2_paper_id": "52388ffbffde19af22d97e0e9d800089cceff5f7",
-      "openalex_id": "https://openalex.org/W7247659013",
-      "abstract": null,
-      "url": "https://www.semanticscholar.org/paper/52388ffbffde19af22d97e0e9d800089cceff5f7",
-      "sources": [
-        "openalex",
-        "semanticscholar"
-      ],
-      "cited_seeds": [
-        "S2"
-      ],
-      "cites_seed": true,
-      "matched_terms": [],
-      "has_microbe_term": false,
-      "has_cancer_term": false,
-      "drug_match": [],
-      "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Tannin-Rich Medicinal Plants in Supportive Cancer Care: From Traditional Medicine to Evidence-Based Symptom Management.",
-      "authors": [
-        "Sherouk Hussein Sweilam",
-        "O. Elgindi",
-        "A. Noman",
-        "Muhammad Tauseef Sultan",
-        "M. Salkini",
-        "W. Osman",
-        "A. Ashour",
-        "R. Hagag"
-      ],
-      "venue": "Journal of Ethnopharmacology",
-      "publication_date": "2026-12-05",
-      "doi": "10.1016/j.jep.2026.122752",
-      "s2_paper_id": "3e82eed08871127d04966181fb4146b5a166bf3e",
-      "openalex_id": "https://openalex.org/W7244379775",
-      "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE\nAdvances in cancer treatment have markedly improved patient survival; however, therapy-related adverse effects continue to compromise quality of life and may limit adherence to treatment protocols. Frequently encountered complications include oral mucositis, gastrointestinal disturbances, and radiation-induced skin injury, emphasizing the importance of safe and effective supportive interventions.\n\n\nAIM OF THE REVIEW\nThis review critically examines the available evidence regarding tannin-rich medicinal plants as complementary agents in supportive oncology.\n\n\nMATERIALS AND METHODS\nEvidence from traditional medical systems, experimental investigations, and clinical studies was integrated, with particular attention to major tannin-rich plants including Punica granatum, Terminalia chebula, Quercus species, Hamamelis virginiana, and other medicinal botanicals containing hydrolysable or condensed tannins such as punicalagin, punicalin, chebulagic acid, chebulinic acid, castalagin, vescalagin, hamamelitannin, and proanthocyanidins.\n\n\nRESULTS\nCurrent evidence indicates that tannins may mitigate treatment-associated toxicities through several complementary mechanisms, including attenuation of inflammatory responses, antioxidant and antimicrobial activities, maintenance of mucosal barrier function, and stimulation of tissue repair. These biological effects suggest potential value in reducing oral mucositis, chemotherapy- and radiotherapy-related diarrhea, and radiation dermatitis. Although topical preparations, oral rinses, and nanotechnology-assisted delivery systems have demonstrated encouraging therapeutic potential, the available literature remains largely preclinical, and well-designed clinical trials remain limited.\n\n\nCONCLUSION\nOverall, tannin-rich medicinal plants appear promising as complementary options for supportive cancer care; however, standardized formulations supported by robust multicenter clinical trials are required before their routine incorporation into clinical oncology practice.",
-      "url": "https://www.semanticscholar.org/paper/3e82eed08871127d04966181fb4146b5a166bf3e",
-      "sources": [
-        "openalex",
-        "semanticscholar"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "cancer",
-        "oncology"
-      ],
-      "has_microbe_term": false,
-      "has_cancer_term": true,
-      "drug_match": [],
-      "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -756,6 +784,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -789,6 +818,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -836,48 +866,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Microbiome–Drug Interactions and Personalized Pharmacotherapy: Implications for Drug Metabolism, Therapeutic Response, and Clinical Pharmacy",
-      "authors": [
-        "Theabi Yahya Oagdi",
-        "Wadha Abdullah Qaed Alotaibi",
-        "Reem obaidallah Alharbi",
-        "Tasneem Ahmad Mohammed Sabi",
-        "Soureah Abdullah Alsobai",
-        "Mousa Mohammed Abuhaselah",
-        "Abdullah Mubarak Almughyirah",
-        "Ghofran Abdulelah Abdulrahman Alshahrani",
-        "Asmahan Shoei Ahmed Thallami",
-        "Mohamed Shahathah Alanazi",
-        "Reem Abdulaziz Al-Hazzaa",
-        "Dema Wahid Hammami"
-      ],
-      "venue": "Saudi Toxicology Journal",
-      "publication_date": "2026-12-22",
-      "doi": "10.70957/1658-9823.1200",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7254209945",
-      "abstract": "The trillions of microbes in the human gut can metabolize drugs, alter their activation and toxicity, and be changed by the drugs patients take. This narrative review synthesizes literature from 2017 to 2025 on microbiome–drug interactions and personalized pharmacotherapy, with attention to drug metabolism, therapeutic response, and clinical pharmacy. It examines direct microbial transformation of drugs, the effects of non-antibiotic drugs and antibiotics on the microbiome, links between microbiome composition and response to immunotherapy and other treatments, fecal microbiota transplantation, and pharmacist roles. A flow model and a pharmacomicrobiomic workflow are proposed. Mechanistic evidence is strong for selected drugs, but clinical evidence is mostly observational, confounded, and not yet ready for routine dosing decisions. Pharmacists can support cautious, evidence-based, and equitable adoption of microbiome-informed care through medication review, stewardship, and counseling.",
-      "url": "https://doi.org/10.70957/1658-9823.1200",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "microbe*",
-        "microbial",
-        "microbiome",
-        "microbiota"
-      ],
-      "has_microbe_term": true,
-      "has_cancer_term": false,
-      "drug_match": [],
-      "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -913,6 +902,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -946,114 +936,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Guaraná (Paullinia cupana) in Oncology: Preclinical Anticancer Evidence and Potential Applications in Cancer Supportive Care",
-      "authors": [
-        "Betsy Barrueta Alvarez",
-        "Sabyasachi Banerjee",
-        "Masaru Tanaka",
-        "Kátia Portero Sloan",
-        "Lance Alan Sloan",
-        "Milton Nascimento Da Silva",
-        "Sandra Maria Barbalho",
-        "Émerson Silva Lima",
-        "Tania Pithon-Curi",
-        "Rui Curi",
-        "Anupam Bishayee"
-      ],
-      "venue": "Nutrients",
-      "publication_date": "2026-12-18",
-      "doi": "10.3390/nu18244271",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7252925559",
-      "abstract": "Guaraná (Paullinia cupana) is a medicinal plant native to the Amazon. The caffeine content in this plant provides various stimulant effects to the body. Recently, there has been growing interest in the role of guaraná in cancer due to the presence of several compounds within the plant that may influence various biological processes related to cancer. The purpose of this paper is to review the phytochemistry, molecular mechanisms, anticancer effects, bioavailability, pharmacokinetics, and safety of guaraná. Primary studies were identified using PubMed, Scopus, and ScienceDirect databases without publication year restrictions and were evaluated based on the different topics discussed in this review. Preclinical studies have reported antioxidant, anti-inflammatory, antiproliferative, and proapoptotic effects, as well as changes in the antiproliferative effects of certain chemotherapeutic agents when combined with guaraná. However, the reported anticancer effects have not been consistent across all experimental models, and their clinical relevance remains uncertain. Clinical studies involving patients with cancer have mainly focused on the use of guaraná to alleviate treatment-related fatigue and cancer-related anorexia, rather than evaluating its direct anticancer efficacy. Although some studies have reported beneficial outcomes, the findings remain inconsistent and are limited by small sample sizes and methodological differences. Guaraná was generally well tolerated at the doses and durations evaluated in some studies; however, long-term safety data, particularly in patients with cancer, remain limited. Information regarding the pharmacokinetics of guaraná phytochemicals is also limited, and differences in guaraná preparations make comparisons between studies difficult. Overall, the available evidence suggests that guaraná warrants further investigation as a source of bioactive compounds, but its effectiveness in cancer prevention, treatment, or supportive care has not been established. Additional mechanistic, pharmacokinetic, and well-designed clinical studies are needed to clarify its role in oncology and to determine its clinical relevance.",
-      "url": "https://doi.org/10.3390/nu18244271",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "cancer",
-        "oncology"
-      ],
-      "has_microbe_term": false,
-      "has_cancer_term": true,
-      "drug_match": [],
-      "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
-      "authors": [
-        "Yi-Ping Xin",
-        "Wen-Lu Zong",
-        "Yu-Ning Chu",
-        "Xiao-Ya Yin",
-        "Xiao-Yu Li"
-      ],
-      "venue": "BMC Microbiology",
-      "publication_date": "2026-12-16",
-      "doi": "10.21203/rs.3.rs-10241818/v1",
-      "s2_paper_id": "f3b7598245271749dc11f60581b6f1c04f880362",
-      "openalex_id": null,
-      "abstract": "Abstract",
-      "url": "https://www.semanticscholar.org/paper/f3b7598245271749dc11f60581b6f1c04f880362",
-      "sources": [
-        "semanticscholar"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "cancer",
-        "microbiota"
-      ],
-      "has_microbe_term": true,
-      "has_cancer_term": true,
-      "drug_match": [],
-      "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Characterization and diagnostic value of oral microbiota across different progression stages of gastric cancer",
-      "authors": [
-        "Yiping Xin",
-        "Wenlu Zong",
-        "Yuning Chu",
-        "Xiaoyan Yin",
-        "Xiaoyu Li"
-      ],
-      "venue": "BMC Microbiology",
-      "publication_date": "2026-12-16",
-      "doi": "10.1186/s12866-026-06034-z",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7171531756",
-      "abstract": "Gastric cancer (GC) remains a major cause of cancer-related morbidity and mortality worldwide. Although accumulating evidence links oral microbiota alterations to GC, differences in oral microbial profiles across clinical groups representing the spectrum of gastric carcinogenesis and their diagnostic potential remain incompletely characterized. This study aimed to characterize differences in the oral microbiota and evaluate their potential for non-invasive discrimination. We prospectively enrolled 129 participants, including individuals with chronic non-atrophic gastritis (nor-cancer controls, NC), precancerous lesions of gastric cancer (PLGC), early gastric cancer (EGC), and advanced gastric cancer (AGC), confirmed by endoscopy and histopathology. Saliva samples underwent 16 S rRNA gene sequencing to characterize microbial community composition, diversity, and correlation patterns. LEfSe and PICRUSt2 were used to identify differential taxa and infer predicted functional profiles, respectively. Group-specific classification models were developed separately for PLGC, EGC, and AGC versus NC using LASSO-penalized logistic regression within a nested cross-validation framework comprising outer leave-one-out cross-validation and inner 10-fold cross-validation. Model performance was evaluated using out-of-fold predictions, including ROC-AUC, Brier scores, calibration metrics, and decision curve analysis. Bacteroidota , Firmicutes , Proteobacteria , and Fusobacteriota predominated across all groups, while differences in microbial community composition and group-associated taxonomic signatures were observed among the groups. The relative abundance of Streptococcus was highest in the AGC group, whereas other group-associated microbial features were identified in PLGC and EGC. The nested cross-validated models demonstrated varying stage-specific discriminatory performance, with AUCs of 0.846 (95% CI: 0.743–0.950) for PLGC, 0.745 (95% CI: 0.628–0.861) for EGC, and 0.760 (95% CI: 0.634–0.885) for AGC. Calibration characteristics varied across models, and decision curve analysis indicated potential net benefit across certain ranges of threshold probabilities. Differences in oral microbial community composition and inferred functional profiles were observed among groups representing different stages of gastric carcinogenesis. Saliva-based microbiome models demonstrated varying discriminatory performance in internal validation, suggesting that oral microbial features warrant further investigation as potential non-invasive adjunctive biomarkers. Larger, independent, multi-center cohorts are needed to validate the diagnostic performance and generalizability of these microbial signatures. Clinical trial number: not applicable.",
-      "url": "https://doi.org/10.1186/s12866-026-06034-z",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "cancer",
-        "carcinogenesis",
-        "microbial",
-        "microbiome",
-        "microbiota"
-      ],
-      "has_microbe_term": true,
-      "has_cancer_term": true,
-      "drug_match": [],
-      "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -1085,6 +968,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -1124,6 +1008,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -1158,38 +1043,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
-      "first_seen_week": "2026-W53"
-    },
-    {
-      "title": "Microbial Vesicle‐Gated Mitochondrial Signaling as an Interorgan Communication Layer in Health and Disease",
-      "authors": [
-        "Muhammad Saeed Akhtar",
-        "Wajid Zaman"
-      ],
-      "venue": "Comprehensive physiology",
-      "publication_date": "2026-12-09",
-      "doi": "10.1002/cph4.70328",
-      "s2_paper_id": null,
-      "openalex_id": "https://openalex.org/W7250231480",
-      "abstract": "The human microbiome influences host physiology through diffusible metabolites, immune education, neural reflexes, and barrier‐dependent translocation of microbial structures. An emerging, incompletely integrated mechanism is the release of bacterial and microbiota‐derived extracellular vesicles that package proteins, lipids, glycans, nucleic acids, peptidoglycan, lipopolysaccharide, and metabolites into nanoscale carriers. This review evaluates a proposed framework in which microbial vesicles may link local mucosal ecology with host mitochondrial physiology. Experimental studies support transfer of microbial biomolecules by vesicles, commensal vesicle‐mediated immune modulation, and mitochondrial dysfunction after exposure to selected Gram‐negative bacterial vesicles. By contrast, direct cargo targeting of mitochondria and causal vesicle‐mediated mitochondrial signaling across distant organs remain incompletely demonstrated. We examine how vesicle‐associated cargo may influence respiration, mitophagy, mitochondrial DNA release, inflammasome activation, ferroptosis sensitivity, and redox tone, while distinguishing direct experimental effects from inflammatory or metabolite‐mediated changes. The direction and magnitude of these responses may depend on vesicle source, cargo, exposure concentration, epithelial barrier status, and recipient‐cell metabolic state. We synthesize evidence from microbiome physiology, extracellular vesicle biology, mitochondrial immunometabolism, and gut‐organ axis studies to identify testable criteria for causal work. This framework provides a focused basis for testing whether microbial vesicles contribute to mitochondrial quality control across organs.",
-      "url": "https://doi.org/10.1002/cph4.70328",
-      "sources": [
-        "openalex"
-      ],
-      "cited_seeds": [
-        "S1"
-      ],
-      "cites_seed": true,
-      "matched_terms": [
-        "bacteria*",
-        "microbial",
-        "microbiome",
-        "microbiota"
-      ],
-      "has_microbe_term": true,
-      "has_cancer_term": false,
-      "drug_match": [],
-      "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     },
     {
@@ -1232,6 +1086,7 @@
       "has_cancer_term": true,
       "drug_match": [],
       "lens1_candidate": false,
+      "other_dois": null,
       "first_seen_week": "2026-W53"
     }
   ]
